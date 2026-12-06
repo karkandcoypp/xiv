@@ -1,0 +1,5 @@
+2026-12-07: independent Lumina read of installed client 2026.11.25.0000.0000
+Extracted 50883 named items from installed client.
+PASS 989 item IDs/names/item levels/job categories, all 12 Anima quest IDs and 25 duty IDs/territories matched installed sheets.
+Input: artifacts/catalog-all.json, emitted by the all-series tests.
+No inference about live vendor menus, quest credit, retainer reads or FPS.

@@ -1,0 +1,2 @@
+Extracted 50883 named items from installed client
+PASS 245 item IDs/names/item levels/job categories, all quest IDs and duty IDs/territories matched installed sheets.

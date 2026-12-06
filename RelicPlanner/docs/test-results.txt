@@ -1,0 +1,123 @@
+PASS 13 Anima / 104 logical stages
+PASS actual quest and duty IDs extracted
+PASS Canopus partial purchases 9 / 1 / 6
+PASS Canopus partial total 1840 / remainder 10
+PASS completed Cronus requires nothing
+PASS Canopus remaining Umbrite 2
+PASS do not buy known surplus
+PASS full fixture deficits
+PASS receiving seeds removes purchase
+PASS full zero-stock verified route costs 23000 Poetics
+PASS 16 crafted materials cost 80000 GC
+PASS finished intermediate cancels both inputs
+PASS two goals share ten seeds once
+PASS queue reordering changes allocation
+PASS outside reservation reduces pool
+PASS completed stages excluded
+PASS submitted inputs excluded
+PASS submitted final product excludes inputs
+PASS unequal Ink/Mist plus existing Sand
+PASS sand cost accounts for unequal inputs
+PASS Growth + treated sand upper bound
+PASS indivisible sand batch two for one needed
+PASS completed Growth needs no new pairs
+PASS explicit scrip-token route consumes real tokens
+PASS GC alternative budget independent
+PASS currency reserve respected
+PASS locked vendor not recommended
+PASS unknown storage blocks unconditional purchases
+PASS unknown stage excludes budget allocation
+PASS complete snapshot accepted
+PASS different character rejected
+PASS partial empty cannot wipe valid cache
+PASS old generation rejected
+PASS duplicate slots rejected
+PASS multiple stacks and HQ/NQ accepted by Anima material rules
+PASS coherent movement snapshot does not duplicate
+PASS manual override replaces live rather than adds
+PASS aged retainer retains quantity and stale state
+PASS uncertain old retainer not double-counted with moved player items
+PASS PLD sword alone does not complete set
+PASS PLD both components complete set
+PASS achievement survives missing inventory
+PASS replica is not original proof
+PASS manual progress never regresses automatically
+PASS notification highest crossed threshold
+PASS no repeated same-balance spam
+PASS combat suppression
+PASS deferred threshold delivered after suppression
+PASS cooldown after recrossing
+PASS pending recross delivered after cooldown
+PASS profile round trip
+PASS corrupt primary recovers backup
+PASS export/import round trip
+PASS wrong-character import rejected
+PASS schema 1 migration
+PASS unknown imported ID rejected
+PASS negative input rejected
+PASS negative direct planner input rejected
+PASS catalog recipe cycle rejected
+PASS duplicate source rejected
+PASS unknown recipe item rejected
+PASS empty scope no fabricated readiness
+PASS surplus readiness capped at 100 percent
+PASS cancelled computation rejects publication work
+PASS 500 randomized budget/reserve/growth invariants
+PASS surplus planned Sand shared without pretending it is already owned
+PASS actual Purple Scrip token route 3750 for 60 Sand
+PASS Moonstone is optional route, not mandatory material
+PASS correct Astral Nodule FATE crystal mapping
+PASS finished Nodule does not consume luminous crystals twice
+PASS Next scope selects next queue target
+PASS analytics separates confirmed spending from observed currency changes and deduplicates jobs
+PASS recipe-specific NQ-only rule does not globally normalize HQ
+PASS verified Anima exchange accepts HQ crafted ingredients
+PASS unknown currency never turns into zero balance after first requirement
+Offline 13-weapon planner: median 1,146 ms; P95 1,971 ms. NOT a game FPS benchmark.
+PASS 95 independent relic targets
+PASS Zodiac job/stage coverage
+PASS Anima job/stage coverage
+PASS Eureka job/stage coverage
+PASS Resistance job/stage coverage
+PASS Manderville job/stage coverage
+PASS Phantom job/stage coverage
+PASS original weapon IDs unique across all targets/stages
+PASS Manderville four stages cost 6000 Poetics
+PASS Manderville final stage does not repeat previous purchases
+PASS Resistance unknown first-free job is not guessed
+PASS only the explicitly selected first Resistance is free
+PASS Resistance one-time quests once; repeatable Raw Emotion per weapon
+PASS Resistance stage 5 does not use Anima Growth formula
+PASS shared submitted quest materials deducted once
+PASS confirmed later weapon proves earlier mandatory one-time quest only
+PASS Phantom uses Mathematics, never Poetics
+PASS Phantom one-time vendor costs not multiplied by weapons
+PASS Phantom shared collection costs once
+PASS Phantom shared activity gauge allocated once
+PASS subsequent Phantom Occultum upgrade has no invented currency cost
+PASS Eureka Protean/Pagos requirements for full PLD set
+PASS Eureka Pyros/Hydatos/BA requirements
+PASS PLD material totals not doubled for sword plus shield
+PASS Zodiac Braves actual currency totals
+PASS Zodiac fixed Poetics costs include sequential books and Mahatmas; Alexandrite map route included
+PASS Alexandrite 15-map budget explicitly sequential
+PASS existing map reduces sequential map purchases
+PASS Alexandrite free-farm alternative leaves Poetics available
+PASS Zodiac HQ requirement rejects NQ stock
+PASS Zodiac HQ requirement accepts actual HQ stock
+PASS manual generic total does not fabricate HQ
+PASS explicit manual HQ override respected
+PASS paid but unfinished book not repurchased or credited as finished
+PASS same job in different series has independent progress
+PASS analytics uses each series final stage
+PASS schema 2 Anima profile migrates without renamed or lost progress
+PASS 16-stage profile and shared/paid activity persistence
+PASS invalid series stage rejected on import
+PASS missed inventory event: fallback movement excludes old retainer to prevent double counting
+PASS co-observed player/retainer transfer publishes one coherent total
+PASS incomplete batch rejected without partial cache mutation
+PASS wrong-character batch rejected atomically
+PASS all 95 final original sets detected using actual IDs
+PASS 100 randomized mixed-series budget/readiness scenarios
+Offline 95-target planner: median 9,629 ms; P95 12,157 ms. Background calculation, not game FPS.
+PASS 120 checks (+600 randomized cases). Temporary recovery fixtures: <checkout>\RelicPlanner\tests\RelicPlanner.Tests\bin\Release\net10.0-windows\RelicPlannerTests-f3fff5c1-6d89-4de6-8502-93c77f472193

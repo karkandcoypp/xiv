@@ -1,5 +1,5 @@
 param(
-    [ValidateSet('All', 'UltrawideCutscenes', 'EorzeaEventTracker', 'EorzeaCompass', 'BagSense', 'VendorProfit', 'HuntRoute')]
+    [ValidateSet('All', 'UltrawideCutscenes', 'EorzeaEventTracker', 'EorzeaCompass', 'BagSense', 'VendorProfit', 'HuntRoute', 'RelicPlanner')]
     [string]$Plugin = 'All'
 )
 $ErrorActionPreference = 'Stop'
@@ -10,6 +10,7 @@ $candidates = @(
 $dotnet = $candidates | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
 if (-not $dotnet) { $dotnet = 'dotnet' }
 $projects = [ordered]@{
+    RelicPlanner = 'RelicPlanner\src\RelicPlanner.Plugin\RelicPlanner.Plugin.csproj'
     HuntRoute = 'HuntRoute\HuntRoute\HuntRoute.csproj'
     UltrawideCutscenes = 'UltrawideCutscenes\Dalamud.FullscreenCutscenes.sln'
     EorzeaEventTracker = 'EorzeaEventTracker\EorzeaEventTracker\EorzeaEventTracker.csproj'
@@ -19,7 +20,7 @@ $projects = [ordered]@{
 }
 foreach ($name in $projects.Keys) {
     if ($Plugin -ne 'All' -and $Plugin -ne $name) { continue }
-    if ($name -in @('BagSense', 'VendorProfit')) {
+    if ($name -in @('BagSense', 'VendorProfit', 'RelicPlanner')) {
         & (Join-Path $PSScriptRoot "$name\build.ps1")
         continue
     }

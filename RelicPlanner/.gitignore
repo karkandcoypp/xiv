@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+artifacts/
+build-diagnostic.log
+data/extracted.json*
+*.user
+*.suo
+**/RelicPlannerTests-*/
+.cli/
+tools/.render-deps/

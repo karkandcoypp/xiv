@@ -1,0 +1,16 @@
+# Changelog
+
+## 0.2.0 — 2026-12-07 (local acceptance candidate)
+- Added all six combat relic series: 95 independent targets, 8/8/16/6/4/5 stages, 989 checked Item rows.
+- Added shared one-time prerequisites, first-free Resistance choice, Mathematics, Zodiac HQ-only inputs, sequential map/book/Mahatma budgets, and manual activity/paid progress.
+- Profile schema 3 migrates existing Anima state without changing its keys; series-qualified keys prevent collisions.
+- Added series filtering, sort controls, native queue drag/drop, and currency preferences that follow recipe ingredients.
+- Fixed Poetics/GC comparison labels for other selected strategies, series-aware final analytics, and fallback-scan transfer invalidation.
+- Added mixed-series regression cases, 95-target benchmark and 420 native ImGui cases. Game load/retainer/FPS acceptance remains Not Tested.
+
+## 0.1.0 — 2026-12-06 (local acceptance candidate)
+- Phase 0: installed SDK, API, game build and English item/quest/duty extraction.
+- Phase 1: Anima catalog, shared-pool planner, intermediates, integer Sand exchanges, upper-bound Growth, queue, reserves, original weapon detection, read-only adapters, retainer snapshots, atomic profiles, threshold notifications and Russian/English UI.
+- Phase 2: GC alternative, real Sand token routes, strategy comparison, manual Growth/Light and duty-credit tracking, history, weekly/monthly confirmed-spend analytics, import/export, diagnostics.
+- Offline checks cover the 1840-Poetics fixture, full 23000 route, cache safety, two-target allocation, persistence recovery and 500 randomized budget cases.
+- Game loading, retainer transfers, UI DPI and game FPS still require live acceptance. This is not a claim of completed in-game testing.

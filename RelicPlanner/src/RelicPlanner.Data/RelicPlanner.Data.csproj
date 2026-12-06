@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="../RelicPlanner.Core/RelicPlanner.Core.csproj"/><EmbeddedResource Include="../../data/anima.json" LogicalName="anima.json"/><EmbeddedResource Include="../../data/expansions.json" LogicalName="expansions.json"/></ItemGroup></Project>

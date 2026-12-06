@@ -1,0 +1,3200 @@
+{
+  "Schema": 1,
+  "Version": "2026.12.06.1",
+  "GameVersion": "2026.11.25.0000.0000",
+  "Items": [
+    {
+      "Id": 13589,
+      "Name": "Adamantite Francesca",
+      "Level": 160,
+      "Job": 0,
+      "Icon": 30383,
+      "Stack": 999
+    },
+    {
+      "Id": 14899,
+      "Name": "Aether Oil",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 27617,
+      "Stack": 999
+    },
+    {
+      "Id": 15251,
+      "Name": "Aettir",
+      "Level": 270,
+      "Job": 20,
+      "Icon": 30551,
+      "Stack": 1
+    },
+    {
+      "Id": 16050,
+      "Name": "Aettir Lux",
+      "Level": 275,
+      "Job": 20,
+      "Icon": 30552,
+      "Stack": 1
+    },
+    {
+      "Id": 20998,
+      "Name": "Aettir Lux Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30552,
+      "Stack": 1
+    },
+    {
+      "Id": 16986,
+      "Name": "Aettir Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30551,
+      "Stack": 1
+    },
+    {
+      "Id": 28,
+      "Name": "Allagan Tomestone of Poetics",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 65023,
+      "Stack": 2000
+    },
+    {
+      "Id": 13223,
+      "Name": "Almace",
+      "Level": 210,
+      "Job": 20,
+      "Icon": 30537,
+      "Stack": 1
+    },
+    {
+      "Id": 13607,
+      "Name": "Almandal Awoken",
+      "Level": 200,
+      "Job": 28,
+      "Icon": 33531,
+      "Stack": 1
+    },
+    {
+      "Id": 13786,
+      "Name": "Almandal Awoken Replica",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33531,
+      "Stack": 1
+    },
+    {
+      "Id": 15262,
+      "Name": "Anabasis",
+      "Level": 270,
+      "Job": 29,
+      "Icon": 33567,
+      "Stack": 1
+    },
+    {
+      "Id": 16061,
+      "Name": "Anabasis Lux",
+      "Level": 275,
+      "Job": 29,
+      "Icon": 33569,
+      "Stack": 1
+    },
+    {
+      "Id": 21009,
+      "Name": "Anabasis Lux Replica",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33569,
+      "Stack": 1
+    },
+    {
+      "Id": 16997,
+      "Name": "Anabasis Replica",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33567,
+      "Stack": 1
+    },
+    {
+      "Id": 13236,
+      "Name": "Ancile",
+      "Level": 210,
+      "Job": 20,
+      "Icon": 30130,
+      "Stack": 1
+    },
+    {
+      "Id": 13621,
+      "Name": "Animated Almandal",
+      "Level": 170,
+      "Job": 28,
+      "Icon": 33531,
+      "Stack": 1
+    },
+    {
+      "Id": 13623,
+      "Name": "Animated Atlas",
+      "Level": 170,
+      "Job": 99,
+      "Icon": 34861,
+      "Stack": 1
+    },
+    {
+      "Id": 13615,
+      "Name": "Animated Berimbau",
+      "Level": 170,
+      "Job": 24,
+      "Icon": 32289,
+      "Stack": 1
+    },
+    {
+      "Id": 13614,
+      "Name": "Animated Brionac",
+      "Level": 170,
+      "Job": 23,
+      "Icon": 31892,
+      "Stack": 1
+    },
+    {
+      "Id": 13617,
+      "Name": "Animated Deathbringer",
+      "Level": 170,
+      "Job": 98,
+      "Icon": 34244,
+      "Stack": 1
+    },
+    {
+      "Id": 13622,
+      "Name": "Animated Elements",
+      "Level": 170,
+      "Job": 29,
+      "Icon": 33502,
+      "Stack": 1
+    },
+    {
+      "Id": 13618,
+      "Name": "Animated Ferdinand",
+      "Level": 170,
+      "Job": 96,
+      "Icon": 34658,
+      "Stack": 1
+    },
+    {
+      "Id": 13611,
+      "Name": "Animated Hauteclaire",
+      "Level": 170,
+      "Job": 20,
+      "Icon": 30520,
+      "Stack": 1
+    },
+    {
+      "Id": 13620,
+      "Name": "Animated Lunaris Rod",
+      "Level": 170,
+      "Job": 26,
+      "Icon": 33036,
+      "Stack": 1
+    },
+    {
+      "Id": 13613,
+      "Name": "Animated Parashu",
+      "Level": 170,
+      "Job": 22,
+      "Icon": 31490,
+      "Stack": 1
+    },
+    {
+      "Id": 13624,
+      "Name": "Animated Prytwen",
+      "Level": 170,
+      "Job": 20,
+      "Icon": 30117,
+      "Stack": 1
+    },
+    {
+      "Id": 13612,
+      "Name": "Animated Rising Suns",
+      "Level": 170,
+      "Job": 21,
+      "Icon": 31095,
+      "Stack": 1
+    },
+    {
+      "Id": 13619,
+      "Name": "Animated Seraph Cane",
+      "Level": 170,
+      "Job": 25,
+      "Icon": 32668,
+      "Stack": 1
+    },
+    {
+      "Id": 13616,
+      "Name": "Animated Yukimitsu",
+      "Level": 170,
+      "Job": 92,
+      "Icon": 33876,
+      "Stack": 1
+    },
+    {
+      "Id": 16934,
+      "Name": "Archaic Enchanted Ink",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 25920,
+      "Stack": 999
+    },
+    {
+      "Id": 15254,
+      "Name": "Areadbhar",
+      "Level": 270,
+      "Job": 23,
+      "Icon": 31923,
+      "Stack": 1
+    },
+    {
+      "Id": 16053,
+      "Name": "Areadbhar Lux",
+      "Level": 275,
+      "Job": 23,
+      "Icon": 31924,
+      "Stack": 1
+    },
+    {
+      "Id": 21001,
+      "Name": "Areadbhar Lux Replica",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31924,
+      "Stack": 1
+    },
+    {
+      "Id": 16989,
+      "Name": "Areadbhar Replica",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31923,
+      "Stack": 1
+    },
+    {
+      "Id": 13230,
+      "Name": "Armageddon",
+      "Level": 210,
+      "Job": 96,
+      "Icon": 34664,
+      "Stack": 1
+    },
+    {
+      "Id": 13575,
+      "Name": "Astral Nodule",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 26052,
+      "Stack": 999
+    },
+    {
+      "Id": 13609,
+      "Name": "Atlas Awoken",
+      "Level": 200,
+      "Job": 99,
+      "Icon": 34861,
+      "Stack": 1
+    },
+    {
+      "Id": 13788,
+      "Name": "Atlas Awoken Replica",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34861,
+      "Stack": 1
+    },
+    {
+      "Id": 15225,
+      "Name": "Axe of the Blood Emperor",
+      "Level": 240,
+      "Job": 22,
+      "Icon": 31517,
+      "Stack": 1
+    },
+    {
+      "Id": 16914,
+      "Name": "Axe of the Blood Emperor Replica",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31517,
+      "Stack": 1
+    },
+    {
+      "Id": 13601,
+      "Name": "Berimbau Awoken",
+      "Level": 200,
+      "Job": 24,
+      "Icon": 32289,
+      "Stack": 1
+    },
+    {
+      "Id": 13780,
+      "Name": "Berimbau Awoken Replica",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32289,
+      "Stack": 1
+    },
+    {
+      "Id": 12839,
+      "Name": "Blue Crafters' Scrip Token",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 26171,
+      "Stack": 999
+    },
+    {
+      "Id": 12841,
+      "Name": "Blue Gatherers' Scrip Token",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 26171,
+      "Stack": 999
+    },
+    {
+      "Id": 15233,
+      "Name": "Book of the Mad Queen",
+      "Level": 240,
+      "Job": 28,
+      "Icon": 33554,
+      "Stack": 1
+    },
+    {
+      "Id": 16922,
+      "Name": "Book of the Mad Queen Replica",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33554,
+      "Stack": 1
+    },
+    {
+      "Id": 15227,
+      "Name": "Bow of the Autarch",
+      "Level": 240,
+      "Job": 24,
+      "Icon": 32312,
+      "Stack": 1
+    },
+    {
+      "Id": 16916,
+      "Name": "Bow of the Autarch Replica",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32312,
+      "Stack": 1
+    },
+    {
+      "Id": 13600,
+      "Name": "Brionac Awoken",
+      "Level": 200,
+      "Job": 23,
+      "Icon": 31892,
+      "Stack": 1
+    },
+    {
+      "Id": 13779,
+      "Name": "Brionac Awoken Replica",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31892,
+      "Stack": 1
+    },
+    {
+      "Id": 15231,
+      "Name": "Cane of the White Tsar",
+      "Level": 240,
+      "Job": 25,
+      "Icon": 32693,
+      "Stack": 1
+    },
+    {
+      "Id": 16920,
+      "Name": "Cane of the White Tsar Replica",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32693,
+      "Stack": 1
+    },
+    {
+      "Id": 15263,
+      "Name": "Canopus",
+      "Level": 270,
+      "Job": 99,
+      "Icon": 34878,
+      "Stack": 1
+    },
+    {
+      "Id": 16062,
+      "Name": "Canopus Lux",
+      "Level": 275,
+      "Job": 99,
+      "Icon": 34879,
+      "Stack": 1
+    },
+    {
+      "Id": 21010,
+      "Name": "Canopus Lux Replica",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34879,
+      "Stack": 1
+    },
+    {
+      "Id": 16998,
+      "Name": "Canopus Replica",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34878,
+      "Stack": 1
+    },
+    {
+      "Id": 15257,
+      "Name": "Cronus",
+      "Level": 270,
+      "Job": 98,
+      "Icon": 34278,
+      "Stack": 1
+    },
+    {
+      "Id": 16056,
+      "Name": "Cronus Lux",
+      "Level": 275,
+      "Job": 98,
+      "Icon": 34279,
+      "Stack": 1
+    },
+    {
+      "Id": 21004,
+      "Name": "Cronus Lux Replica",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34279,
+      "Stack": 1
+    },
+    {
+      "Id": 16992,
+      "Name": "Cronus Replica",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34278,
+      "Stack": 1
+    },
+    {
+      "Id": 15841,
+      "Name": "Crystal Sand",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 21229,
+      "Stack": 999
+    },
+    {
+      "Id": 13603,
+      "Name": "Deathbringer Awoken",
+      "Level": 200,
+      "Job": 98,
+      "Icon": 34244,
+      "Stack": 1
+    },
+    {
+      "Id": 13782,
+      "Name": "Deathbringer Awoken Replica",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34244,
+      "Stack": 1
+    },
+    {
+      "Id": 15258,
+      "Name": "Deathlocke",
+      "Level": 270,
+      "Job": 96,
+      "Icon": 34679,
+      "Stack": 1
+    },
+    {
+      "Id": 16057,
+      "Name": "Deathlocke Lux",
+      "Level": 275,
+      "Job": 96,
+      "Icon": 34680,
+      "Stack": 1
+    },
+    {
+      "Id": 21005,
+      "Name": "Deathlocke Lux Replica",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34680,
+      "Stack": 1
+    },
+    {
+      "Id": 16993,
+      "Name": "Deathlocke Replica",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34679,
+      "Stack": 1
+    },
+    {
+      "Id": 13235,
+      "Name": "Deneb",
+      "Level": 210,
+      "Job": 99,
+      "Icon": 34864,
+      "Stack": 1
+    },
+    {
+      "Id": 13593,
+      "Name": "Dispelling Arrow",
+      "Level": 160,
+      "Job": 0,
+      "Icon": 27209,
+      "Stack": 999
+    },
+    {
+      "Id": 13579,
+      "Name": "Divine Water",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 22659,
+      "Stack": 999
+    },
+    {
+      "Id": 13233,
+      "Name": "Draconomicon",
+      "Level": 210,
+      "Job": 28,
+      "Icon": 33538,
+      "Stack": 1
+    },
+    {
+      "Id": 13608,
+      "Name": "Elements Awoken",
+      "Level": 200,
+      "Job": 29,
+      "Icon": 33502,
+      "Stack": 1
+    },
+    {
+      "Id": 13787,
+      "Name": "Elements Awoken Replica",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33502,
+      "Stack": 1
+    },
+    {
+      "Id": 13577,
+      "Name": "Enchanted Rubber",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 22658,
+      "Stack": 999
+    },
+    {
+      "Id": 13580,
+      "Name": "Fast-acting Allagan Catalyst",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 27616,
+      "Stack": 999
+    },
+    {
+      "Id": 13578,
+      "Name": "Fast-drying Carboncoat",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 27615,
+      "Stack": 999
+    },
+    {
+      "Id": 13604,
+      "Name": "Ferdinand Awoken",
+      "Level": 200,
+      "Job": 96,
+      "Icon": 34658,
+      "Stack": 1
+    },
+    {
+      "Id": 13783,
+      "Name": "Ferdinand Awoken Replica",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34658,
+      "Stack": 1
+    },
+    {
+      "Id": 22,
+      "Name": "Flame Seal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 65006,
+      "Stack": 200000
+    },
+    {
+      "Id": 15230,
+      "Name": "Flame of the Dynast",
+      "Level": 240,
+      "Job": 96,
+      "Icon": 34673,
+      "Stack": 1
+    },
+    {
+      "Id": 16919,
+      "Name": "Flame of the Dynast Replica",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34673,
+      "Stack": 1
+    },
+    {
+      "Id": 13227,
+      "Name": "Gandiva",
+      "Level": 210,
+      "Job": 24,
+      "Icon": 32304,
+      "Stack": 1
+    },
+    {
+      "Id": 1,
+      "Name": "Gil",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 65002,
+      "Stack": 999999999
+    },
+    {
+      "Id": 15229,
+      "Name": "Guillotine of the Tyrant",
+      "Level": 240,
+      "Job": 98,
+      "Icon": 34272,
+      "Stack": 1
+    },
+    {
+      "Id": 16918,
+      "Name": "Guillotine of the Tyrant Replica",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34272,
+      "Stack": 1
+    },
+    {
+      "Id": 13597,
+      "Name": "Hauteclaire Awoken",
+      "Level": 200,
+      "Job": 20,
+      "Icon": 30520,
+      "Stack": 1
+    },
+    {
+      "Id": 13776,
+      "Name": "Hauteclaire Awoken Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30520,
+      "Stack": 1
+    },
+    {
+      "Id": 13232,
+      "Name": "Hvergelmir",
+      "Level": 210,
+      "Job": 26,
+      "Icon": 33052,
+      "Stack": 1
+    },
+    {
+      "Id": 14870,
+      "Name": "Hyperconductive Almace",
+      "Level": 230,
+      "Job": 20,
+      "Icon": 30537,
+      "Stack": 1
+    },
+    {
+      "Id": 15893,
+      "Name": "Hyperconductive Almace Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30537,
+      "Stack": 1
+    },
+    {
+      "Id": 14883,
+      "Name": "Hyperconductive Ancile",
+      "Level": 230,
+      "Job": 20,
+      "Icon": 30130,
+      "Stack": 1
+    },
+    {
+      "Id": 15906,
+      "Name": "Hyperconductive Ancile Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30130,
+      "Stack": 1
+    },
+    {
+      "Id": 14877,
+      "Name": "Hyperconductive Armageddon",
+      "Level": 230,
+      "Job": 96,
+      "Icon": 34664,
+      "Stack": 1
+    },
+    {
+      "Id": 15900,
+      "Name": "Hyperconductive Armageddon Replica",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34664,
+      "Stack": 1
+    },
+    {
+      "Id": 14882,
+      "Name": "Hyperconductive Deneb",
+      "Level": 230,
+      "Job": 99,
+      "Icon": 34864,
+      "Stack": 1
+    },
+    {
+      "Id": 15905,
+      "Name": "Hyperconductive Deneb Replica",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34864,
+      "Stack": 1
+    },
+    {
+      "Id": 14880,
+      "Name": "Hyperconductive Draconomicon",
+      "Level": 230,
+      "Job": 28,
+      "Icon": 33538,
+      "Stack": 1
+    },
+    {
+      "Id": 15903,
+      "Name": "Hyperconductive Draconomicon Replica",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33538,
+      "Stack": 1
+    },
+    {
+      "Id": 14874,
+      "Name": "Hyperconductive Gandiva",
+      "Level": 230,
+      "Job": 24,
+      "Icon": 32304,
+      "Stack": 1
+    },
+    {
+      "Id": 15897,
+      "Name": "Hyperconductive Gandiva Replica",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32304,
+      "Stack": 1
+    },
+    {
+      "Id": 14879,
+      "Name": "Hyperconductive Hvergelmir",
+      "Level": 230,
+      "Job": 26,
+      "Icon": 33052,
+      "Stack": 1
+    },
+    {
+      "Id": 15902,
+      "Name": "Hyperconductive Hvergelmir Replica",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33052,
+      "Stack": 1
+    },
+    {
+      "Id": 14875,
+      "Name": "Hyperconductive Kannagi",
+      "Level": 230,
+      "Job": 92,
+      "Icon": 33891,
+      "Stack": 1
+    },
+    {
+      "Id": 14878,
+      "Name": "Hyperconductive Majestas",
+      "Level": 230,
+      "Job": 25,
+      "Icon": 32684,
+      "Stack": 1
+    },
+    {
+      "Id": 15901,
+      "Name": "Hyperconductive Majestas Replica",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32684,
+      "Stack": 1
+    },
+    {
+      "Id": 14876,
+      "Name": "Hyperconductive Nothung",
+      "Level": 230,
+      "Job": 98,
+      "Icon": 34264,
+      "Stack": 1
+    },
+    {
+      "Id": 15899,
+      "Name": "Hyperconductive Nothung Replica",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34264,
+      "Stack": 1
+    },
+    {
+      "Id": 14873,
+      "Name": "Hyperconductive Rhongomiant",
+      "Level": 230,
+      "Job": 23,
+      "Icon": 31908,
+      "Stack": 1
+    },
+    {
+      "Id": 15896,
+      "Name": "Hyperconductive Rhongomiant Replica",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31908,
+      "Stack": 1
+    },
+    {
+      "Id": 14881,
+      "Name": "Hyperconductive Tetrabiblos",
+      "Level": 230,
+      "Job": 29,
+      "Icon": 33539,
+      "Stack": 1
+    },
+    {
+      "Id": 15904,
+      "Name": "Hyperconductive Tetrabiblos Replica",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33539,
+      "Stack": 1
+    },
+    {
+      "Id": 14872,
+      "Name": "Hyperconductive Ukonvasara",
+      "Level": 230,
+      "Job": 22,
+      "Icon": 31508,
+      "Stack": 1
+    },
+    {
+      "Id": 15895,
+      "Name": "Hyperconductive Ukonvasara Replica",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31508,
+      "Stack": 1
+    },
+    {
+      "Id": 14871,
+      "Name": "Hyperconductive Verethragna",
+      "Level": 230,
+      "Job": 21,
+      "Icon": 31103,
+      "Stack": 1
+    },
+    {
+      "Id": 15260,
+      "Name": "Kaladanda",
+      "Level": 270,
+      "Job": 26,
+      "Icon": 33068,
+      "Stack": 1
+    },
+    {
+      "Id": 16059,
+      "Name": "Kaladanda Lux",
+      "Level": 275,
+      "Job": 26,
+      "Icon": 33069,
+      "Stack": 1
+    },
+    {
+      "Id": 21007,
+      "Name": "Kaladanda Lux Replica",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33069,
+      "Stack": 1
+    },
+    {
+      "Id": 16995,
+      "Name": "Kaladanda Replica",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33068,
+      "Stack": 1
+    },
+    {
+      "Id": 13228,
+      "Name": "Kannagi",
+      "Level": 210,
+      "Job": 92,
+      "Icon": 33891,
+      "Stack": 1
+    },
+    {
+      "Id": 13595,
+      "Name": "Kingcake",
+      "Level": 160,
+      "Job": 0,
+      "Icon": 24057,
+      "Stack": 999
+    },
+    {
+      "Id": 13572,
+      "Name": "Luminous Earth Crystal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20024,
+      "Stack": 999
+    },
+    {
+      "Id": 13571,
+      "Name": "Luminous Fire Crystal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20021,
+      "Stack": 999
+    },
+    {
+      "Id": 13569,
+      "Name": "Luminous Ice Crystal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20022,
+      "Stack": 999
+    },
+    {
+      "Id": 13573,
+      "Name": "Luminous Lightning Crystal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20025,
+      "Stack": 999
+    },
+    {
+      "Id": 13574,
+      "Name": "Luminous Water Crystal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20026,
+      "Stack": 999
+    },
+    {
+      "Id": 13570,
+      "Name": "Luminous Wind Crystal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20023,
+      "Stack": 999
+    },
+    {
+      "Id": 13606,
+      "Name": "Lunaris Rod Awoken",
+      "Level": 200,
+      "Job": 26,
+      "Icon": 33036,
+      "Stack": 1
+    },
+    {
+      "Id": 13785,
+      "Name": "Lunaris Rod Awoken Replica",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33036,
+      "Stack": 1
+    },
+    {
+      "Id": 13231,
+      "Name": "Majestas",
+      "Level": 210,
+      "Job": 25,
+      "Icon": 32684,
+      "Stack": 1
+    },
+    {
+      "Id": 15261,
+      "Name": "Mimesis",
+      "Level": 270,
+      "Job": 28,
+      "Icon": 33566,
+      "Stack": 1
+    },
+    {
+      "Id": 16060,
+      "Name": "Mimesis Lux",
+      "Level": 275,
+      "Job": 28,
+      "Icon": 33568,
+      "Stack": 1
+    },
+    {
+      "Id": 21008,
+      "Name": "Mimesis Lux Replica",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33568,
+      "Stack": 1
+    },
+    {
+      "Id": 16996,
+      "Name": "Mimesis Replica",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33566,
+      "Stack": 1
+    },
+    {
+      "Id": 15253,
+      "Name": "Minos",
+      "Level": 270,
+      "Job": 22,
+      "Icon": 31523,
+      "Stack": 1
+    },
+    {
+      "Id": 16052,
+      "Name": "Minos Lux",
+      "Level": 275,
+      "Job": 22,
+      "Icon": 31524,
+      "Stack": 1
+    },
+    {
+      "Id": 21000,
+      "Name": "Minos Lux Replica",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31524,
+      "Stack": 1
+    },
+    {
+      "Id": 16988,
+      "Name": "Minos Replica",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31523,
+      "Stack": 1
+    },
+    {
+      "Id": 10124,
+      "Name": "Moonstone",
+      "Level": 90,
+      "Job": 0,
+      "Icon": 21273,
+      "Stack": 999
+    },
+    {
+      "Id": 16932,
+      "Name": "Newborn Soulstone",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 26501,
+      "Stack": 1
+    },
+    {
+      "Id": 13229,
+      "Name": "Nothung",
+      "Level": 210,
+      "Job": 98,
+      "Icon": 34264,
+      "Stack": 1
+    },
+    {
+      "Id": 15252,
+      "Name": "Nyepels",
+      "Level": 270,
+      "Job": 21,
+      "Icon": 31119,
+      "Stack": 1
+    },
+    {
+      "Id": 16051,
+      "Name": "Nyepels Lux",
+      "Level": 275,
+      "Job": 21,
+      "Icon": 31120,
+      "Stack": 1
+    },
+    {
+      "Id": 13599,
+      "Name": "Parashu Awoken",
+      "Level": 200,
+      "Job": 22,
+      "Icon": 31490,
+      "Stack": 1
+    },
+    {
+      "Id": 13778,
+      "Name": "Parashu Awoken Replica",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31490,
+      "Stack": 1
+    },
+    {
+      "Id": 16933,
+      "Name": "Pneumite",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 21230,
+      "Stack": 999
+    },
+    {
+      "Id": 15264,
+      "Name": "Priwen",
+      "Level": 270,
+      "Job": 20,
+      "Icon": 30145,
+      "Stack": 1
+    },
+    {
+      "Id": 16063,
+      "Name": "Priwen Lux",
+      "Level": 275,
+      "Job": 20,
+      "Icon": 30146,
+      "Stack": 1
+    },
+    {
+      "Id": 21011,
+      "Name": "Priwen Lux Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30146,
+      "Stack": 1
+    },
+    {
+      "Id": 16999,
+      "Name": "Priwen Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30145,
+      "Stack": 1
+    },
+    {
+      "Id": 13610,
+      "Name": "Prytwen Awoken",
+      "Level": 200,
+      "Job": 20,
+      "Icon": 30117,
+      "Stack": 1
+    },
+    {
+      "Id": 13789,
+      "Name": "Prytwen Awoken Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30117,
+      "Stack": 1
+    },
+    {
+      "Id": 15115,
+      "Name": "Replica Almace",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30537,
+      "Stack": 1
+    },
+    {
+      "Id": 15128,
+      "Name": "Replica Ancile",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30130,
+      "Stack": 1
+    },
+    {
+      "Id": 15122,
+      "Name": "Replica Armageddon",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34664,
+      "Stack": 1
+    },
+    {
+      "Id": 15127,
+      "Name": "Replica Deneb",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34864,
+      "Stack": 1
+    },
+    {
+      "Id": 15125,
+      "Name": "Replica Draconomicon",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33538,
+      "Stack": 1
+    },
+    {
+      "Id": 15119,
+      "Name": "Replica Gandiva",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32304,
+      "Stack": 1
+    },
+    {
+      "Id": 15124,
+      "Name": "Replica Hvergelmir",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33052,
+      "Stack": 1
+    },
+    {
+      "Id": 15120,
+      "Name": "Replica Kannagi",
+      "Level": 1,
+      "Job": 92,
+      "Icon": 33891,
+      "Stack": 1
+    },
+    {
+      "Id": 15123,
+      "Name": "Replica Majestas",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32684,
+      "Stack": 1
+    },
+    {
+      "Id": 15121,
+      "Name": "Replica Nothung",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34264,
+      "Stack": 1
+    },
+    {
+      "Id": 16987,
+      "Name": "Replica Nyepels",
+      "Level": 1,
+      "Job": 21,
+      "Icon": 31119,
+      "Stack": 1
+    },
+    {
+      "Id": 20999,
+      "Name": "Replica Nyepels Lux",
+      "Level": 1,
+      "Job": 21,
+      "Icon": 31120,
+      "Stack": 1
+    },
+    {
+      "Id": 15118,
+      "Name": "Replica Rhongomiant",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31908,
+      "Stack": 1
+    },
+    {
+      "Id": 13777,
+      "Name": "Replica Rising Suns Awoken",
+      "Level": 1,
+      "Job": 21,
+      "Icon": 31095,
+      "Stack": 1
+    },
+    {
+      "Id": 16991,
+      "Name": "Replica Sandungs",
+      "Level": 1,
+      "Job": 92,
+      "Icon": 33905,
+      "Stack": 1
+    },
+    {
+      "Id": 21003,
+      "Name": "Replica Sandungs Lux",
+      "Level": 1,
+      "Job": 92,
+      "Icon": 33906,
+      "Stack": 1
+    },
+    {
+      "Id": 16977,
+      "Name": "Replica Sharpened Spurs of the Thorn Prince",
+      "Level": 1,
+      "Job": 92,
+      "Icon": 33899,
+      "Stack": 1
+    },
+    {
+      "Id": 16973,
+      "Name": "Replica Sharpened Sultan's Fists",
+      "Level": 1,
+      "Job": 21,
+      "Icon": 31113,
+      "Stack": 1
+    },
+    {
+      "Id": 16917,
+      "Name": "Replica Spurs of the Thorn Prince",
+      "Level": 1,
+      "Job": 92,
+      "Icon": 33899,
+      "Stack": 1
+    },
+    {
+      "Id": 16913,
+      "Name": "Replica Sultan's Fists",
+      "Level": 1,
+      "Job": 21,
+      "Icon": 31113,
+      "Stack": 1
+    },
+    {
+      "Id": 15126,
+      "Name": "Replica Tetrabiblos",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33539,
+      "Stack": 1
+    },
+    {
+      "Id": 15117,
+      "Name": "Replica Ukonvasara",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31508,
+      "Stack": 1
+    },
+    {
+      "Id": 15116,
+      "Name": "Replica Verethragna",
+      "Level": 1,
+      "Job": 21,
+      "Icon": 31103,
+      "Stack": 1
+    },
+    {
+      "Id": 13781,
+      "Name": "Replica Yukimitsu Awoken",
+      "Level": 1,
+      "Job": 92,
+      "Icon": 33876,
+      "Stack": 1
+    },
+    {
+      "Id": 13226,
+      "Name": "Rhongomiant",
+      "Level": 210,
+      "Job": 23,
+      "Icon": 31908,
+      "Stack": 1
+    },
+    {
+      "Id": 13598,
+      "Name": "Rising Suns Awoken",
+      "Level": 200,
+      "Job": 21,
+      "Icon": 31095,
+      "Stack": 1
+    },
+    {
+      "Id": 15232,
+      "Name": "Rod of the Black Khan",
+      "Level": 240,
+      "Job": 26,
+      "Icon": 33061,
+      "Stack": 1
+    },
+    {
+      "Id": 16921,
+      "Name": "Rod of the Black Khan Replica",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33061,
+      "Stack": 1
+    },
+    {
+      "Id": 15256,
+      "Name": "Sandungs",
+      "Level": 270,
+      "Job": 92,
+      "Icon": 33905,
+      "Stack": 1
+    },
+    {
+      "Id": 16055,
+      "Name": "Sandungs Lux",
+      "Level": 275,
+      "Job": 92,
+      "Icon": 33906,
+      "Stack": 1
+    },
+    {
+      "Id": 13605,
+      "Name": "Seraph Cane Awoken",
+      "Level": 200,
+      "Job": 25,
+      "Icon": 32668,
+      "Stack": 1
+    },
+    {
+      "Id": 13784,
+      "Name": "Seraph Cane Awoken Replica",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32668,
+      "Stack": 1
+    },
+    {
+      "Id": 21,
+      "Name": "Serpent Seal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 65005,
+      "Stack": 200000
+    },
+    {
+      "Id": 15239,
+      "Name": "Sharpened Axe of the Blood Emperor",
+      "Level": 260,
+      "Job": 22,
+      "Icon": 31517,
+      "Stack": 1
+    },
+    {
+      "Id": 16974,
+      "Name": "Sharpened Axe of the Blood Emperor Replica",
+      "Level": 1,
+      "Job": 22,
+      "Icon": 31517,
+      "Stack": 1
+    },
+    {
+      "Id": 15247,
+      "Name": "Sharpened Book of the Mad Queen",
+      "Level": 260,
+      "Job": 28,
+      "Icon": 33554,
+      "Stack": 1
+    },
+    {
+      "Id": 16982,
+      "Name": "Sharpened Book of the Mad Queen Replica",
+      "Level": 1,
+      "Job": 28,
+      "Icon": 33554,
+      "Stack": 1
+    },
+    {
+      "Id": 15241,
+      "Name": "Sharpened Bow of the Autarch",
+      "Level": 260,
+      "Job": 24,
+      "Icon": 32312,
+      "Stack": 1
+    },
+    {
+      "Id": 16976,
+      "Name": "Sharpened Bow of the Autarch Replica",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32312,
+      "Stack": 1
+    },
+    {
+      "Id": 15245,
+      "Name": "Sharpened Cane of the White Tsar",
+      "Level": 260,
+      "Job": 25,
+      "Icon": 32693,
+      "Stack": 1
+    },
+    {
+      "Id": 16980,
+      "Name": "Sharpened Cane of the White Tsar Replica",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32693,
+      "Stack": 1
+    },
+    {
+      "Id": 15244,
+      "Name": "Sharpened Flame of the Dynast",
+      "Level": 260,
+      "Job": 96,
+      "Icon": 34673,
+      "Stack": 1
+    },
+    {
+      "Id": 16979,
+      "Name": "Sharpened Flame of the Dynast Replica",
+      "Level": 1,
+      "Job": 96,
+      "Icon": 34673,
+      "Stack": 1
+    },
+    {
+      "Id": 15243,
+      "Name": "Sharpened Guillotine of the Tyrant",
+      "Level": 260,
+      "Job": 98,
+      "Icon": 34272,
+      "Stack": 1
+    },
+    {
+      "Id": 16978,
+      "Name": "Sharpened Guillotine of the Tyrant Replica",
+      "Level": 1,
+      "Job": 98,
+      "Icon": 34272,
+      "Stack": 1
+    },
+    {
+      "Id": 15246,
+      "Name": "Sharpened Rod of the Black Khan",
+      "Level": 260,
+      "Job": 26,
+      "Icon": 33061,
+      "Stack": 1
+    },
+    {
+      "Id": 16981,
+      "Name": "Sharpened Rod of the Black Khan Replica",
+      "Level": 1,
+      "Job": 26,
+      "Icon": 33061,
+      "Stack": 1
+    },
+    {
+      "Id": 15250,
+      "Name": "Sharpened Shield of the Twin Thegns",
+      "Level": 260,
+      "Job": 20,
+      "Icon": 30138,
+      "Stack": 1
+    },
+    {
+      "Id": 16985,
+      "Name": "Sharpened Shield of the Twin Thegns Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30138,
+      "Stack": 1
+    },
+    {
+      "Id": 15249,
+      "Name": "Sharpened Sphere of the Last Heir",
+      "Level": 260,
+      "Job": 99,
+      "Icon": 34872,
+      "Stack": 1
+    },
+    {
+      "Id": 16984,
+      "Name": "Sharpened Sphere of the Last Heir Replica",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34872,
+      "Stack": 1
+    },
+    {
+      "Id": 15242,
+      "Name": "Sharpened Spurs of the Thorn Prince",
+      "Level": 260,
+      "Job": 92,
+      "Icon": 33899,
+      "Stack": 1
+    },
+    {
+      "Id": 15238,
+      "Name": "Sharpened Sultan's Fists",
+      "Level": 260,
+      "Job": 21,
+      "Icon": 31113,
+      "Stack": 1
+    },
+    {
+      "Id": 15237,
+      "Name": "Sharpened Sword of the Twin Thegns",
+      "Level": 260,
+      "Job": 20,
+      "Icon": 30545,
+      "Stack": 1
+    },
+    {
+      "Id": 16972,
+      "Name": "Sharpened Sword of the Twin Thegns Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30545,
+      "Stack": 1
+    },
+    {
+      "Id": 15240,
+      "Name": "Sharpened Trident of the Overlord",
+      "Level": 260,
+      "Job": 23,
+      "Icon": 31917,
+      "Stack": 1
+    },
+    {
+      "Id": 16975,
+      "Name": "Sharpened Trident of the Overlord Replica",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31917,
+      "Stack": 1
+    },
+    {
+      "Id": 15248,
+      "Name": "Sharpened Word of the Magnate",
+      "Level": 260,
+      "Job": 29,
+      "Icon": 33555,
+      "Stack": 1
+    },
+    {
+      "Id": 16983,
+      "Name": "Sharpened Word of the Magnate Replica",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33555,
+      "Stack": 1
+    },
+    {
+      "Id": 15236,
+      "Name": "Shield of the Twin Thegns",
+      "Level": 240,
+      "Job": 20,
+      "Icon": 30138,
+      "Stack": 1
+    },
+    {
+      "Id": 16925,
+      "Name": "Shield of the Twin Thegns Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30138,
+      "Stack": 1
+    },
+    {
+      "Id": 15259,
+      "Name": "Sindri",
+      "Level": 270,
+      "Job": 25,
+      "Icon": 32699,
+      "Stack": 1
+    },
+    {
+      "Id": 16058,
+      "Name": "Sindri Lux",
+      "Level": 275,
+      "Job": 25,
+      "Icon": 32700,
+      "Stack": 1
+    },
+    {
+      "Id": 21006,
+      "Name": "Sindri Lux Replica",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32700,
+      "Stack": 1
+    },
+    {
+      "Id": 16994,
+      "Name": "Sindri Replica",
+      "Level": 1,
+      "Job": 25,
+      "Icon": 32699,
+      "Stack": 1
+    },
+    {
+      "Id": 16064,
+      "Name": "Singing Cluster",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20027,
+      "Stack": 999
+    },
+    {
+      "Id": 15235,
+      "Name": "Sphere of the Last Heir",
+      "Level": 240,
+      "Job": 99,
+      "Icon": 34872,
+      "Stack": 1
+    },
+    {
+      "Id": 16924,
+      "Name": "Sphere of the Last Heir Replica",
+      "Level": 1,
+      "Job": 99,
+      "Icon": 34872,
+      "Stack": 1
+    },
+    {
+      "Id": 15228,
+      "Name": "Spurs of the Thorn Prince",
+      "Level": 240,
+      "Job": 92,
+      "Icon": 33899,
+      "Stack": 1
+    },
+    {
+      "Id": 20,
+      "Name": "Storm Seal",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 65004,
+      "Stack": 200000
+    },
+    {
+      "Id": 15224,
+      "Name": "Sultan's Fists",
+      "Level": 240,
+      "Job": 21,
+      "Icon": 31113,
+      "Stack": 1
+    },
+    {
+      "Id": 7885,
+      "Name": "Superior Enchanted Ink",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 25923,
+      "Stack": 999
+    },
+    {
+      "Id": 15223,
+      "Name": "Sword of the Twin Thegns",
+      "Level": 240,
+      "Job": 20,
+      "Icon": 30545,
+      "Stack": 1
+    },
+    {
+      "Id": 16912,
+      "Name": "Sword of the Twin Thegns Replica",
+      "Level": 1,
+      "Job": 20,
+      "Icon": 30545,
+      "Stack": 1
+    },
+    {
+      "Id": 15255,
+      "Name": "Terpander",
+      "Level": 270,
+      "Job": 24,
+      "Icon": 32318,
+      "Stack": 1
+    },
+    {
+      "Id": 16054,
+      "Name": "Terpander Lux",
+      "Level": 275,
+      "Job": 24,
+      "Icon": 32319,
+      "Stack": 1
+    },
+    {
+      "Id": 21002,
+      "Name": "Terpander Lux Replica",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32319,
+      "Stack": 1
+    },
+    {
+      "Id": 16990,
+      "Name": "Terpander Replica",
+      "Level": 1,
+      "Job": 24,
+      "Icon": 32318,
+      "Stack": 1
+    },
+    {
+      "Id": 13234,
+      "Name": "Tetrabiblos",
+      "Level": 210,
+      "Job": 29,
+      "Icon": 33539,
+      "Stack": 1
+    },
+    {
+      "Id": 6268,
+      "Name": "Thavnairian Mist",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 20661,
+      "Stack": 999
+    },
+    {
+      "Id": 13591,
+      "Name": "Titanium Alloy Mirror",
+      "Level": 160,
+      "Job": 0,
+      "Icon": 20952,
+      "Stack": 999
+    },
+    {
+      "Id": 15226,
+      "Name": "Trident of the Overlord",
+      "Level": 240,
+      "Job": 23,
+      "Icon": 31917,
+      "Stack": 1
+    },
+    {
+      "Id": 16915,
+      "Name": "Trident of the Overlord Replica",
+      "Level": 1,
+      "Job": 23,
+      "Icon": 31917,
+      "Stack": 1
+    },
+    {
+      "Id": 13225,
+      "Name": "Ukonvasara",
+      "Level": 210,
+      "Job": 22,
+      "Icon": 31508,
+      "Stack": 1
+    },
+    {
+      "Id": 13576,
+      "Name": "Umbral Nodule",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 26053,
+      "Stack": 999
+    },
+    {
+      "Id": 15840,
+      "Name": "Umbrite",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 21228,
+      "Stack": 999
+    },
+    {
+      "Id": 13582,
+      "Name": "Unidentifiable Bone",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 22216,
+      "Stack": 999
+    },
+    {
+      "Id": 13586,
+      "Name": "Unidentifiable Ore",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 21478,
+      "Stack": 999
+    },
+    {
+      "Id": 13588,
+      "Name": "Unidentifiable Seeds",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 27459,
+      "Stack": 999
+    },
+    {
+      "Id": 13584,
+      "Name": "Unidentifiable Shell",
+      "Level": 1,
+      "Job": 0,
+      "Icon": 22263,
+      "Stack": 999
+    },
+    {
+      "Id": 13224,
+      "Name": "Verethragna",
+      "Level": 210,
+      "Job": 21,
+      "Icon": 31103,
+      "Stack": 1
+    },
+    {
+      "Id": 15234,
+      "Name": "Word of the Magnate",
+      "Level": 240,
+      "Job": 29,
+      "Icon": 33555,
+      "Stack": 1
+    },
+    {
+      "Id": 16923,
+      "Name": "Word of the Magnate Replica",
+      "Level": 1,
+      "Job": 29,
+      "Icon": 33555,
+      "Stack": 1
+    },
+    {
+      "Id": 13602,
+      "Name": "Yukimitsu Awoken",
+      "Level": 200,
+      "Job": 92,
+      "Icon": 33876,
+      "Stack": 1
+    }
+  ],
+  "Weapons": [
+    {
+      "Job": "PLD",
+      "Name": "Aettir Lux + Priwen Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13611,
+            13624
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13597,
+            13610
+          ],
+          "Replicas": [
+            13776,
+            13789
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13223,
+            13236
+          ],
+          "Replicas": [
+            15115,
+            15128
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14870,
+            14883
+          ],
+          "Replicas": [
+            15893,
+            15906
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15223,
+            15236
+          ],
+          "Replicas": [
+            16912,
+            16925
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15237,
+            15250
+          ],
+          "Replicas": [
+            16972,
+            16985
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15251,
+            15264
+          ],
+          "Replicas": [
+            16986,
+            16999
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16050,
+            16063
+          ],
+          "Replicas": [
+            20998,
+            21011
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "MNK",
+      "Name": "Nyepels Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13612
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13598
+          ],
+          "Replicas": [
+            13777
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13224
+          ],
+          "Replicas": [
+            15116
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14871
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15224
+          ],
+          "Replicas": [
+            16913
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15238
+          ],
+          "Replicas": [
+            16973
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15252
+          ],
+          "Replicas": [
+            16987
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16051
+          ],
+          "Replicas": [
+            20999
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "WAR",
+      "Name": "Minos Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13613
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13599
+          ],
+          "Replicas": [
+            13778
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13225
+          ],
+          "Replicas": [
+            15117
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14872
+          ],
+          "Replicas": [
+            15895
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15225
+          ],
+          "Replicas": [
+            16914
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15239
+          ],
+          "Replicas": [
+            16974
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15253
+          ],
+          "Replicas": [
+            16988
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16052
+          ],
+          "Replicas": [
+            21000
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "DRG",
+      "Name": "Areadbhar Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13614
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13600
+          ],
+          "Replicas": [
+            13779
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13226
+          ],
+          "Replicas": [
+            15118
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14873
+          ],
+          "Replicas": [
+            15896
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15226
+          ],
+          "Replicas": [
+            16915
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15240
+          ],
+          "Replicas": [
+            16975
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15254
+          ],
+          "Replicas": [
+            16989
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16053
+          ],
+          "Replicas": [
+            21001
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "BRD",
+      "Name": "Terpander Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13615
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13601
+          ],
+          "Replicas": [
+            13780
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13227
+          ],
+          "Replicas": [
+            15119
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14874
+          ],
+          "Replicas": [
+            15897
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15227
+          ],
+          "Replicas": [
+            16916
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15241
+          ],
+          "Replicas": [
+            16976
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15255
+          ],
+          "Replicas": [
+            16990
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16054
+          ],
+          "Replicas": [
+            21002
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "NIN",
+      "Name": "Sandungs Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13616
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13602
+          ],
+          "Replicas": [
+            13781
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13228
+          ],
+          "Replicas": [
+            15120
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14875
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15228
+          ],
+          "Replicas": [
+            16917
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15242
+          ],
+          "Replicas": [
+            16977
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15256
+          ],
+          "Replicas": [
+            16991
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16055
+          ],
+          "Replicas": [
+            21003
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "DRK",
+      "Name": "Cronus Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13617
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13603
+          ],
+          "Replicas": [
+            13782
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13229
+          ],
+          "Replicas": [
+            15121
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14876
+          ],
+          "Replicas": [
+            15899
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15229
+          ],
+          "Replicas": [
+            16918
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15243
+          ],
+          "Replicas": [
+            16978
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15257
+          ],
+          "Replicas": [
+            16992
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16056
+          ],
+          "Replicas": [
+            21004
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "MCH",
+      "Name": "Deathlocke Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13618
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13604
+          ],
+          "Replicas": [
+            13783
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13230
+          ],
+          "Replicas": [
+            15122
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14877
+          ],
+          "Replicas": [
+            15900
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15230
+          ],
+          "Replicas": [
+            16919
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15244
+          ],
+          "Replicas": [
+            16979
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15258
+          ],
+          "Replicas": [
+            16993
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16057
+          ],
+          "Replicas": [
+            21005
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "WHM",
+      "Name": "Sindri Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13619
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13605
+          ],
+          "Replicas": [
+            13784
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13231
+          ],
+          "Replicas": [
+            15123
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14878
+          ],
+          "Replicas": [
+            15901
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15231
+          ],
+          "Replicas": [
+            16920
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15245
+          ],
+          "Replicas": [
+            16980
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15259
+          ],
+          "Replicas": [
+            16994
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16058
+          ],
+          "Replicas": [
+            21006
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "BLM",
+      "Name": "Kaladanda Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13620
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13606
+          ],
+          "Replicas": [
+            13785
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13232
+          ],
+          "Replicas": [
+            15124
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14879
+          ],
+          "Replicas": [
+            15902
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15232
+          ],
+          "Replicas": [
+            16921
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15246
+          ],
+          "Replicas": [
+            16981
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15260
+          ],
+          "Replicas": [
+            16995
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16059
+          ],
+          "Replicas": [
+            21007
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "SMN",
+      "Name": "Mimesis Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13621
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13607
+          ],
+          "Replicas": [
+            13786
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13233
+          ],
+          "Replicas": [
+            15125
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14880
+          ],
+          "Replicas": [
+            15903
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15233
+          ],
+          "Replicas": [
+            16922
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15247
+          ],
+          "Replicas": [
+            16982
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15261
+          ],
+          "Replicas": [
+            16996
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16060
+          ],
+          "Replicas": [
+            21008
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "SCH",
+      "Name": "Anabasis Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13622
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13608
+          ],
+          "Replicas": [
+            13787
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13234
+          ],
+          "Replicas": [
+            15126
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14881
+          ],
+          "Replicas": [
+            15904
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15234
+          ],
+          "Replicas": [
+            16923
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15248
+          ],
+          "Replicas": [
+            16983
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15262
+          ],
+          "Replicas": [
+            16997
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16061
+          ],
+          "Replicas": [
+            21009
+          ]
+        }
+      ]
+    },
+    {
+      "Job": "AST",
+      "Name": "Canopus Lux",
+      "Stages": [
+        {
+          "Number": 1,
+          "Items": [
+            13623
+          ],
+          "Replicas": []
+        },
+        {
+          "Number": 2,
+          "Items": [
+            13609
+          ],
+          "Replicas": [
+            13788
+          ]
+        },
+        {
+          "Number": 3,
+          "Items": [
+            13235
+          ],
+          "Replicas": [
+            15127
+          ]
+        },
+        {
+          "Number": 4,
+          "Items": [
+            14882
+          ],
+          "Replicas": [
+            15905
+          ]
+        },
+        {
+          "Number": 5,
+          "Items": [
+            15235
+          ],
+          "Replicas": [
+            16924
+          ]
+        },
+        {
+          "Number": 6,
+          "Items": [
+            15249
+          ],
+          "Replicas": [
+            16984
+          ]
+        },
+        {
+          "Number": 7,
+          "Items": [
+            15263
+          ],
+          "Replicas": [
+            16998
+          ]
+        },
+        {
+          "Number": 8,
+          "Items": [
+            16062
+          ],
+          "Replicas": [
+            21010
+          ]
+        }
+      ]
+    }
+  ],
+  "Quests": [
+    {
+      "Id": 67747,
+      "Name": "An Unexpected Proposal"
+    },
+    {
+      "Id": 67748,
+      "Name": " Soul without Life"
+    },
+    {
+      "Id": 67749,
+      "Name": " Toughening Up"
+    },
+    {
+      "Id": 67750,
+      "Name": " Coming into Its Own"
+    },
+    {
+      "Id": 67820,
+      "Name": " Finding Your Voice"
+    },
+    {
+      "Id": 67864,
+      "Name": " A Dream Fulfilled"
+    },
+    {
+      "Id": 67915,
+      "Name": " Future Proof"
+    },
+    {
+      "Id": 67932,
+      "Name": " Born Again Anima"
+    },
+    {
+      "Id": 67933,
+      "Name": "Some Assembly Required"
+    },
+    {
+      "Id": 67934,
+      "Name": "Body and Soul"
+    },
+    {
+      "Id": 67939,
+      "Name": "Words of Wisdom"
+    },
+    {
+      "Id": 67940,
+      "Name": " Best Friends Forever"
+    }
+  ],
+  "Duties": [
+    {
+      "Id": 27,
+      "Name": "Snowcloak",
+      "Territory": 1062,
+      "Stage": 2,
+      "Order": 0
+    },
+    {
+      "Id": 28,
+      "Name": "Sastasha (Hard)",
+      "Territory": 387,
+      "Stage": 2,
+      "Order": 1
+    },
+    {
+      "Id": 26,
+      "Name": "the Sunken Temple of Qarn (Hard)",
+      "Territory": 367,
+      "Stage": 2,
+      "Order": 2
+    },
+    {
+      "Id": 32,
+      "Name": "the Keeper of the Lake",
+      "Territory": 1063,
+      "Stage": 2,
+      "Order": 3
+    },
+    {
+      "Id": 30,
+      "Name": "the Wanderer's Palace (Hard)",
+      "Territory": 188,
+      "Stage": 2,
+      "Order": 4
+    },
+    {
+      "Id": 29,
+      "Name": "Amdapor Keep (Hard)",
+      "Territory": 189,
+      "Stage": 2,
+      "Order": 5
+    },
+    {
+      "Id": 36,
+      "Name": "the Dusk Vigil",
+      "Territory": 1366,
+      "Stage": 2,
+      "Order": 6
+    },
+    {
+      "Id": 37,
+      "Name": "Sohm Al",
+      "Territory": 1064,
+      "Stage": 2,
+      "Order": 7
+    },
+    {
+      "Id": 39,
+      "Name": "the Aery",
+      "Territory": 1065,
+      "Stage": 2,
+      "Order": 8
+    },
+    {
+      "Id": 34,
+      "Name": "the Vault",
+      "Territory": 1066,
+      "Stage": 2,
+      "Order": 9
+    },
+    {
+      "Id": 140,
+      "Name": "the Lost City of Amdapor (Hard)",
+      "Territory": 519,
+      "Stage": 7,
+      "Order": 10
+    },
+    {
+      "Id": 196,
+      "Name": "the Great Gubal Library (Hard)",
+      "Territory": 578,
+      "Stage": 7,
+      "Order": 11
+    },
+    {
+      "Id": 221,
+      "Name": "Sohm Al (Hard)",
+      "Territory": 617,
+      "Stage": 7,
+      "Order": 12
+    },
+    {
+      "Id": 59,
+      "Name": "the Bowl of Embers (Hard)",
+      "Territory": 292,
+      "Stage": 8,
+      "Order": 13
+    },
+    {
+      "Id": 61,
+      "Name": "the Howling Eye (Hard)",
+      "Territory": 294,
+      "Stage": 8,
+      "Order": 14
+    },
+    {
+      "Id": 60,
+      "Name": "the Navel (Hard)",
+      "Territory": 293,
+      "Stage": 8,
+      "Order": 15
+    },
+    {
+      "Id": 66,
+      "Name": "Thornmarch (Hard)",
+      "Territory": 1067,
+      "Stage": 8,
+      "Order": 16
+    },
+    {
+      "Id": 72,
+      "Name": "the Whorleater (Hard)",
+      "Territory": 281,
+      "Stage": 8,
+      "Order": 17
+    },
+    {
+      "Id": 77,
+      "Name": "the Striking Tree (Hard)",
+      "Territory": 374,
+      "Stage": 8,
+      "Order": 18
+    },
+    {
+      "Id": 79,
+      "Name": "the Akh Afah Amphitheatre (Hard)",
+      "Territory": 377,
+      "Stage": 8,
+      "Order": 19
+    },
+    {
+      "Id": 86,
+      "Name": "Thok ast Thok (Hard)",
+      "Territory": 432,
+      "Stage": 8,
+      "Order": 20
+    },
+    {
+      "Id": 88,
+      "Name": "the Limitless Blue (Hard)",
+      "Territory": 436,
+      "Stage": 8,
+      "Order": 21
+    },
+    {
+      "Id": 134,
+      "Name": "Containment Bay S1T7",
+      "Territory": 517,
+      "Stage": 8,
+      "Order": 22
+    },
+    {
+      "Id": 183,
+      "Name": "Containment Bay P1T6",
+      "Territory": 576,
+      "Stage": 8,
+      "Order": 23
+    },
+    {
+      "Id": 223,
+      "Name": "Containment Bay Z1T9",
+      "Territory": 637,
+      "Stage": 8,
+      "Order": 24
+    }
+  ],
+  "Sources": [
+    "https://ffxiv.consolegameswiki.com/wiki/Anima_Weapons/Quest",
+    "https://ffxiv.consolegameswiki.com/wiki/Reconditioned_Anima_Weapons/Quest",
+    "https://ffxiv.consolegameswiki.com/wiki/Complete_Anima_Weapons/Quest"
+  ]
+}

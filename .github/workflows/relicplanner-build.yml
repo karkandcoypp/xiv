@@ -1,0 +1,43 @@
+name: Build Relic Planner
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['RelicPlanner/**', '.github/workflows/relicplanner-build.yml']
+  pull_request:
+    paths: ['RelicPlanner/**', '.github/workflows/relicplanner-build.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-dotnet@v6.0.0
+        with:
+          dotnet-version: '10.0.402'
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check shared publication helpers
+        run: |
+          python -m unittest discover -s tools/tests -v
+          if ($LASTEXITCODE -ne 0) { throw 'Publication checks failed' }
+      - name: Install Dalamud API 15 development files
+        run: |
+          $directory = Join-Path $env:RUNNER_TEMP 'Dalamud'
+          Invoke-WebRequest 'https://goatcorp.github.io/dalamud-distrib/latest.zip' -OutFile "$env:RUNNER_TEMP/dalamud.zip"
+          Expand-Archive "$env:RUNNER_TEMP/dalamud.zip" -DestinationPath $directory -Force
+          "DALAMUD_HOME=$directory" >> $env:GITHUB_ENV
+      - name: Build, check and package
+        run: ./RelicPlanner/build.ps1 -DalamudHome $env:DALAMUD_HOME
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: RelicPlanner-0.2.0
+          path: |
+            RelicPlanner/artifacts/RelicPlanner-0.2.0.zip
+            RelicPlanner/artifacts/SHA256.txt
+            RelicPlanner/docs/test-results.txt
+            RelicPlanner/docs/ui-test-results.txt
+          if-no-files-found: error
