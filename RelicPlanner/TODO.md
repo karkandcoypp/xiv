@@ -1,4 +1,4 @@
-# TODO / acceptance status — 0.2.0, 2026-12-07
+# TODO / acceptance status — 0.2.2
 
 ## Implemented and checked offline
 
@@ -10,6 +10,9 @@
 - [x] Schema 1/2 migration, shared progress persistence, per-series final-stage analytics, original detection for all 95 final sets.
 - [x] Sequential Alexandrite maps and paid-but-unfinished book/Mahatma accounting; no bulk-buy or automatic completion claims.
 - [x] Offline build, regression checks, native ImGui smoke cases, catalog verification, release ZIP/checksum and installation instructions.
+- [x] Simplified daily UI: current weapon, next stage result, buy-now list, queue-wide savings list, and advanced screens under More.
+- [x] Today shows fully affordable purchases, budget blockers, and the next eligible target independently of the advanced plan scope.
+- [x] Six series cards, Now/Later shopping, currency savings after reserves, and retainer pickups with snapshot freshness.
 
 ## Requires a running game / acceptance remains open
 
@@ -24,6 +27,6 @@
 - [x] Growth/Light, per-weapon quest credit, closed dresser/armoire and special activity gauges: documented manual fallback. Automatic adapters remain optional, pending a verified stable interface.
 - [ ] Exhaustive activity-level objectives (individual books/FATE enemies/Knowledge Crystal enemies), crafting ingredient expansion and every optional vendor/farm route. Current quest-specific counters and source instructions are usable manual fallbacks; no guessed IDs, drop counts or market prices.
 - [ ] Globally optimal cross-currency/farming solver; current planner is deterministic queue-first with selectable routes and independent budgets.
-- [x] Phase 5 publication integration: shared repository entry, rp-v tags, package validation and dedicated hosted build workflow. Publication authorized by the user; live acceptance remains separate.
+- [ ] Phase 5 external publication/hosted CI: not requested. Local package is ready for manual in-game acceptance.
 
 Do not mark live-only checks completed from offline fixtures. Combat relics are the six series in SPEC.md; relic crafting/gathering tools and field-operation armor are outside that catalog.

@@ -37,3 +37,4 @@
 ## Explicit scope limits
 
 No verified automatic accessor for Growth, treated sand, Light or per-weapon quest credit: manual fallback is the shipping capability. No closed dresser/armoire reads. No market-board prices. Scrip balances are manual; token and Moonstone routes use checked prices. Optional NPC coordinates are only supplied where a source was checked; missing coordinates are not invented. All six combat series are present. Individual special quest objectives use manual counters/instructions; crafting subrecipes, exhaustive optional routes and global optimization remain tracked in TODO.md. These limits prevent claiming unconditional completion of every long-term requirement in the specification.
+

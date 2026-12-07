@@ -17,3 +17,4 @@ for series in ['manderville','resistance','eureka','zodiac','phantom']:
  for table in main.find_all('table'): table.decompose()
  (p/f'research/{series}-text.txt').write_text(main.get_text('\n',strip=True),encoding='utf-8')
  print(series,[(x['Heading'],len(x['Items']),sorted(set(i['Level'] for i in x['Items']))) for x in parts])
+

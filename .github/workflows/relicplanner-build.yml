@@ -34,9 +34,9 @@ jobs:
         run: ./RelicPlanner/build.ps1 -DalamudHome $env:DALAMUD_HOME
       - uses: actions/upload-artifact@v7.0.2
         with:
-          name: RelicPlanner-0.2.0
+          name: RelicPlanner
           path: |
-            RelicPlanner/artifacts/RelicPlanner-0.2.0.zip
+            RelicPlanner/artifacts/RelicPlanner-*.zip
             RelicPlanner/artifacts/SHA256.txt
             RelicPlanner/docs/test-results.txt
             RelicPlanner/docs/ui-test-results.txt

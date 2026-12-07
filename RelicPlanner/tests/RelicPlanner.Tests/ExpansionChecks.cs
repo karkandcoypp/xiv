@@ -102,6 +102,105 @@ static class ExpansionChecks
             if (p.For(w.Key).Stage != w.Stages.Length) throw new Exception("Auto detector failed " + w.Key);
         }
         check(true,"all 95 final original sets detected using actual IDs");
+        p = Make("AST");
+        p.For("AST").Stage = 1;
+        var stagePlan = Calc(p);
+        var daily = DailySummaryBuilder.Build(c, p, stagePlan, now)!;
+        check(daily.NextStage == 2 && daily.Later.Any(r => r.Target == "AST" && r.Stage > 2), "daily plan partitions current and later stages");
+
+        p = Make("Manderville:AST", "Manderville:PLD");
+        p.For("Manderville:AST").Stage = 3;
+        p.For("Manderville:PLD").Stage = 3;
+        p.Balances["Poetics"] = 1500;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.BuyNow.Single() is { Buy: 3, Remaining: 0, Cost: 1500, Currency: "Poetics" },
+            "a fully affordable next-stage purchase remains visible");
+        check(daily.Later.Single() is { Target: "Manderville:PLD", Action: "No budget" },
+            "later targets see the budget left after current purchases");
+        check(daily.Savings.Single() is { Required: 3000, Balance: 1500, ToSave: 1500 },
+            "queue savings subtract the current spendable balance just once");
+        p.Balances["Poetics"] = 500;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.BuyNow.Single() is { Buy: 1, Remaining: 2, Cost: 500 } && daily.Savings.Single().ToSave == 2500,
+            "partial purchase preserves the remaining material deficit and savings goal");
+        p.Balances["Poetics"] = 0;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.BuyNow.Single().Action == "No budget" && daily.Savings.Single().ToSave == 3000,
+            "zero budget still shows purchase blocker and full savings target");
+        p.Balances.Remove("Poetics");
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.BuyNow.Single().Action == "Unknown balance" && daily.Savings.Single() is { Required: 3000, ToSave: null },
+            "unknown balance preserves total cost while amount to save is unknown");
+        p.Balances["Poetics"] = 1800;
+        p.CurrencyReserves["Poetics"] = 300;
+        check(DailySummaryBuilder.Build(c, p, Calc(p), now)!.Savings.Single().ToSave == 1500,
+            "savings respects currency reserves");
+        p.For("Manderville:AST").Paused = true;
+        var queued = Calc(p);
+        p.Scope = "Current";
+        check(Calc(p).Rows.Single() is { Target: "Manderville:PLD", Buy: 3 },
+            "Current scope itself skips a paused queue head");
+        foreach (var scope in new[] { "Current", "Next", "Collection" })
+        {
+            p.Scope = scope;
+            daily = DailySummaryBuilder.Build(c, p, queued, now)!;
+            check(daily.Target == "Manderville:PLD" && daily.BuyNow.Single().Buy == 3,
+                $"paused first target does not hide current actions in {scope} scope");
+        }
+        p.For("Manderville:PLD").Confirmed = false;
+        check(DailySummaryBuilder.Build(c, p, queued, now) == null, "daily summary requires a confirmed current target");
+
+        p = Make("AST", "Manderville:AST", "Zodiac:PLD");
+        check(QueueOrder.Move(p.Queue, "Manderville:AST", "AST") &&
+            p.Queue.SequenceEqual(new[] { "Manderville:AST", "AST", "Zodiac:PLD" }) &&
+            DailySummaryBuilder.Build(c, p, Calc(p), now)?.Target == "Manderville:AST",
+            "cross-series drop moves a target to the first slot and updates the daily plan");
+        check(QueueOrder.Move(p.Queue, "Manderville:AST", "Zodiac:PLD") &&
+            p.Queue.SequenceEqual(new[] { "AST", "Zodiac:PLD", "Manderville:AST" }),
+            "cross-series drop works in both directions");
+        check(!QueueOrder.Move(p.Queue, "AST", "AST") && !QueueOrder.Move(p.Queue, "AST", "missing") &&
+            p.Queue.SequenceEqual(new[] { "AST", "Zodiac:PLD", "Manderville:AST" }),
+            "invalid drops do not change the queue");
+
+        p = Make("Manderville:AST");
+        p.For("Manderville:AST").Stage = 3;
+        var relicMaterial = Calc(p).Rows.Single().Item;
+        p.Containers["player"] = new("player", "Player", now, 1, true, true, false, [new(0, relicMaterial, 1, false)]);
+        p.Containers["retainer:1"] = new("retainer:1", "Retainer 1", now, 1, true, false, false, [new(0, relicMaterial, 5, false)]);
+        p.Reserved[relicMaterial] = 3;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.Pickups.Single() is { Retainer: "Retainer 1", Quantity: 2, Freshness: "Cached" } && !daily.BuyNow.Any(),
+            "pickup covers only allocated stage stock after player stock and reserves");
+        p.Containers["retainer:1"] = p.Containers["retainer:1"] with { Scanned = now.AddDays(-2) };
+        check(DailySummaryBuilder.Build(c, p, Calc(p), now)!.Pickups.Length == 0, "stale retainer cannot produce a pickup");
+        p.Containers["retainer:1"] = p.Containers["retainer:1"] with { Scanned = now, Uncertain = true };
+        check(DailySummaryBuilder.Build(c, p, Calc(p), now)!.Pickups.Length == 0, "uncertain retainer cannot produce a pickup");
+        p.Containers["retainer:1"] = p.Containers["retainer:1"] with { Uncertain = false };
+        p.Manual[relicMaterial] = 6;
+        check(DailySummaryBuilder.Build(c, p, Calc(p), now)!.Pickups.Length == 0, "manual stock cannot be assigned to a retainer");
+        p = Make("Zodiac:PLD");
+        var firewoodStage = Calc(p).Rows.Single(r => r.Item == firewood).Stage;
+        p.For("Zodiac:PLD").Stage = firewoodStage - 1;
+        p.Containers["retainer:1"] = new("retainer:1", "Retainer 1", now, 1, true, true, false,
+            [new(0, firewood, 5, false)]);
+        p.Containers["retainer:2"] = new("retainer:2", "Retainer 2", now, 1, true, false, false,
+            [new(0, firewood, 1, true)]);
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.Pickups.Single(x => x.Item == firewood) is { Retainer: "Retainer 2", Hq: true, Quantity: 1 },
+            "HQ pickup points to the correct retainer even when another holds NQ");
+        p.Containers.Remove("retainer:1");
+        p.Containers["player"] = new("player", "Player", now, 1, true, true, false, [new(0, firewood, 5, false)]);
+        p.Reserved[firewood] = 5;
+        var pickupPlan = Calc(p);
+        check(pickupPlan.Rows.Single(r => r.Item == firewood).OwnedHq == 1 &&
+            DailySummaryBuilder.Build(c, p, pickupPlan, now)!.Pickups.Single(x => x.Item == firewood)
+                is { Retainer: "Retainer 2", Hq: true, Quantity: 1 },
+            "a reserve covered by player NQ does not hide a retainer HQ pickup");
+        p.Reserved[firewood] = 6;
+        pickupPlan = Calc(p);
+        check(pickupPlan.Rows.Single(r => r.Item == firewood).OwnedHq == 0 &&
+            !DailySummaryBuilder.Build(c, p, pickupPlan, now)!.Pickups.Any(x => x.Item == firewood),
+            "only reserve beyond the NQ stock reduces available HQ");
         p = Make(c.Weapons.Select(w=>w.Key).ToArray());
         var random = new Random(9005);
         for (var i=0;i<100;i++)

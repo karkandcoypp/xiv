@@ -53,6 +53,7 @@ public sealed class Profile
     public int Schema { get; set; } = 3;
     public ulong CharacterId { get; set; }
     public string Name { get; set; } = "";
+    public string CatalogVersion { get; set; } = "";
     public Dictionary<string, Progress> Progress { get; set; } = [];
     public List<string> Queue { get; set; } = [];
     public Dictionary<string, Container> Containers { get; set; } = [];
@@ -98,6 +99,24 @@ public static class HistoryAnalytics
     }
 }
 public sealed record PlanRow(string Target, int Stage, uint Item, long Required, long Owned,
-    long Missing, long Buy, long Remaining, string Source, string Currency, long Cost, string Action, long AllocatedPlanned = 0, string Label = "");
+    long Missing, long Buy, long Remaining, string Source, string Currency, long Cost, string Action,
+    long AllocatedPlanned = 0, string Label = "", long OwnedHq = 0);
+public enum PlanRowKind { Material, Activity }
+public static class PlanRowExtensions
+{
+    public static PlanRowKind Kind(this PlanRow row) => row.Item == 0 ? PlanRowKind.Activity : PlanRowKind.Material;
+    public static string DisplayName(this PlanRow row, Catalog catalog) => row.Label != "" ? row.Label : catalog.Name(row.Item);
+    public static bool IsPurchase(this PlanRow row) => row.Cost > 0 || row.Action is "Buy" or "Buy sequentially" or "Exchange" or "No budget" or "Unknown balance";
+}
 public sealed record Plan(PlanRow[] Rows, Dictionary<string, long> Spent,
     Dictionary<string, long> RemainingBudget, Dictionary<string, double?> Readiness, string[] Warnings, bool Preliminary);
+public sealed record CurrencyGoal(string Currency, long Required, long? Balance, long Reserved)
+{
+    public long? ToSave => Balance is long balance ? Math.Max(0, Required - Math.Max(0, balance - Reserved)) : null;
+}
+public sealed record RetainerPickup(uint Item, string Retainer, long Quantity, bool Hq, string Freshness);
+public sealed record DailySummary(string Target, int CurrentStage, int NextStage, PlanRow[] Now, PlanRow[] Later,
+    RetainerPickup[] Pickups, CurrencyGoal[] Savings, double? CurrentReadiness, bool Preliminary)
+{
+    public IEnumerable<PlanRow> BuyNow => Now.Where(r => r.IsPurchase());
+}

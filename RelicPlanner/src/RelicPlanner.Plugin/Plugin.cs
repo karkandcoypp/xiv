@@ -28,6 +28,8 @@ public sealed class Plugin : IDalamudPlugin
     internal readonly Catalog Catalog = CatalogLoader.LoadAll();
     internal Profile? Profile;
     internal Plan? Plan;
+    internal Plan? QueuePlan;
+    internal DailySummary? Daily;
     internal readonly GameReader Reader;
     internal readonly Dictionary<uint, string> LocalNames = [];
     internal readonly Dictionary<uint, ItemDef> ItemLookup;
@@ -46,7 +48,7 @@ public sealed class Plugin : IDalamudPlugin
     private readonly MainWindow window;
     private readonly string command;
     private Task<Profile>? loading;
-    private Task<(long Version, ulong Id, Plan Plan, Plan Poetics, Plan Gc, double Ms, MaterialSummary[] Materials, Dictionary<uint, long> Totals, string[] Storage)>? work;
+    private Task<(long Version, ulong Id, Plan Plan, Plan QueuePlan, DailySummary? Daily, Plan Poetics, Plan Gc, double Ms, MaterialSummary[] Materials, Dictionary<uint, long> Totals, string[] Storage)>? work;
     private Task saveTail = Task.CompletedTask;
     private readonly object saveGate = new();
     private readonly Dictionary<ulong, Profile> pendingSaves = [];
@@ -100,7 +102,7 @@ public sealed class Plugin : IDalamudPlugin
         if (Profile == null) return;
         Profile.Log("Duty observed", $"Territory {args.TerritoryType}; job {Player.ClassJob.Value.Abbreviation}; manual quest credit required", "Auto observation, not credit"); Changed();
     }
-    internal void Changed() { version++; dirty = true; dirtyAt = DateTimeOffset.UtcNow; Plan = null; PoeticsComparison = GcComparison = null; }
+    internal void Changed() { version++; dirty = true; dirtyAt = DateTimeOffset.UtcNow; Plan = null; QueuePlan = null; Daily = null; PoeticsComparison = GcComparison = null; }
     internal void Checkpoint() { if (Profile != null) undo = ProfileStore.Clone(Profile); }
     internal void Undo() { if (undo?.CharacterId != currentId) return; ReplaceProfile(undo); undo = null; }
     internal void ReplaceProfile(Profile replacement)
@@ -120,7 +122,7 @@ public sealed class Plugin : IDalamudPlugin
             if (id != currentId)
             {
                 if (Profile != null) QueueSave(ProfileStore.Clone(Profile));
-                currentId = id; Profile = null; Plan = null; PoeticsComparison = GcComparison = null; undo = null;
+                currentId = id; Profile = null; Plan = null; QueuePlan = null; Daily = null; PoeticsComparison = GcComparison = null; undo = null;
                 Materials = []; KnownTotals = []; StorageLines = []; HistorySummaries = [];
                 version++; dirty = false; notifier = new(); ReaderReset();
                 loading = id == 0 ? null : Task.Run(() => Store.Load(id)); Status = id == 0 ? "Logged out" : "Loading profile";
@@ -132,8 +134,10 @@ public sealed class Plugin : IDalamudPlugin
                 if (loaded.CharacterId == currentId)
                 {
                     Profile = loaded; Profile.Name = Player.CharacterName + " @ " + Player.HomeWorld.Value.Name.ToString();
+                    var catalogChanged = Profile.CatalogVersion != "" && Profile.CatalogVersion != Catalog.Version;
+                    Profile.CatalogVersion = Catalog.Version;
                     foreach (var w in Catalog.Weapons) Profile.For(w.Key);
-                    Status = Store.LastError; Changed(); Refresh();
+                    Status = catalogChanged ? $"Catalog updated: {Catalog.Version}; review unfinished requirements." : Store.LastError; Changed(); Refresh();
                 }
             }
             if (work?.IsCompleted == true)
@@ -143,7 +147,7 @@ public sealed class Plugin : IDalamudPlugin
                     var result = work.GetAwaiter().GetResult();
                     if (result.Id == currentId && result.Version == version)
                     {
-                        Plan = result.Plan; PlanMs = result.Ms;
+                        Plan = result.Plan; QueuePlan = result.QueuePlan; Daily = result.Daily; PlanMs = result.Ms;
                         Materials = result.Materials; KnownTotals = result.Totals; StorageLines = result.Storage;
                         PoeticsComparison = result.Poetics; GcComparison = result.Gc;
                     }
@@ -180,6 +184,8 @@ public sealed class Plugin : IDalamudPlugin
                 {
                     var sw = Stopwatch.StartNew(); var planner = new Planner(Catalog);
                     var plan = planner.Calculate(snapshot, now, token);
+                    var queueSnapshot = ProfileStore.Clone(snapshot); queueSnapshot.Scope = "Queue";
+                    var queuePlan = snapshot.Scope == "Queue" ? plan : planner.Calculate(queueSnapshot, now, token);
                     var alternate = ProfileStore.Clone(snapshot);
                     alternate.Strategy = "Poetics";
                     var poetics = snapshot.Strategy == "Poetics" ? plan : planner.Calculate(alternate, now, token);
@@ -190,7 +196,8 @@ public sealed class Plugin : IDalamudPlugin
                     var materials = ids.Select(item => new MaterialSummary(item, totals.GetValueOrDefault(item), snapshot.Reserved.GetValueOrDefault(item), plan.Rows.Where(r => r.Item == item).Sum(r => r.Required), plan.Rows.Where(r => r.Item == item).Sum(r => r.Missing),
                         snapshot.Containers.Values.Where(c => c.Slots.Any(s => s.Item == item)).Select(c => $"{c.Name}: {c.Slots.Where(s => s.Item == item).Sum(s => s.Quantity)} · {InventoryState.Freshness(c, now, snapshot.StaleHours)} · {c.Scanned.ToLocalTime():g}").ToArray())).ToArray();
                     var storage = snapshot.Containers.Values.Where(c => c.Key != "retainer-roster").Select(c => $"{c.Name}: {InventoryState.Freshness(c, now, snapshot.StaleHours)} · " + (c.Complete ? $"{c.Slots.Sum(s => s.Quantity)} · {c.Scanned.ToLocalTime():g}" : "? · —")).ToArray();
-                    return (capturedVersion, snapshot.CharacterId, plan, poetics, gc, sw.Elapsed.TotalMilliseconds, materials, totals, storage);
+                    var daily = DailySummaryBuilder.Build(Catalog, snapshot, queuePlan, now, token);
+                    return (capturedVersion, snapshot.CharacterId, plan, queuePlan, daily, poetics, gc, sw.Elapsed.TotalMilliseconds, materials, totals, storage);
                 }, token);
             }
             if (now >= nextMetrics)

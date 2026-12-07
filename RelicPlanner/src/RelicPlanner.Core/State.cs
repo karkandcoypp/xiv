@@ -2,6 +2,12 @@ namespace RelicPlanner.Core;
 
 public static class InventoryState
 {
+    public static (long Nq, long Hq) SplitReserve(long total, long hq, long reserved)
+    {
+        var nqReserve = Math.Min(total - hq, reserved);
+        return (nqReserve, Math.Min(hq, reserved - nqReserve));
+    }
+
     public static bool PublishBatch(Profile p, ulong character, IReadOnlyList<Container> incoming, bool changedEvent, DateTimeOffset now)
     {
         // Validate the entire observation before changing any cache or publishing any page group.
@@ -53,6 +59,18 @@ public static class InventoryState
     }
     public static string Freshness(Container c, DateTimeOffset now, int staleHours) =>
         !c.Complete ? "Unknown" : c.Uncertain || now - c.Scanned > TimeSpan.FromHours(staleHours) ? "Stale" : c.Live ? "Live" : "Cached";
+}
+public static class QueueOrder
+{
+    public static bool Move(List<string> queue, string source, string destination)
+    {
+        var from = queue.IndexOf(source);
+        var to = queue.IndexOf(destination);
+        if (from < 0 || to < 0 || from == to) return false;
+        queue.RemoveAt(from);
+        queue.Insert(to, source);
+        return true;
+    }
 }
 public static class ProgressReducer
 {

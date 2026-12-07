@@ -15,6 +15,7 @@ internal sealed class MainWindow : Window
     internal string Tab = "home";
     private string selected = "AST", search = "", seriesFilter = "All", sort = "Series", dragKey = "";
     private bool unfinished, onlyMissing;
+    private bool showLater, showQueue;
     private Task<Profile>? import;
     private Profile? importCandidate;
     private uint material;
@@ -50,7 +51,7 @@ internal sealed class MainWindow : Window
         ImGui.TextColored(Gold, "RELIC PLANNER");
         if (plugin.Profile == null) { ImGui.TextWrapped(T("Войдите персонажем. Загрузка данных…", "Log in to a character. Loading…")); ImGui.TextWrapped(plugin.Status); return; }
         ImGui.SameLine(); ImGui.TextDisabled(P.Name);
-        var tabs = new[] { ("home", T("Главная", "Dashboard")), ("collection", T("Коллекция", "Collection")), ("shopping", T("Закупки", "Shopping")), ("materials", T("Ресурсы", "Materials")), ("progress", T("Прогресс", "Details")), ("config", T("Настройки", "Settings")), ("debug", T("Диагностика", "Diagnostics")) };
+        var tabs = new[] { ("home", T("Сегодня", "Today")), ("collection", T("Оружие", "Weapons")), ("shopping", T("Покупки", "Shopping")), ("materials", T("Материалы", "Materials")) };
         foreach (var (key, name) in tabs)
         {
             if (key != "home" && ImGui.GetItemRectMax().X + ImGui.GetStyle().ItemSpacing.X + ImGui.CalcTextSize(name).X + ImGui.GetStyle().FramePadding.X * 2 < ImGui.GetWindowPos().X + ImGui.GetWindowWidth() - 15) ImGui.SameLine();
@@ -59,6 +60,14 @@ internal sealed class MainWindow : Window
             if (ImGui.Button(name + "##" + key)) Tab = key;
             if (active) ImGui.PopStyleColor();
             if (ImGui.IsItemHovered()) ImGui.SetTooltip(name);
+        }
+        ImGui.SameLine();
+        ImGui.SetNextItemWidth(125);
+        if (ImGui.BeginCombo("##more", T("Ещё", "More")))
+        {
+            foreach (var (key, name) in new[] { ("progress", T("Прогресс оружия", "Weapon progress")), ("config", T("Настройки", "Settings")), ("debug", T("Диагностика", "Diagnostics")) })
+                if (ImGui.Selectable(name, Tab == key)) Tab = key;
+            ImGui.EndCombo();
         }
         ImGui.Separator();
         if (plugin.IsCalculating) ImGui.TextDisabled(T("Обновление снимка и расчёта…", "Updating snapshot and plan…"));
@@ -79,38 +88,136 @@ internal sealed class MainWindow : Window
     }
     private void Dashboard()
     {
-        var count = C.Weapons.Count(w => P.For(w.Key).Confirmed && P.For(w.Key).Stage == w.Stages.Length);
-        ImGui.TextColored(Gold, T($"Коллекция: {count} / {C.Weapons.Length}", $"Collection: {count} / {C.Weapons.Length}"));
-        ImGui.ProgressBar((float)count / C.Weapons.Length, new(-1, 18), $"{count}/{C.Weapons.Length}");
-        foreach (var group in C.Weapons.GroupBy(w => w.Series))
+        var daily = plugin.Daily;
+        if (daily == null)
         {
-            var done = group.Count(w => P.For(w.Key).Confirmed && P.For(w.Key).Stage == w.Stages.Length);
-            ImGui.ProgressBar((float)done / group.Count(), new(-1, 18), $"{group.Key}: {done}/{group.Count()}");
+            if (plugin.QueuePlan == null) ImGui.TextUnformatted(T("Обновляем план…", "Updating the plan…"));
+            else
+            {
+                ImGui.TextWrapped(T("Добавьте оружие в очередь и подтвердите текущую стадию.", "Add a weapon to the queue and confirm its current stage."));
+                if (ImGui.Button(T("Выбрать оружие", "Choose weapon"))) Tab = "collection";
+            }
         }
-        var poetics = P.Balances.GetValueOrDefault("Poetics");
-        ImGui.TextColored(poetics >= 1800 ? Gold : Green, $"Poetics: {(P.Balances.ContainsKey("Poetics") ? poetics : "Unknown")} / 2000");
-        ImGui.ProgressBar((float)poetics / 2000, new(-1, 18), $"{Math.Max(0, 2000 - poetics)} " + T("до лимита", "until cap"));
-        ImGui.Text($"GC: {(P.Balances.TryGetValue("GC", out var gc) ? gc : "Unknown")} / {(plugin.Reader.GcCap > 0 ? plugin.Reader.GcCap : "Unknown")}     Gil: {(P.Balances.TryGetValue("Gil", out var gil) ? gil : "Unknown")}");
-        var next = P.Queue.FirstOrDefault(key => P.For(key).Stage < C.StageCount(key) && !P.For(key).Paused);
-        if (next == null) ImGui.TextWrapped(T("Добавьте оружие в очередь на вкладке «Коллекция» и подтвердите текущую стадию.", "Add a weapon from Collection, then confirm its current stage."));
         else
         {
-            selected = next; var progress = P.For(selected);
-            ImGui.Spacing(); ImGui.TextColored(Gold, C.Weapons.Single(w => w.Key == selected).Name + " · " + selected);
-            ImGui.Text($"{progress.Stage}/{C.StageCount(selected)} · {progress.Evidence}");
-            if (plugin.Plan?.Readiness.TryGetValue(selected, out var ready) == true && ready != null)
-                ImGui.ProgressBar((float)ready, new(-1, 18), T($"Материалы: {ready:P0} (верхняя граница)", $"Materials: {ready:P0} (upper bound)"));
-            if (ImGui.Button(T("Открыть прогресс", "Open details"))) Tab = "progress";
+            var weapon = C.Weapon(daily.Target);
+            Section(T("Сейчас делаю", "Current weapon"));
+            ImGui.TextColored(Gold, weapon.Name + " · " + weapon.Job);
+            ImGui.TextUnformatted(weapon.Series + "  ·  " + T($"Стадия {daily.CurrentStage} из {weapon.Stages.Length}", $"Stage {daily.CurrentStage} of {weapon.Stages.Length}"));
+            if (daily.CurrentReadiness != null) ImGui.ProgressBar((float)daily.CurrentReadiness.Value, new(-1, 18), T($"Ресурсы этапа: {daily.CurrentReadiness:P0}", $"Stage resources: {daily.CurrentReadiness:P0}"));
+            if (ImGui.Button(T("Открыть прогресс", "Open progress"))) { selected = daily.Target; Tab = "progress"; }
+            ImGui.Spacing();
+            Section(T($"Действия для этапа {daily.NextStage}", $"Actions for stage {daily.NextStage}"));
+            DrawStageActions(daily, 4);
+            if (ImGui.Button(T("Все действия этапа", "All stage actions"))) { showLater = false; Tab = "shopping"; }
+            ImGui.Spacing();
+            Section(T("Копить дальше по очереди", "Savings for the queue"));
+            DrawSavings(daily, 3);
+            if (ImGui.Button(T("План на потом", "Later plan"))) { showLater = true; Tab = "shopping"; }
         }
-        ImGui.Spacing(); Storage();
-        if (ImGui.Button(T("Обновить доступные данные", "Refresh accessible data"))) plugin.Refresh();
-        ImGui.TextWrapped(T("Неполные или устаревшие остатки требуют проверки. Предметы у ретейнеров нужно забрать вручную.", "Incomplete or stale storage requires review. Retrieve retainer items manually."));
+        ImGui.Separator();
+        var poetics = P.Balances.GetValueOrDefault("Poetics");
+        var completed = C.Weapons.Count(w => P.For(w.Key).Confirmed && P.For(w.Key).Stage == w.Stages.Length);
+        ImGui.Text(T($"Poetics: {(P.Balances.ContainsKey("Poetics") ? poetics.ToString("N0") : "?")} / 2 000", $"Poetics: {(P.Balances.ContainsKey("Poetics") ? poetics.ToString("N0") : "?")} / 2,000"));
+        ImGui.SameLine(); ImGui.TextDisabled(T($"Коллекция {completed}/{C.Weapons.Length}", $"Collection {completed}/{C.Weapons.Length}"));
+        if (daily?.Preliminary == true) ImGui.TextColored(Gold, T("Остатки неполные, план предварительный.", "Some storage is unknown. This plan is preliminary."));
+        if (ImGui.Button(T("Обновить данные", "Refresh data"))) plugin.Refresh();
     }
+
+    private static void Section(string title)
+    {
+        ImGui.Separator();
+        ImGui.TextColored(Gold, title);
+    }
+
+    private void DrawStageActions(DailySummary daily, int limit)
+    {
+        var actions = daily.Now.OrderBy(r => Blocked(r) ? 2 : r.IsPurchase() ? 0 : 1).ToArray();
+        var readyPurchases = actions.TakeWhile(r => r.IsPurchase() && !Blocked(r)).ToArray();
+        var displayed = 0;
+        // Give a pickup a visible slot even on stages with several purchases.
+        foreach (var row in readyPurchases.Take(daily.Pickups.Length > 0 ? limit - 1 : limit))
+        {
+            DrawAction(row);
+            displayed++;
+        }
+        foreach (var pickup in daily.Pickups.Take(limit - displayed).ToArray())
+        {
+            var quality = pickup.Hq ? " [HQ]" : "";
+            ImGui.TextWrapped($"{T("Забрать у ретейнера", "Pick up from retainer")}  ·  {pickup.Quantity:N0} × {C.Name(pickup.Item)}{quality}  ·  {pickup.Retainer}");
+            if (ImGui.IsItemHovered()) ImGui.SetTooltip(pickup.Freshness == "Live" ? T("Инвентарь открыт", "Inventory open") : T("По последнему снимку", "From last snapshot"));
+            displayed++;
+        }
+        foreach (var row in actions.Skip(Math.Min(readyPurchases.Length, daily.Pickups.Length > 0 ? limit - 1 : limit)).Take(limit - displayed).ToArray())
+        {
+            DrawAction(row);
+            displayed++;
+        }
+        var total = actions.Length + daily.Pickups.Length;
+        if (total == 0) ImGui.TextDisabled(T("На этом этапе нет действий в плане.", "No planned actions for this stage."));
+        else if (total > displayed) ImGui.TextDisabled(T($"Ещё {total - displayed} в плане этапа", $"{total - displayed} more in the stage plan"));
+    }
+
+    private static bool Blocked(PlanRow row) => row.Action is "No budget" or "Unknown balance" or
+        "Unlock" or "Unlock exchange" or "Check storage" || row.Action == "Exchange" && row.Buy == 0;
+
+    private void DrawAction(PlanRow row, bool later = false)
+    {
+        var label = row.Cost > 0 ? Action(row.Action == "Activity / sequential" ? "Buy sequentially" : row.Action) :
+            row.Action == "Exchange" && row.Buy == 0 ? T("Нужны компоненты", "Components needed") : Action(row.Action);
+        var quantity = row.Buy > 0 ? row.Buy : row.Remaining;
+        var cost = row.Cost > 0 ? $"  ·  {row.Cost:N0} {row.Currency}" : "";
+        var remainder = row.Item != 0 && row.Buy > 0 && row.Remaining > 0
+            ? T($"  ·  ещё нужно {row.Remaining:N0}", $"  ·  {row.Remaining:N0} still needed") : "";
+        var context = later ? $"  ·  {C.Weapon(row.Target).Name} / {row.Stage}" : "";
+        ImGui.TextColored(Blocked(row) ? Gold : Green, label);
+        ImGui.SameLine();
+        ImGui.TextWrapped($"{quantity:N0} × {row.DisplayName(C)}{cost}{remainder}{context}");
+        if (ImGui.IsItemHovered() && row.Source != "") ImGui.SetTooltip(row.Source);
+    }
+
+    private void DrawSavings(DailySummary daily, int limit)
+    {
+        if (daily.Savings.Length == 0) ImGui.TextDisabled(T("В очереди нет расходов по выбранным маршрутам.", "No currency costs on the selected routes."));
+        foreach (var goal in daily.Savings.Take(limit))
+        {
+            var balance = goal.Balance?.ToString("N0") ?? "?";
+            var needed = goal.ToSave?.ToString("N0") ?? "?";
+            ImGui.TextWrapped(T(
+                $"{goal.Currency}  ·  накопить {needed}  ·  всего нужно {goal.Required:N0}  ·  баланс {balance}  ·  резерв {goal.Reserved:N0}",
+                $"{goal.Currency}  ·  save {needed}  ·  total needed {goal.Required:N0}  ·  balance {balance}  ·  reserved {goal.Reserved:N0}"));
+        }
+    }
+
     private void Collection()
     {
+        if (showQueue)
+        {
+            QueueView();
+            return;
+        }
+        if (ImGui.Button(T($"Общая очередь ({P.Queue.Count})", $"Global queue ({P.Queue.Count})"))) { showQueue = true; return; }
+        if (seriesFilter == "All")
+        {
+            Section(T("Серии оружия", "Weapon series"));
+            var columns = ImGui.GetContentRegionAvail().X >= 780 ? 3 : 2;
+            if (ImGui.BeginTable("series-cards", columns, ImGuiTableFlags.SizingStretchSame))
+            {
+                foreach (var series in C.Weapons.GroupBy(w => w.Series))
+                {
+                    ImGui.TableNextColumn();
+                    var completed = series.Count(w => P.Progress.TryGetValue(w.Key, out var p) && p.Confirmed && p.Stage == w.Stages.Length);
+                    var total = series.Count();
+                    if (ImGui.Button($"{series.Key}\n{completed} / {total}", new(-1, 54))) { seriesFilter = series.Key; search = ""; }
+                    ImGui.ProgressBar((float)completed / total, new(-1, 5), "##" + series.Key);
+                }
+                ImGui.EndTable();
+            }
+            return;
+        }
+        if (ImGui.Button(T("Все серии", "All series"))) { seriesFilter = "All"; return; }
+        ImGui.SameLine(); ImGui.TextColored(Gold, seriesFilter);
         ImGui.InputTextWithHint(T("Поиск", "Search"), "Item / Job", ref search, 100); ImGui.Checkbox(T("Только незавершённые", "Unfinished only"), ref unfinished);
-        if (ImGui.BeginCombo(T("Серия", "Series"), seriesFilter))
-        { foreach (var series in new[] { "All" }.Concat(C.Weapons.Select(w => w.Series).Distinct())) if (ImGui.Selectable(series)) seriesFilter = series; ImGui.EndCombo(); }
         if (ImGui.BeginCombo(T("Сортировка", "Sort"), sort))
         { foreach (var order in new[] { "Series", "Job", "Name", "Progress", "Queue" }) if (ImGui.Selectable(order)) sort = order; ImGui.EndCombo(); }
         ImGui.TextDisabled(T("Перетащите номер цели на другой номер для смены приоритета.", "Drag a queue number onto another to change priority."));
@@ -127,15 +234,11 @@ internal sealed class MainWindow : Window
                 if (unfinished && p.Stage == w.Stages.Length || !(w.Name + w.Key + localized).Contains(search, StringComparison.OrdinalIgnoreCase)) continue;
                 ImGui.PushID(w.Key); ImGui.TableNextRow(); Cell(w.Job); ImGui.TableNextColumn(); Icon(w.Stages[^1].Items[0]); ImGui.SameLine();
                 if (ImGui.Selectable(w.Series + " · " + w.Name)) { selected = w.Key; Tab = "progress"; }
-                Cell(p.Confirmed ? $"{p.Stage}/{w.Stages.Length} · {p.Evidence}" : T("Не подтверждено", "Unconfirmed"));
+                var stage = p.Confirmed ? $"{p.Stage}/{w.Stages.Length}" : T("Не подтверждено", "Unconfirmed");
+                Cell(plugin.Daily?.Target == w.Key ? stage + T(" · Сейчас", " · Current") : stage);
                 ImGui.TableNextColumn(); var position = P.Queue.IndexOf(w.Key);
                 if (position < 0) { if (ImGui.SmallButton(T("Добавить", "Add"))) { P.Queue.Add(w.Key); P.Log("Queue", "+ " + w.Key); plugin.Changed(); } }
-                else
-                {
-                    ImGui.SmallButton($"#{position + 1}"); QueueDrag(w.Key); ImGui.SameLine();
-                    if (ImGui.SmallButton("↑") && position > 0) { (P.Queue[position - 1], P.Queue[position]) = (P.Queue[position], P.Queue[position - 1]); plugin.Changed(); }
-                    ImGui.SameLine(); if (ImGui.SmallButton("×")) { P.Queue.Remove(w.Key); plugin.Changed(); }
-                }
+                else QueueControls(w.Key, position);
                 ImGui.TableNextColumn(); var paused = p.Paused;
                 if (ImGui.Checkbox(T("Пауза", "Pause"), ref paused)) { p.Paused = paused; plugin.Changed(); }
                 ImGui.PopID();
@@ -143,6 +246,56 @@ internal sealed class MainWindow : Window
             ImGui.EndTable();
         }
     }
+
+    private void QueueView()
+    {
+        if (ImGui.Button(T("К оружию", "Back to weapons"))) { showQueue = false; return; }
+        Section(T("Общая очередь", "Global queue"));
+        if (P.Queue.Count == 0)
+        {
+            ImGui.TextDisabled(T("Добавьте оружие в очередь из карточки серии.", "Add a weapon from its series card."));
+            return;
+        }
+        ImGui.TextDisabled(T("Перетащите номер на номер другой цели.", "Drag a number onto another target's number."));
+        if (!ImGui.BeginTable("global-queue", 2, ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp)) return;
+        ImGui.TableSetupColumn(T("Порядок", "Order"), ImGuiTableColumnFlags.WidthFixed, 125);
+        ImGui.TableSetupColumn(T("Оружие", "Weapon"), ImGuiTableColumnFlags.WidthStretch);
+        ImGui.TableHeadersRow();
+        foreach (var key in P.Queue.ToArray())
+        {
+            var position = P.Queue.IndexOf(key);
+            if (position < 0) continue;
+            var weapon = C.Weapon(key);
+            var progress = P.For(key);
+            ImGui.PushID(key);
+            ImGui.TableNextRow();
+            ImGui.TableNextColumn();
+            QueueControls(key, position);
+            ImGui.TableNextColumn();
+            var status = progress.Paused ? T(" · Пауза", " · Paused") : plugin.Daily?.Target == key ? T(" · Сейчас", " · Current") : "";
+            if (ImGui.Selectable($"{weapon.Name} · {weapon.Series} / {weapon.Job}{status}")) { selected = key; Tab = "progress"; }
+            ImGui.PopID();
+        }
+        ImGui.EndTable();
+    }
+
+    private void QueueControls(string key, int position)
+    {
+        ImGui.SmallButton($"#{position + 1}");
+        QueueDrag(key);
+        ImGui.SameLine();
+        if (ImGui.SmallButton("↑") && position > 0) ReorderQueue(key, P.Queue[position - 1]);
+        ImGui.SameLine();
+        if (ImGui.SmallButton("×") && P.Queue.Remove(key)) { P.Log("Queue", "- " + key); plugin.Changed(); }
+    }
+
+    private void ReorderQueue(string source, string destination)
+    {
+        if (!QueueOrder.Move(P.Queue, source, destination)) return;
+        P.Log("Queue", $"{source} → {P.Queue.IndexOf(source) + 1}");
+        plugin.Changed();
+    }
+
     private unsafe void QueueDrag(string key)
     {
         if (ImGui.BeginDragDropSource())
@@ -156,15 +309,55 @@ internal sealed class MainWindow : Window
             var payload = ImGui.AcceptDragDropPayload("RELIC_QUEUE");
             if (!payload.IsNull && payload.IsDelivery() && dragKey != "" && dragKey != key)
             {
-                var destination = P.Queue.IndexOf(key);
-                if (destination >= 0 && P.Queue.Remove(dragKey))
-                { P.Queue.Insert(Math.Min(destination, P.Queue.Count), dragKey); P.Log("Queue", $"{dragKey} → {destination + 1}"); plugin.Changed(); }
+                ReorderQueue(dragKey, key);
                 dragKey = "";
             }
             ImGui.EndDragDropTarget();
         }
     }
     private void Shopping()
+    {
+        var daily = plugin.Daily;
+        if (daily == null)
+            ImGui.TextWrapped(plugin.QueuePlan == null ? T("Обновляем план…", "Updating the plan…") :
+                T("Добавьте оружие в очередь и подтвердите его стадию.", "Add a weapon to the queue and confirm its stage."));
+        else
+        {
+            if (ImGui.RadioButton(T("Сейчас", "Now"), !showLater)) showLater = false;
+            ImGui.SameLine();
+            if (ImGui.RadioButton(T("Позже", "Later"), showLater)) showLater = true;
+            if (daily.Preliminary)
+                ImGui.TextColored(Gold, T("План предварительный. Проверьте снимки инвентаря.", "Preliminary plan. Check inventory snapshots."));
+            if (showLater)
+            {
+                Section(T("Расходы по доступным маршрутам", "Costs on unlocked routes"));
+                DrawSavings(daily, int.MaxValue);
+                Section(T("Следующие этапы и оружие в очереди", "Later stages and queued weapons"));
+                if (daily.Later.Length == 0) ImGui.TextDisabled(T("Дальнейших действий в плане нет.", "No later actions in the plan."));
+                foreach (var group in daily.Later.GroupBy(r => r.Currency))
+                {
+                    if (ImGui.TreeNode(group.Key == "" ? T("Материалы и активности", "Materials and activities") : group.Key))
+                    {
+                        foreach (var row in group) DrawAction(row, later: true);
+                        ImGui.TreePop();
+                    }
+                }
+            }
+            else
+            {
+                var weapon = C.Weapon(daily.Target);
+                Section(T($"{weapon.Name} · этап {daily.NextStage}", $"{weapon.Name} · stage {daily.NextStage}"));
+                DrawStageActions(daily, int.MaxValue);
+                if (daily.Now.Any(r => r.Cost > 0) && ImGui.Button(T("Копировать покупки этапа", "Copy stage purchases")))
+                    ImGui.SetClipboardText(string.Join('\n', daily.Now.Where(r => r.Cost > 0)
+                        .Select(r => $"{r.DisplayName(C)} ×{r.Buy} · {r.Cost:N0} {r.Currency} · {r.Source}")));
+            }
+        }
+        ImGui.Spacing();
+        if (ImGui.CollapsingHeader(T("Расширенный план и настройки маршрутов", "Advanced plan and route settings"))) ShoppingDetails();
+    }
+
+    private void ShoppingDetails()
     {
         var known = P.KnownOnly;
         if (ImGui.Checkbox(T("Считать по известным остаткам (риск лишней покупки)", "Use known quantities only (overbuy risk)"), ref known)) { P.KnownOnly = known; plugin.Changed(); }
@@ -198,7 +391,7 @@ internal sealed class MainWindow : Window
     private void Compare(string strategy, Plan? p)
     { if (p != null) ImGui.Text($"{strategy}: " + string.Join(" · ", p.Spent.Select(x => $"{x.Key} {x.Value}")) + " · " + T("строк с дефицитом: ", "unfilled rows: ") + p.Rows.Count(r => r.Remaining > 0)); }
     private string Action(string a) => a switch
-    { "Buy sequentially" => T("Купить по одному", a), "Complete activity" => T("Пройти активность", a), "Activity / sequential" => T("Выполнить по очереди", a), "Buy" => T("Купить", a), "No budget" => T("Нет бюджета", a), "Unknown balance" => T("Баланс неизвестен", a), "Exchange" => T("Обмен", a), "Unlock" => T("Открыть продавца", a), "Unlock exchange" => T("Открыть обмен", a), "Owned" => T("Есть", a), _ => T("Фарм / вручную", a) };
+    { "Buy sequentially" => T("Купить по одному", a), "Complete activity" => T("Пройти активность", a), "Activity / sequential" => T("Выполнить по очереди", a), "Buy" => T("Купить", a), "No budget" => T("Нет бюджета", a), "Unknown balance" => T("Баланс неизвестен", a), "Exchange" => T("Обменять", a), "Unlock" => T("Требуется доступ", a), "Unlock exchange" => T("Открыть обмен", a), "Check storage" => T("Проверить остатки", a), "Owned" => T("Есть", a), _ => T("Фарм / вручную", a) };
     private void Materials()
     {
         if (plugin.Plan?.Preliminary != false) ImGui.TextColored(Gold, T("Известные остатки; полный итог неизвестен. Дефицит предварительный.", "Known quantities; full total unknown. Deficits are preliminary."));
@@ -423,3 +616,5 @@ internal sealed class MainWindow : Window
     }
     private static void Cell(string value) { ImGui.TableNextColumn(); ImGui.TextUnformatted(value); if (ImGui.IsItemHovered()) ImGui.SetTooltip(value); }
 }
+
+

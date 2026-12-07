@@ -27,15 +27,30 @@ class Program
   ImGui.CreateContext();var io=ImGui.GetIO();io.IniFilename=null;io.DisplaySize=new(1920,1080);io.DeltaTime=1f/60;
   io.Fonts.AddFontFromFileTTF("C:/Windows/Fonts/segoeui.ttf",17f,(ImFontConfig*)null,glyphs);
   byte* pixels;int width,height;io.Fonts.GetTexDataAsRGBA32(0,&pixels,&width,&height);io.Fonts.SetTexID(0,new ImTextureID(1));
-  foreach(var target in new[]{"AST","Zodiac:PLD","Eureka:DRK","Resistance:SAM","Manderville:RPR","Phantom:PCT"}) foreach(var ru in new[]{true,false}) foreach(var tab in new[]{"home","collection","shopping","materials","progress","config","debug"}) foreach(var size in new[]{(1920,1080),(2560,1440),(3440,1440),(3840,2160),(640,420)})
+  foreach(var target in new[]{"AST","Zodiac:PLD","Eureka:DRK","Resistance:SAM","Manderville:RPR","Phantom:PCT"}) foreach(var ru in new[]{true,false}) foreach(var tab in new[]{"home","collection","collection-detail","collection-queue","shopping","shopping-later","materials","progress","config","debug"}) foreach(var size in new[]{(1920,1080),(2560,1440),(3440,1440),(3840,2160),(640,420)})
   {
    Console.WriteLine($"UI {target} {ru} {tab} {size}");
    var p=new Profile{CharacterId=123,Name="OFFLINE UI TEST",Russian=ru,KnownOnly=true};p.Queue.Add(target);p.For(target).Confirmed=true;p.Balances["Poetics"]=1850;
    foreach(var w in c.Weapons)p.For(w.Key);foreach(var route in c.Routes)p.Unlocks.Add(route.Unlock);
+   foreach (var activity in c.Activities) p.Unlocks.Add(activity.Key);
+   var now = DateTimeOffset.UtcNow;
+   if (target == "AST")
+   {
+    p.For(target).Stage = 2;
+    p.Containers["retainer:1"] = new("retainer:1", "Retainer 1", now, 1, true, false, false,
+        [new(0, c.Id("Unidentifiable Bone"), 10, false)]);
+    p.For("DRK").Stage = c.StageCount("DRK");
+    p.For("DRK").Confirmed = true;
+    p.Queue.Add("Manderville:AST");
+    p.For("Manderville:AST").Confirmed = true;
+   }
    var plugin=RuntimeHelpers.GetUninitializedObject(pluginType);
-   Set(plugin,"Catalog",c);Set(plugin,"Profile",p);Set(plugin,"Plan",new Planner(c).Calculate(p,DateTimeOffset.UtcNow));
+   var plan = new Planner(c).Calculate(p, now);
+   var daily = DailySummaryBuilder.Build(c, p, plan, now) ?? throw new Exception("Confirmed fixture has no daily plan");
+   if (target == "AST" && (daily.Pickups.Length == 0 || !daily.BuyNow.Any(row => row.Buy > 0) || daily.Later.Length == 0))
+    throw new Exception("Preview fixture must have a pickup, an affordable purchase and later actions");
+   Set(plugin,"Catalog",c);Set(plugin,"Profile",p);Set(plugin,"Plan",plan);Set(plugin,"QueuePlan",plan);Set(plugin,"Daily",daily);
    Set(plugin,"ItemLookup",c.Items.ToDictionary(i=>i.Id));Set(plugin,"LocalNames",new Dictionary<uint,string>());Set(plugin,"KnownTotals",new Dictionary<uint,long>());
-   var plan=new Planner(c).Calculate(p,DateTimeOffset.UtcNow);
    var rows=plan.Rows.GroupBy(r=>r.Item).ToArray();var summaryType=assembly.GetType("RelicPlanner.Plugin.MaterialSummary")!;
    var summaries=Array.CreateInstance(summaryType,rows.Length);
    for(var r=0;r<rows.Length;r++)summaries.SetValue(Activator.CreateInstance(summaryType,[rows[r].Key,0L,0L,rows[r].Sum(x=>x.Required),rows[r].Sum(x=>x.Missing),Array.Empty<string>()]),r);
@@ -43,7 +58,11 @@ class Program
    Set(plugin,"Reader",Activator.CreateInstance(assembly.GetType("RelicPlanner.Plugin.GameReader")!,Flags,null,[c],null)!);
    Set(plugin,"HistorySummaries",Array.Empty<HistorySummary>());
    Set(plugin,"ConfigDirectory",AppContext.BaseDirectory);Set(plugin,"Status","OFFLINE fixture; not a live game test");
-   var type=assembly.GetType("RelicPlanner.Plugin.MainWindow")!;var window=Activator.CreateInstance(type,Flags,null,[plugin],null)!;Set(window,"Tab",tab);Set(window,"selected",target);
+   var type=assembly.GetType("RelicPlanner.Plugin.MainWindow")!;var window=Activator.CreateInstance(type,Flags,null,[plugin],null)!;
+   Set(window,"Tab",tab switch { "shopping-later" => "shopping", "collection-detail" or "collection-queue" => "collection", _ => tab });Set(window,"selected",target);
+   if (tab == "shopping-later") Set(window, "showLater", true);
+   if (tab == "collection-detail") Set(window, "seriesFilter", c.Weapon(target).Series);
+   if (tab == "collection-queue") Set(window, "showQueue", true);
    io.DisplaySize=new(size.Item1,size.Item2);
 
 
@@ -58,7 +77,7 @@ class Program
    cases++;
   }
   ImGui.DestroyContext();
-  Console.WriteLine($"PASS {cases} native ImGui cases, 3 frames each, 6 series × 7 tabs × 2 languages × 5 display/window sizes. Offline smoke tests only; no live game, icon service, interactions or FPS verification.");
+  Console.WriteLine($"PASS {cases} native ImGui cases, 3 frames each, 6 series × 10 screen states × 2 languages × 5 display/window sizes. Offline smoke tests only; no live game, icon service, interactions or FPS verification.");
  }
  static unsafe void Export(string tab,int width,int height)
  {
@@ -77,3 +96,8 @@ class Program
   File.WriteAllText(Path.Combine(output,"relicplanner-"+tab+".json"),JsonSerializer.Serialize(new{Width=width,Height=height,Font=tab,TextureWidth=tw,TextureHeight=th,Lists=lists}));
  }
 }
+
+
+
+
+

@@ -3,7 +3,13 @@ namespace RelicPlanner.Core;
 /// <summary>Stable queue-first allocation; integer recipes; independent currency budgets.</summary>
 public sealed class Planner(Catalog catalog)
 {
-    public Plan Calculate(Profile profile, DateTimeOffset now, CancellationToken cancellation = default)
+    public Plan Calculate(Profile profile, DateTimeOffset now, CancellationToken cancellation = default) =>
+        Calculate(profile, now, cancellation, estimate: false);
+
+    internal Dictionary<string, long> EstimateQueueCosts(Profile profile, DateTimeOffset now, CancellationToken cancellation) =>
+        Calculate(profile, now, cancellation, estimate: true).Spent;
+
+    private Plan Calculate(Profile profile, DateTimeOffset now, CancellationToken cancellation, bool estimate)
     {
         if (profile.Manual.Values.Concat(profile.Reserved.Values).Concat(profile.Balances.Values).Concat(profile.CurrencyReserves.Values).Any(v => v < 0)) throw new InvalidDataException("Negative planner input");
         var warnings = new List<string>();
@@ -13,16 +19,32 @@ public sealed class Planner(Catalog catalog)
             profile.Containers.Values.Any(c => InventoryState.Freshness(c, now, profile.StaleHours) is "Unknown" or "Stale");
         if (uncertain) warnings.Add("Unknown/stale storage: recommendations require explicit 'known quantities only'.");
         warnings.Add("Inventory capacity and vendor unlocks require confirmation. Growth uses the upper bound.");
-        var jobs = (profile.Scope == "Collection" ? profile.Queue.Concat(catalog.Weapons.Select(w => w.Key)).Distinct() : profile.Scope == "Current" ? profile.Queue.Take(1) : profile.Scope == "Next" ? profile.Queue.Skip(1).Take(1) : profile.Queue)
-            .Where(j => profile.Progress.TryGetValue(j, out var p) && p.Confirmed && p.Stage < catalog.StageCount(j) && !p.Paused).ToArray();
+        var scope = estimate ? "Queue" : profile.Scope;
+        var candidates = scope == "Collection" ? profile.Queue.Concat(catalog.Weapons.Select(w => w.Key)).Distinct() : profile.Queue;
+        var eligible = candidates.Where(j => profile.Progress.TryGetValue(j, out var p) &&
+            p.Confirmed && p.Stage < catalog.StageCount(j) && !p.Paused);
+        var jobs = (scope switch { "Current" => eligible.Take(1), "Next" => eligible.Skip(1).Take(1), _ => eligible }).ToArray();
         if (profile.Queue.Any(j => !profile.For(j).Confirmed)) warnings.Add("Unconfirmed stages excluded from spending; confirm stage in Details.");
         var pool = InventoryState.Aggregate(profile);
         var quality = InventoryState.HighQuality(profile);
-        foreach (var (id, count) in profile.Reserved) pool[id] = Math.Max(0, pool.GetValueOrDefault(id) - count);
-        foreach (var id in quality.Keys.ToArray()) quality[id] = Math.Min(quality[id], pool.GetValueOrDefault(id));
-        var budget = profile.Balances.ToDictionary(k => k.Key, k => Math.Max(0, k.Value - profile.CurrencyReserves.GetValueOrDefault(k.Key)));
+        foreach (var (id, count) in profile.Reserved)
+        {
+            var total = pool.GetValueOrDefault(id);
+            var hq = quality.GetValueOrDefault(id);
+            var reserve = InventoryState.SplitReserve(total, hq, count);
+            pool[id] = total - reserve.Nq - reserve.Hq;
+            if (reserve.Hq > 0) quality[id] = hq - reserve.Hq;
+        }
+        var budget = estimate
+            ? catalog.Routes.Where(r => r.Price > 0).Select(r => r.Currency)
+                .Concat(catalog.Activities.Where(a => a.Price > 0).Select(a => a.Currency))
+                .Distinct().ToDictionary(currency => currency, _ => long.MaxValue)
+            : profile.Balances.ToDictionary(k => k.Key, k => Math.Max(0, k.Value - profile.CurrencyReserves.GetValueOrDefault(k.Key)));
+        var allowPurchases = estimate || !uncertain || profile.KnownOnly;
         var original = new Dictionary<string, long>(budget);
         var rows = new List<PlanRow>();
+        var routesByItem = catalog.Routes.GroupBy(s => s.Item).ToDictionary(g => g.Key, g => g.ToArray());
+        var requirementsBySeries = catalog.Requirements.GroupBy(r => r.Series).ToDictionary(g => g.Key, g => g.ToArray());
         var readiness = new Dictionary<string, double?>();
         var dryPool = new Dictionary<uint, long>(pool);
         var dryQuality = new Dictionary<uint, long>(quality);
@@ -37,7 +59,7 @@ public sealed class Planner(Catalog catalog)
             cancellation.ThrowIfCancellationRequested();
             var progress = profile.For(job);
             var weapon = catalog.Weapon(job);
-            var requirements = catalog.Needs(weapon).Where(r => r.Stage > progress.Stage).ToArray();
+            var requirements = requirementsBySeries.GetValueOrDefault(weapon.Series, []).Where(r => (r.Job == "" || r.Job == weapon.Job) && r.Stage > progress.Stage).ToArray();
             var fractions = new List<double>();
             foreach (var stage in weapon.Series == "Anima" ? requirements.Select(r => r.Stage).Distinct() : Enumerable.Range(progress.Stage + 1, weapon.Stages.Length - progress.Stage))
             {
@@ -52,13 +74,22 @@ public sealed class Planner(Catalog catalog)
                 if (a.Once != "") sharedReadiness["activity:" + a.Key] = (double)done / a.Quantity;
                 if (remaining == 0) continue;
                 long buy = 0, cost = 0;
-                if (a.Price > 0 && (!uncertain || profile.KnownOnly) && profile.Unlocks.Contains(a.Key))
+                var action = "Activity / sequential";
+                if (a.Price > 0 && paid < a.Quantity)
                 {
-                    buy = Math.Min(a.Quantity - paid, budget.GetValueOrDefault(a.Currency) / a.Price);
-                    cost = checked(buy * a.Price);
-                    if (budget.ContainsKey(a.Currency)) budget[a.Currency] -= cost;
+                    if (!profile.Unlocks.Contains(a.Key)) action = "Unlock";
+                    else if (!allowPurchases) action = "Check storage";
+                    else if (!budget.ContainsKey(a.Currency)) action = "Unknown balance";
+                    else
+                    {
+                        buy = Math.Min(a.Quantity - paid, budget[a.Currency] / a.Price);
+                        cost = checked(buy * a.Price);
+                        budget[a.Currency] -= cost;
+                        if (buy == 0) action = "No budget";
+                    }
                 }
-                rows.Add(new(job, stage, 0, a.Quantity, done, remaining, buy, remaining, a.Source, a.Currency, cost, "Activity / sequential", Label: a.Name));
+                if (!estimate)
+                    rows.Add(new(job, stage, 0, a.Quantity, done, remaining, buy, remaining, a.Source, a.Currency, cost, action, Label: a.Name));
                 fractions.Add((double)done / a.Quantity);
             }
             foreach (var req in requirements)
@@ -72,10 +103,14 @@ public sealed class Planner(Catalog catalog)
                 if (weapon.Series == "Anima" && req.Stage == 5) quantity = (Math.Max(0, 180 - progress.Growth - progress.TreatedSand) + 2) / 3;
                 quantity = Math.Max(0, quantity - (req.Once == "" ? progress.Submitted.GetValueOrDefault($"{req.Stage}:{req.Item}") : profile.SharedSubmitted.GetValueOrDefault(sharedKey)));
                 if (quantity == 0) continue;
-                var dry = Resolve(req.Item, quantity, req.Stage, job, dryPool, dryQuality, dryPrepared, new(), false, null, new(), hqOnly: req.HqOnly);
-                fractions.Add((double)dry / quantity);
-                if (req.Once != "") sharedReadiness[sharedKey] = (double)dry / quantity;
-                Resolve(req.Item, quantity, req.Stage, job, pool, quality, prepared, budget, !uncertain || profile.KnownOnly, rows, new(), hqOnly: req.HqOnly);
+                if (!estimate)
+                {
+                    var dry = Resolve(req.Item, quantity, req.Stage, job, dryPool, dryQuality, dryPrepared, new(), false, null, new(), hqOnly: req.HqOnly);
+                    fractions.Add((double)dry / quantity);
+                    if (req.Once != "") sharedReadiness[sharedKey] = (double)dry / quantity;
+                }
+                Resolve(req.Item, quantity, req.Stage, job, pool, quality, prepared, budget, allowPurchases,
+                    estimate ? null : rows, new(), hqOnly: req.HqOnly);
             }
             }
             readiness[job] = fractions.Count == 0 ? null : fractions.Average();
@@ -91,19 +126,20 @@ public sealed class Planner(Catalog catalog)
             var nq = stock.GetValueOrDefault(item) - hq.GetValueOrDefault(item);
             var owned = Math.Min(quantity, hqOnly ? hq.GetValueOrDefault(item) : acceptHq ? stock.GetValueOrDefault(item) : nq);
             stock[item] = stock.GetValueOrDefault(item) - owned;
-            hq[item] = Math.Max(0, hq.GetValueOrDefault(item) - (hqOnly ? owned : Math.Max(0, owned - nq)));
+            var ownedHq = hqOnly ? owned : Math.Max(0, owned - nq);
+            hq[item] = Math.Max(0, hq.GetValueOrDefault(item) - ownedHq);
             var allocatedPlanned = hqOnly ? 0 : Math.Min(quantity - owned, planned.GetValueOrDefault(item));
             planned[item] = planned.GetValueOrDefault(item) - allocatedPlanned;
             var missing = quantity - owned - allocatedPlanned;
-            if (missing == 0) { output?.Add(new(job, stage, item, quantity, owned, quantity - owned, 0, 0, "", "", 0, "Owned", allocatedPlanned)); path.Remove(item); return quantity; }
-            var sources = catalog.Routes.Where(s => s.Item == item).ToArray();
+            if (missing == 0) { output?.Add(new(job, stage, item, quantity, owned, quantity - owned, 0, 0, "", "", 0, "Owned", allocatedPlanned, OwnedHq: ownedHq)); path.Remove(item); return quantity; }
+            var sources = routesByItem.GetValueOrDefault(item, []);
             Source? source = null;
             if (profile.PreferredSources.TryGetValue(item, out var selected)) source = sources.FirstOrDefault(s => s.Key == selected);
             bool Preferred(Source candidate, HashSet<uint> visited)
             {
                 if (candidate.Currency == profile.Strategy) return true;
                 if (!visited.Add(candidate.Item)) return false;
-                return candidate.Ingredients.Any(i => catalog.Routes.Where(r => r.Item == i.Item).Any(r => Preferred(r, new HashSet<uint>(visited))));
+                return candidate.Ingredients.Any(i => routesByItem.GetValueOrDefault(i.Item, []).Any(r => Preferred(r, new HashSet<uint>(visited))));
             }
             source ??= sources.OrderBy(s => Preferred(s, []) ? 0 : s.Currency == "" ? 1 : 2).FirstOrDefault();
             long bought = 0, cost = 0;
@@ -133,12 +169,14 @@ public sealed class Planner(Catalog catalog)
                     if (knownBalance) funds[source.Currency] -= cost;
                     action = affordable > 0 ? source.Sequential ? "Buy sequentially" : "Buy" : knownBalance ? "No budget" : "Unknown balance";
                 }
+                else if (source.Price > 0 && profile.Unlocks.Contains(source.Unlock)) action = "Check storage";
                 else if (source.Price == 0) action = "Farm / manual";
             }
             var used = Math.Min(missing, bought);
             planned[item] = checked(planned.GetValueOrDefault(item) + bought - used);
             output?.Add(new(job, stage, item, quantity, owned, quantity - owned, bought, missing - used,
-                source?.Vendor ?? "FATE / quest / manual", source?.Currency ?? "", cost, action, allocatedPlanned, hqOnly ? catalog.Name(item) + " [HQ]" : ""));
+                source?.Vendor ?? "FATE / quest / manual", source?.Currency ?? "", cost, action, allocatedPlanned,
+                hqOnly ? catalog.Name(item) + " [HQ]" : "", ownedHq));
             path.Remove(item);
             return owned + allocatedPlanned + used;
         }
