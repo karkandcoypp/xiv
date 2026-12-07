@@ -14,6 +14,10 @@ Decision 5 (0.2): six verified combat series share one planner. Anima keeps lega
 
 HQ/NQ: raw slot quality is retained. The planner consumes NQ first and consults each recipe's AcceptHq flag for ingredients; it does not globally turn HQ into exchange-eligible NQ. The Anima crafted-component exchanges accept either quality according to the checked source. Manual totals have a separate HQ subcount; generic manual quantities never prove HQ-only Zodiac requirements.
 
-CI: root .github/workflows/relicplanner-build.yml builds the plugin and runs Core/Data/native ImGui checks on Windows with .NET 10.0.402 and downloaded Dalamud development files. The shared publisher recognizes rp-v tags and RelicPlanner.zip. Live acceptance is independent of CI.
+CI: .github/workflows/checks.yml defines core/data checks on Windows with .NET 10.0.402. It has not been pushed or run on a hosted service. Native plugin/UI checks use the installed Dalamud distribution through build.ps1.
 
 Profile schema 3 migrates v1/v2. ActivityPaid and ActivityProgress are distinct: a paid unfinished book must not be purchased again. Sequential map conversion is a future plan, not owned inventory. Recipe preferences walk the ingredient graph to prefer the selected currency. Poetics/GC comparison computes independent plans even when the main preference is another currency.
+
+## Daily UI hierarchy
+
+The first screen deliberately answers three questions in order: **what weapon is active**, **what can be bought for its next stage**, and **what should be accumulated for the rest of the queue**. It shows the next stage result, readiness and a short list; direct purchases are separated from farming/manual activities. Collection, detailed purchase tables and material locations remain available as secondary screens. Progress, settings and diagnostics are grouped under More so technical controls do not compete with the daily decision.

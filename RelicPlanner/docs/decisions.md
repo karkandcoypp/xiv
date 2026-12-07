@@ -10,3 +10,12 @@
 - 2026-12-06: native UI test initially loaded two cimgui copies (managed dynamic loading vs DllImport resolver). Fix the isolated test resolver to the same module. All tested production UI tabs then draw without a native fault. This was a test-harness issue, not proof of a game crash.
 - 2026-12-06: table name columns widened after raster inspection; long clipped cells expose full text in hover tooltips. Navigation wraps at narrow widths. Native game icons use cached texture provider; offline test uses placeholders only.
 - 2026-12-06: package locally; no external repository changes. Game integration/FPS acceptance remains explicitly pending.
+# 0.2.1 audit follow-up — 2026-12-07
+
+- The daily screen uses `DailySummary` instead of formatting the raw plan directly. Its purchase rows are restricted to the next unfinished stage; queue needs come from an independent `Queue` scope plan.
+- Readiness is split into nearest-stage readiness and whole remaining weapon readiness. They are displayed separately so a fully stocked later stage cannot hide a missing immediate item.
+- Queue savings are grouped by `(display name, currency)`, preserving Poetics, Gil, GC, Mathematics and manual activity rows as separate decisions.
+- `PlanRow` exposes `Kind`, `DisplayName` and `IsPurchase` helpers. Activities remain explicit rows with no fabricated Item ID.
+- Planner builds route and requirement indexes once per calculation instead of scanning the full catalog during every recursive source lookup. Full all-series calculations remain background work and are still measured honestly.
+- Profile stores `CatalogVersion`; a changed catalog is reported on load while existing progress is retained for review.
+

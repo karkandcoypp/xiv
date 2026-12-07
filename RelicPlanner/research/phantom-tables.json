@@ -1,0 +1,1797 @@
+[
+  {
+    "Heading": "Repeatable segment",
+    "Items": [
+      {
+        "Id": 47869,
+        "Name": "Phantom Sword Penumbrae",
+        "Level": 745,
+        "Job": 20,
+        "Icon": 30694,
+        "Stack": 1
+      },
+      {
+        "Id": 47890,
+        "Name": "Phantom Kite Shield Penumbrae",
+        "Level": 745,
+        "Job": 20,
+        "Icon": 30283,
+        "Stack": 1
+      },
+      {
+        "Id": 47871,
+        "Name": "Phantom Bardiche Penumbrae",
+        "Level": 745,
+        "Job": 22,
+        "Icon": 31268,
+        "Stack": 1
+      },
+      {
+        "Id": 47879,
+        "Name": "Phantom Guillotine Penumbrae",
+        "Level": 745,
+        "Job": 98,
+        "Icon": 34023,
+        "Stack": 1
+      },
+      {
+        "Id": 47884,
+        "Name": "Phantom Bayonet Penumbrae",
+        "Level": 745,
+        "Job": 149,
+        "Icon": 36114,
+        "Stack": 1
+      },
+      {
+        "Id": 47872,
+        "Name": "Phantom Spear Penumbrae",
+        "Level": 745,
+        "Job": 23,
+        "Icon": 31670,
+        "Stack": 1
+      },
+      {
+        "Id": 47886,
+        "Name": "Phantom War Scythe Penumbrae",
+        "Level": 745,
+        "Job": 180,
+        "Icon": 37284,
+        "Stack": 1
+      },
+      {
+        "Id": 47870,
+        "Name": "Phantom Knuckles Penumbrae",
+        "Level": 745,
+        "Job": 21,
+        "Icon": 30858,
+        "Stack": 1
+      },
+      {
+        "Id": 47882,
+        "Name": "Phantom Blade Penumbrae",
+        "Level": 745,
+        "Job": 111,
+        "Icon": 36572,
+        "Stack": 1
+      },
+      {
+        "Id": 47878,
+        "Name": "Phantom Cleavers Penumbrae",
+        "Level": 745,
+        "Job": 92,
+        "Icon": 33644,
+        "Stack": 1
+      },
+      {
+        "Id": 47888,
+        "Name": "Phantom Twinfangs Penumbrae",
+        "Level": 745,
+        "Job": 196,
+        "Icon": 37447,
+        "Stack": 1
+      },
+      {
+        "Id": 47873,
+        "Name": "Phantom Harp Bow Penumbrae",
+        "Level": 745,
+        "Job": 24,
+        "Icon": 32058,
+        "Stack": 1
+      },
+      {
+        "Id": 47880,
+        "Name": "Phantom Arquebus Penumbrae",
+        "Level": 745,
+        "Job": 96,
+        "Icon": 34517,
+        "Stack": 1
+      },
+      {
+        "Id": 47885,
+        "Name": "Phantom Terpna Penumbrae",
+        "Level": 745,
+        "Job": 150,
+        "Icon": 36313,
+        "Stack": 1
+      },
+      {
+        "Id": 47875,
+        "Name": "Phantom Staff Penumbrae",
+        "Level": 745,
+        "Job": 26,
+        "Icon": 32904,
+        "Stack": 1
+      },
+      {
+        "Id": 47876,
+        "Name": "Phantom Index Penumbrae",
+        "Level": 745,
+        "Job": 28,
+        "Icon": 37838,
+        "Stack": 1
+      },
+      {
+        "Id": 47883,
+        "Name": "Phantom Rapier Penumbrae",
+        "Level": 745,
+        "Job": 112,
+        "Icon": 36871,
+        "Stack": 1
+      },
+      {
+        "Id": 47889,
+        "Name": "Phantom Flat Brush Penumbrae",
+        "Level": 745,
+        "Job": 197,
+        "Icon": 37657,
+        "Stack": 1
+      },
+      {
+        "Id": 47874,
+        "Name": "Phantom Crook Penumbrae",
+        "Level": 745,
+        "Job": 25,
+        "Icon": 32489,
+        "Stack": 1
+      },
+      {
+        "Id": 47877,
+        "Name": "Phantom Codex Penumbrae",
+        "Level": 745,
+        "Job": 29,
+        "Icon": 37839,
+        "Stack": 1
+      },
+      {
+        "Id": 47881,
+        "Name": "Phantom Star Globe Penumbrae",
+        "Level": 745,
+        "Job": 99,
+        "Icon": 34716,
+        "Stack": 1
+      },
+      {
+        "Id": 47887,
+        "Name": "Phantom Pendulums Penumbrae",
+        "Level": 745,
+        "Job": 181,
+        "Icon": 37080,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Repeatable segment",
+    "Items": [
+      {
+        "Id": 47006,
+        "Name": "Phantom Sword Umbrae",
+        "Level": 760,
+        "Job": 20,
+        "Icon": 30694,
+        "Stack": 1
+      },
+      {
+        "Id": 47027,
+        "Name": "Phantom Kite Shield Umbrae",
+        "Level": 760,
+        "Job": 20,
+        "Icon": 30283,
+        "Stack": 1
+      },
+      {
+        "Id": 47008,
+        "Name": "Phantom Bardiche Umbrae",
+        "Level": 760,
+        "Job": 22,
+        "Icon": 31268,
+        "Stack": 1
+      },
+      {
+        "Id": 47016,
+        "Name": "Phantom Guillotine Umbrae",
+        "Level": 760,
+        "Job": 98,
+        "Icon": 34023,
+        "Stack": 1
+      },
+      {
+        "Id": 47021,
+        "Name": "Phantom Bayonet Umbrae",
+        "Level": 760,
+        "Job": 149,
+        "Icon": 36114,
+        "Stack": 1
+      },
+      {
+        "Id": 47009,
+        "Name": "Phantom Spear Umbrae",
+        "Level": 760,
+        "Job": 23,
+        "Icon": 31670,
+        "Stack": 1
+      },
+      {
+        "Id": 47023,
+        "Name": "Phantom War Scythe Umbrae",
+        "Level": 760,
+        "Job": 180,
+        "Icon": 37284,
+        "Stack": 1
+      },
+      {
+        "Id": 47007,
+        "Name": "Phantom Knuckles Umbrae",
+        "Level": 760,
+        "Job": 21,
+        "Icon": 30858,
+        "Stack": 1
+      },
+      {
+        "Id": 47019,
+        "Name": "Phantom Blade Umbrae",
+        "Level": 760,
+        "Job": 111,
+        "Icon": 36572,
+        "Stack": 1
+      },
+      {
+        "Id": 47015,
+        "Name": "Phantom Cleavers Umbrae",
+        "Level": 760,
+        "Job": 92,
+        "Icon": 33644,
+        "Stack": 1
+      },
+      {
+        "Id": 47025,
+        "Name": "Phantom Twinfangs Umbrae",
+        "Level": 760,
+        "Job": 196,
+        "Icon": 37447,
+        "Stack": 1
+      },
+      {
+        "Id": 47010,
+        "Name": "Phantom Harp Bow Umbrae",
+        "Level": 760,
+        "Job": 24,
+        "Icon": 32058,
+        "Stack": 1
+      },
+      {
+        "Id": 47017,
+        "Name": "Phantom Arquebus Umbrae",
+        "Level": 760,
+        "Job": 96,
+        "Icon": 34517,
+        "Stack": 1
+      },
+      {
+        "Id": 47022,
+        "Name": "Phantom Terpna Umbrae",
+        "Level": 760,
+        "Job": 150,
+        "Icon": 36313,
+        "Stack": 1
+      },
+      {
+        "Id": 47012,
+        "Name": "Phantom Staff Umbrae",
+        "Level": 760,
+        "Job": 26,
+        "Icon": 32904,
+        "Stack": 1
+      },
+      {
+        "Id": 47013,
+        "Name": "Phantom Index Umbrae",
+        "Level": 760,
+        "Job": 28,
+        "Icon": 37838,
+        "Stack": 1
+      },
+      {
+        "Id": 47020,
+        "Name": "Phantom Rapier Umbrae",
+        "Level": 760,
+        "Job": 112,
+        "Icon": 36871,
+        "Stack": 1
+      },
+      {
+        "Id": 47026,
+        "Name": "Phantom Flat Brush Umbrae",
+        "Level": 760,
+        "Job": 197,
+        "Icon": 37657,
+        "Stack": 1
+      },
+      {
+        "Id": 47011,
+        "Name": "Phantom Crook Umbrae",
+        "Level": 760,
+        "Job": 25,
+        "Icon": 32489,
+        "Stack": 1
+      },
+      {
+        "Id": 47014,
+        "Name": "Phantom Codex Umbrae",
+        "Level": 760,
+        "Job": 29,
+        "Icon": 37839,
+        "Stack": 1
+      },
+      {
+        "Id": 47018,
+        "Name": "Phantom Star Globe Umbrae",
+        "Level": 760,
+        "Job": 99,
+        "Icon": 34716,
+        "Stack": 1
+      },
+      {
+        "Id": 47024,
+        "Name": "Phantom Pendulums Umbrae",
+        "Level": 760,
+        "Job": 181,
+        "Icon": 37080,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Repeatable segment",
+    "Items": [
+      {
+        "Id": 50032,
+        "Name": "Phantom Sword Obscurum",
+        "Level": 775,
+        "Job": 20,
+        "Icon": 30699,
+        "Stack": 1
+      },
+      {
+        "Id": 50053,
+        "Name": "Phantom Shield Obscurum",
+        "Level": 775,
+        "Job": 20,
+        "Icon": 30288,
+        "Stack": 1
+      },
+      {
+        "Id": 50034,
+        "Name": "Phantom Bardiche Obscurum",
+        "Level": 775,
+        "Job": 22,
+        "Icon": 31273,
+        "Stack": 1
+      },
+      {
+        "Id": 50042,
+        "Name": "Phantom Guillotine Obscurum",
+        "Level": 775,
+        "Job": 98,
+        "Icon": 34028,
+        "Stack": 1
+      },
+      {
+        "Id": 50047,
+        "Name": "Phantom Gunblade Obscurum",
+        "Level": 775,
+        "Job": 149,
+        "Icon": 36119,
+        "Stack": 1
+      },
+      {
+        "Id": 50035,
+        "Name": "Phantom Fork Obscurum",
+        "Level": 775,
+        "Job": 23,
+        "Icon": 31675,
+        "Stack": 1
+      },
+      {
+        "Id": 50049,
+        "Name": "Phantom War Scythe Obscurum",
+        "Level": 775,
+        "Job": 180,
+        "Icon": 37289,
+        "Stack": 1
+      },
+      {
+        "Id": 50033,
+        "Name": "Phantom Jamadhars Obscurum",
+        "Level": 775,
+        "Job": 21,
+        "Icon": 30863,
+        "Stack": 1
+      },
+      {
+        "Id": 50045,
+        "Name": "Phantom Blade Obscurum",
+        "Level": 775,
+        "Job": 111,
+        "Icon": 36577,
+        "Stack": 1
+      },
+      {
+        "Id": 50041,
+        "Name": "Phantom Khukuri Obscurum",
+        "Level": 775,
+        "Job": 92,
+        "Icon": 33649,
+        "Stack": 1
+      },
+      {
+        "Id": 50051,
+        "Name": "Phantom Twinfangs Obscurum",
+        "Level": 775,
+        "Job": 196,
+        "Icon": 37452,
+        "Stack": 1
+      },
+      {
+        "Id": 50036,
+        "Name": "Phantom Longbow Obscurum",
+        "Level": 775,
+        "Job": 24,
+        "Icon": 32063,
+        "Stack": 1
+      },
+      {
+        "Id": 50043,
+        "Name": "Phantom Musketoon Obscurum",
+        "Level": 775,
+        "Job": 96,
+        "Icon": 34522,
+        "Stack": 1
+      },
+      {
+        "Id": 50048,
+        "Name": "Phantom Tathlums Obscurum",
+        "Level": 775,
+        "Job": 150,
+        "Icon": 36318,
+        "Stack": 1
+      },
+      {
+        "Id": 50038,
+        "Name": "Phantom Longpole Obscurum",
+        "Level": 775,
+        "Job": 26,
+        "Icon": 32909,
+        "Stack": 1
+      },
+      {
+        "Id": 50039,
+        "Name": "Phantom Index Obscurum",
+        "Level": 775,
+        "Job": 28,
+        "Icon": 37849,
+        "Stack": 1
+      },
+      {
+        "Id": 50046,
+        "Name": "Phantom Hanger Obscurum",
+        "Level": 775,
+        "Job": 112,
+        "Icon": 36876,
+        "Stack": 1
+      },
+      {
+        "Id": 50052,
+        "Name": "Phantom Round Brush Obscurum",
+        "Level": 775,
+        "Job": 197,
+        "Icon": 37662,
+        "Stack": 1
+      },
+      {
+        "Id": 50037,
+        "Name": "Phantom Cane Obscurum",
+        "Level": 775,
+        "Job": 25,
+        "Icon": 32494,
+        "Stack": 1
+      },
+      {
+        "Id": 50040,
+        "Name": "Phantom Codex Obscurum",
+        "Level": 775,
+        "Job": 29,
+        "Icon": 37848,
+        "Stack": 1
+      },
+      {
+        "Id": 50044,
+        "Name": "Phantom Star Pendant Obscurum",
+        "Level": 775,
+        "Job": 99,
+        "Icon": 34721,
+        "Stack": 1
+      },
+      {
+        "Id": 50050,
+        "Name": "Phantom Wings Obscurum",
+        "Level": 775,
+        "Job": 181,
+        "Icon": 37085,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Repeatable segment",
+    "Items": [
+      {
+        "Id": 50978,
+        "Name": "Phantom Sword Eclipticum",
+        "Level": 790,
+        "Job": 20,
+        "Icon": 30704,
+        "Stack": 1
+      },
+      {
+        "Id": 50999,
+        "Name": "Phantom Shield Eclipticum",
+        "Level": 790,
+        "Job": 20,
+        "Icon": 30293,
+        "Stack": 1
+      },
+      {
+        "Id": 50980,
+        "Name": "Phantom War Hammer Eclipticum",
+        "Level": 790,
+        "Job": 22,
+        "Icon": 31278,
+        "Stack": 1
+      },
+      {
+        "Id": 50988,
+        "Name": "Phantom Guillotine Eclipticum",
+        "Level": 790,
+        "Job": 98,
+        "Icon": 34033,
+        "Stack": 1
+      },
+      {
+        "Id": 50993,
+        "Name": "Phantom Gunblade Eclipticum",
+        "Level": 790,
+        "Job": 149,
+        "Icon": 36124,
+        "Stack": 1
+      },
+      {
+        "Id": 50981,
+        "Name": "Phantom Spear Eclipticum",
+        "Level": 790,
+        "Job": 23,
+        "Icon": 31680,
+        "Stack": 1
+      },
+      {
+        "Id": 50995,
+        "Name": "Phantom War Scythe Eclipticum",
+        "Level": 790,
+        "Job": 180,
+        "Icon": 37294,
+        "Stack": 1
+      },
+      {
+        "Id": 50979,
+        "Name": "Phantom Tonfa Eclipticum",
+        "Level": 790,
+        "Job": 21,
+        "Icon": 30868,
+        "Stack": 1
+      },
+      {
+        "Id": 50991,
+        "Name": "Phantom Blade Eclipticum",
+        "Level": 790,
+        "Job": 111,
+        "Icon": 36582,
+        "Stack": 1
+      },
+      {
+        "Id": 50987,
+        "Name": "Phantom Knives Eclipticum",
+        "Level": 790,
+        "Job": 92,
+        "Icon": 33654,
+        "Stack": 1
+      },
+      {
+        "Id": 50997,
+        "Name": "Phantom Twinfangs Eclipticum",
+        "Level": 790,
+        "Job": 196,
+        "Icon": 37457,
+        "Stack": 1
+      },
+      {
+        "Id": 50982,
+        "Name": "Phantom Harp Bow Eclipticum",
+        "Level": 790,
+        "Job": 24,
+        "Icon": 32068,
+        "Stack": 1
+      },
+      {
+        "Id": 50989,
+        "Name": "Phantom Revolver Eclipticum",
+        "Level": 790,
+        "Job": 96,
+        "Icon": 34527,
+        "Stack": 1
+      },
+      {
+        "Id": 50994,
+        "Name": "Phantom Fans Eclipticum",
+        "Level": 790,
+        "Job": 150,
+        "Icon": 36323,
+        "Stack": 1
+      },
+      {
+        "Id": 50984,
+        "Name": "Phantom Staff Eclipticum",
+        "Level": 790,
+        "Job": 26,
+        "Icon": 32914,
+        "Stack": 1
+      },
+      {
+        "Id": 50985,
+        "Name": "Phantom Index Eclipticum",
+        "Level": 790,
+        "Job": 28,
+        "Icon": 37859,
+        "Stack": 1
+      },
+      {
+        "Id": 50992,
+        "Name": "Phantom Degen Eclipticum",
+        "Level": 790,
+        "Job": 112,
+        "Icon": 36881,
+        "Stack": 1
+      },
+      {
+        "Id": 50998,
+        "Name": "Phantom Round Brush Eclipticum",
+        "Level": 790,
+        "Job": 197,
+        "Icon": 37667,
+        "Stack": 1
+      },
+      {
+        "Id": 50983,
+        "Name": "Phantom Cane Eclipticum",
+        "Level": 790,
+        "Job": 25,
+        "Icon": 32499,
+        "Stack": 1
+      },
+      {
+        "Id": 50986,
+        "Name": "Phantom Codex Eclipticum",
+        "Level": 790,
+        "Job": 29,
+        "Icon": 37858,
+        "Stack": 1
+      },
+      {
+        "Id": 50990,
+        "Name": "Phantom Star Globe Eclipticum",
+        "Level": 790,
+        "Job": 99,
+        "Icon": 34726,
+        "Stack": 1
+      },
+      {
+        "Id": 50996,
+        "Name": "Phantom Pendulums Eclipticum",
+        "Level": 790,
+        "Job": 181,
+        "Icon": 37090,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Attributes",
+    "Items": [
+      {
+        "Id": 51000,
+        "Name": "Phantom Sword Occultum",
+        "Level": 795,
+        "Job": 20,
+        "Icon": 30704,
+        "Stack": 1
+      },
+      {
+        "Id": 51021,
+        "Name": "Phantom Shield Occultum",
+        "Level": 795,
+        "Job": 20,
+        "Icon": 30293,
+        "Stack": 1
+      },
+      {
+        "Id": 51002,
+        "Name": "Phantom War Hammer Occultum",
+        "Level": 795,
+        "Job": 22,
+        "Icon": 31278,
+        "Stack": 1
+      },
+      {
+        "Id": 51010,
+        "Name": "Phantom Guillotine Occultum",
+        "Level": 795,
+        "Job": 98,
+        "Icon": 34033,
+        "Stack": 1
+      },
+      {
+        "Id": 51015,
+        "Name": "Phantom Gunblade Occultum",
+        "Level": 795,
+        "Job": 149,
+        "Icon": 36124,
+        "Stack": 1
+      },
+      {
+        "Id": 51003,
+        "Name": "Phantom Spear Occultum",
+        "Level": 795,
+        "Job": 23,
+        "Icon": 31680,
+        "Stack": 1
+      },
+      {
+        "Id": 51017,
+        "Name": "Phantom War Scythe Occultum",
+        "Level": 795,
+        "Job": 180,
+        "Icon": 37294,
+        "Stack": 1
+      },
+      {
+        "Id": 51001,
+        "Name": "Phantom Tonfa Occultum",
+        "Level": 795,
+        "Job": 21,
+        "Icon": 30868,
+        "Stack": 1
+      },
+      {
+        "Id": 51013,
+        "Name": "Phantom Blade Occultum",
+        "Level": 795,
+        "Job": 111,
+        "Icon": 36582,
+        "Stack": 1
+      },
+      {
+        "Id": 51009,
+        "Name": "Phantom Knives Occultum",
+        "Level": 795,
+        "Job": 92,
+        "Icon": 33654,
+        "Stack": 1
+      },
+      {
+        "Id": 51019,
+        "Name": "Phantom Twinfangs Occultum",
+        "Level": 795,
+        "Job": 196,
+        "Icon": 37457,
+        "Stack": 1
+      },
+      {
+        "Id": 51004,
+        "Name": "Phantom Harp Bow Occultum",
+        "Level": 795,
+        "Job": 24,
+        "Icon": 32068,
+        "Stack": 1
+      },
+      {
+        "Id": 51011,
+        "Name": "Phantom Revolver Occultum",
+        "Level": 795,
+        "Job": 96,
+        "Icon": 34527,
+        "Stack": 1
+      },
+      {
+        "Id": 51016,
+        "Name": "Phantom Fans Occultum",
+        "Level": 795,
+        "Job": 150,
+        "Icon": 36323,
+        "Stack": 1
+      },
+      {
+        "Id": 51006,
+        "Name": "Phantom Staff Occultum",
+        "Level": 795,
+        "Job": 26,
+        "Icon": 32914,
+        "Stack": 1
+      },
+      {
+        "Id": 51007,
+        "Name": "Phantom Index Occultum",
+        "Level": 795,
+        "Job": 28,
+        "Icon": 37859,
+        "Stack": 1
+      },
+      {
+        "Id": 51014,
+        "Name": "Phantom Degen Occultum",
+        "Level": 795,
+        "Job": 112,
+        "Icon": 36881,
+        "Stack": 1
+      },
+      {
+        "Id": 51020,
+        "Name": "Phantom Round Brush Occultum",
+        "Level": 795,
+        "Job": 197,
+        "Icon": 37667,
+        "Stack": 1
+      },
+      {
+        "Id": 51005,
+        "Name": "Phantom Cane Occultum",
+        "Level": 795,
+        "Job": 25,
+        "Icon": 32499,
+        "Stack": 1
+      },
+      {
+        "Id": 51008,
+        "Name": "Phantom Codex Occultum",
+        "Level": 795,
+        "Job": 29,
+        "Icon": 37858,
+        "Stack": 1
+      },
+      {
+        "Id": 51012,
+        "Name": "Phantom Star Globe Occultum",
+        "Level": 795,
+        "Job": 99,
+        "Icon": 34726,
+        "Stack": 1
+      },
+      {
+        "Id": 51018,
+        "Name": "Phantom Pendulums Occultum",
+        "Level": 795,
+        "Job": 181,
+        "Icon": 37090,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Phantom Weapon Table",
+    "Items": [
+      {
+        "Id": 47869,
+        "Name": "Phantom Sword Penumbrae",
+        "Level": 745,
+        "Job": 20,
+        "Icon": 30694,
+        "Stack": 1
+      },
+      {
+        "Id": 47890,
+        "Name": "Phantom Kite Shield Penumbrae",
+        "Level": 745,
+        "Job": 20,
+        "Icon": 30283,
+        "Stack": 1
+      },
+      {
+        "Id": 47871,
+        "Name": "Phantom Bardiche Penumbrae",
+        "Level": 745,
+        "Job": 22,
+        "Icon": 31268,
+        "Stack": 1
+      },
+      {
+        "Id": 47879,
+        "Name": "Phantom Guillotine Penumbrae",
+        "Level": 745,
+        "Job": 98,
+        "Icon": 34023,
+        "Stack": 1
+      },
+      {
+        "Id": 47884,
+        "Name": "Phantom Bayonet Penumbrae",
+        "Level": 745,
+        "Job": 149,
+        "Icon": 36114,
+        "Stack": 1
+      },
+      {
+        "Id": 47872,
+        "Name": "Phantom Spear Penumbrae",
+        "Level": 745,
+        "Job": 23,
+        "Icon": 31670,
+        "Stack": 1
+      },
+      {
+        "Id": 47886,
+        "Name": "Phantom War Scythe Penumbrae",
+        "Level": 745,
+        "Job": 180,
+        "Icon": 37284,
+        "Stack": 1
+      },
+      {
+        "Id": 47870,
+        "Name": "Phantom Knuckles Penumbrae",
+        "Level": 745,
+        "Job": 21,
+        "Icon": 30858,
+        "Stack": 1
+      },
+      {
+        "Id": 47882,
+        "Name": "Phantom Blade Penumbrae",
+        "Level": 745,
+        "Job": 111,
+        "Icon": 36572,
+        "Stack": 1
+      },
+      {
+        "Id": 47878,
+        "Name": "Phantom Cleavers Penumbrae",
+        "Level": 745,
+        "Job": 92,
+        "Icon": 33644,
+        "Stack": 1
+      },
+      {
+        "Id": 47888,
+        "Name": "Phantom Twinfangs Penumbrae",
+        "Level": 745,
+        "Job": 196,
+        "Icon": 37447,
+        "Stack": 1
+      },
+      {
+        "Id": 47873,
+        "Name": "Phantom Harp Bow Penumbrae",
+        "Level": 745,
+        "Job": 24,
+        "Icon": 32058,
+        "Stack": 1
+      },
+      {
+        "Id": 47880,
+        "Name": "Phantom Arquebus Penumbrae",
+        "Level": 745,
+        "Job": 96,
+        "Icon": 34517,
+        "Stack": 1
+      },
+      {
+        "Id": 47885,
+        "Name": "Phantom Terpna Penumbrae",
+        "Level": 745,
+        "Job": 150,
+        "Icon": 36313,
+        "Stack": 1
+      },
+      {
+        "Id": 47006,
+        "Name": "Phantom Sword Umbrae",
+        "Level": 760,
+        "Job": 20,
+        "Icon": 30694,
+        "Stack": 1
+      },
+      {
+        "Id": 47027,
+        "Name": "Phantom Kite Shield Umbrae",
+        "Level": 760,
+        "Job": 20,
+        "Icon": 30283,
+        "Stack": 1
+      },
+      {
+        "Id": 47008,
+        "Name": "Phantom Bardiche Umbrae",
+        "Level": 760,
+        "Job": 22,
+        "Icon": 31268,
+        "Stack": 1
+      },
+      {
+        "Id": 47016,
+        "Name": "Phantom Guillotine Umbrae",
+        "Level": 760,
+        "Job": 98,
+        "Icon": 34023,
+        "Stack": 1
+      },
+      {
+        "Id": 47021,
+        "Name": "Phantom Bayonet Umbrae",
+        "Level": 760,
+        "Job": 149,
+        "Icon": 36114,
+        "Stack": 1
+      },
+      {
+        "Id": 47009,
+        "Name": "Phantom Spear Umbrae",
+        "Level": 760,
+        "Job": 23,
+        "Icon": 31670,
+        "Stack": 1
+      },
+      {
+        "Id": 47023,
+        "Name": "Phantom War Scythe Umbrae",
+        "Level": 760,
+        "Job": 180,
+        "Icon": 37284,
+        "Stack": 1
+      },
+      {
+        "Id": 47007,
+        "Name": "Phantom Knuckles Umbrae",
+        "Level": 760,
+        "Job": 21,
+        "Icon": 30858,
+        "Stack": 1
+      },
+      {
+        "Id": 47019,
+        "Name": "Phantom Blade Umbrae",
+        "Level": 760,
+        "Job": 111,
+        "Icon": 36572,
+        "Stack": 1
+      },
+      {
+        "Id": 47015,
+        "Name": "Phantom Cleavers Umbrae",
+        "Level": 760,
+        "Job": 92,
+        "Icon": 33644,
+        "Stack": 1
+      },
+      {
+        "Id": 47025,
+        "Name": "Phantom Twinfangs Umbrae",
+        "Level": 760,
+        "Job": 196,
+        "Icon": 37447,
+        "Stack": 1
+      },
+      {
+        "Id": 47010,
+        "Name": "Phantom Harp Bow Umbrae",
+        "Level": 760,
+        "Job": 24,
+        "Icon": 32058,
+        "Stack": 1
+      },
+      {
+        "Id": 47017,
+        "Name": "Phantom Arquebus Umbrae",
+        "Level": 760,
+        "Job": 96,
+        "Icon": 34517,
+        "Stack": 1
+      },
+      {
+        "Id": 47022,
+        "Name": "Phantom Terpna Umbrae",
+        "Level": 760,
+        "Job": 150,
+        "Icon": 36313,
+        "Stack": 1
+      },
+      {
+        "Id": 50032,
+        "Name": "Phantom Sword Obscurum",
+        "Level": 775,
+        "Job": 20,
+        "Icon": 30699,
+        "Stack": 1
+      },
+      {
+        "Id": 50053,
+        "Name": "Phantom Shield Obscurum",
+        "Level": 775,
+        "Job": 20,
+        "Icon": 30288,
+        "Stack": 1
+      },
+      {
+        "Id": 50034,
+        "Name": "Phantom Bardiche Obscurum",
+        "Level": 775,
+        "Job": 22,
+        "Icon": 31273,
+        "Stack": 1
+      },
+      {
+        "Id": 50042,
+        "Name": "Phantom Guillotine Obscurum",
+        "Level": 775,
+        "Job": 98,
+        "Icon": 34028,
+        "Stack": 1
+      },
+      {
+        "Id": 50047,
+        "Name": "Phantom Gunblade Obscurum",
+        "Level": 775,
+        "Job": 149,
+        "Icon": 36119,
+        "Stack": 1
+      },
+      {
+        "Id": 50035,
+        "Name": "Phantom Fork Obscurum",
+        "Level": 775,
+        "Job": 23,
+        "Icon": 31675,
+        "Stack": 1
+      },
+      {
+        "Id": 50049,
+        "Name": "Phantom War Scythe Obscurum",
+        "Level": 775,
+        "Job": 180,
+        "Icon": 37289,
+        "Stack": 1
+      },
+      {
+        "Id": 50033,
+        "Name": "Phantom Jamadhars Obscurum",
+        "Level": 775,
+        "Job": 21,
+        "Icon": 30863,
+        "Stack": 1
+      },
+      {
+        "Id": 50045,
+        "Name": "Phantom Blade Obscurum",
+        "Level": 775,
+        "Job": 111,
+        "Icon": 36577,
+        "Stack": 1
+      },
+      {
+        "Id": 50041,
+        "Name": "Phantom Khukuri Obscurum",
+        "Level": 775,
+        "Job": 92,
+        "Icon": 33649,
+        "Stack": 1
+      },
+      {
+        "Id": 50051,
+        "Name": "Phantom Twinfangs Obscurum",
+        "Level": 775,
+        "Job": 196,
+        "Icon": 37452,
+        "Stack": 1
+      },
+      {
+        "Id": 50036,
+        "Name": "Phantom Longbow Obscurum",
+        "Level": 775,
+        "Job": 24,
+        "Icon": 32063,
+        "Stack": 1
+      },
+      {
+        "Id": 50043,
+        "Name": "Phantom Musketoon Obscurum",
+        "Level": 775,
+        "Job": 96,
+        "Icon": 34522,
+        "Stack": 1
+      },
+      {
+        "Id": 50048,
+        "Name": "Phantom Tathlums Obscurum",
+        "Level": 775,
+        "Job": 150,
+        "Icon": 36318,
+        "Stack": 1
+      },
+      {
+        "Id": 50978,
+        "Name": "Phantom Sword Eclipticum",
+        "Level": 790,
+        "Job": 20,
+        "Icon": 30704,
+        "Stack": 1
+      },
+      {
+        "Id": 50999,
+        "Name": "Phantom Shield Eclipticum",
+        "Level": 790,
+        "Job": 20,
+        "Icon": 30293,
+        "Stack": 1
+      },
+      {
+        "Id": 50980,
+        "Name": "Phantom War Hammer Eclipticum",
+        "Level": 790,
+        "Job": 22,
+        "Icon": 31278,
+        "Stack": 1
+      },
+      {
+        "Id": 50988,
+        "Name": "Phantom Guillotine Eclipticum",
+        "Level": 790,
+        "Job": 98,
+        "Icon": 34033,
+        "Stack": 1
+      },
+      {
+        "Id": 50993,
+        "Name": "Phantom Gunblade Eclipticum",
+        "Level": 790,
+        "Job": 149,
+        "Icon": 36124,
+        "Stack": 1
+      },
+      {
+        "Id": 50981,
+        "Name": "Phantom Spear Eclipticum",
+        "Level": 790,
+        "Job": 23,
+        "Icon": 31680,
+        "Stack": 1
+      },
+      {
+        "Id": 50995,
+        "Name": "Phantom War Scythe Eclipticum",
+        "Level": 790,
+        "Job": 180,
+        "Icon": 37294,
+        "Stack": 1
+      },
+      {
+        "Id": 50979,
+        "Name": "Phantom Tonfa Eclipticum",
+        "Level": 790,
+        "Job": 21,
+        "Icon": 30868,
+        "Stack": 1
+      },
+      {
+        "Id": 50991,
+        "Name": "Phantom Blade Eclipticum",
+        "Level": 790,
+        "Job": 111,
+        "Icon": 36582,
+        "Stack": 1
+      },
+      {
+        "Id": 50987,
+        "Name": "Phantom Knives Eclipticum",
+        "Level": 790,
+        "Job": 92,
+        "Icon": 33654,
+        "Stack": 1
+      },
+      {
+        "Id": 50997,
+        "Name": "Phantom Twinfangs Eclipticum",
+        "Level": 790,
+        "Job": 196,
+        "Icon": 37457,
+        "Stack": 1
+      },
+      {
+        "Id": 50982,
+        "Name": "Phantom Harp Bow Eclipticum",
+        "Level": 790,
+        "Job": 24,
+        "Icon": 32068,
+        "Stack": 1
+      },
+      {
+        "Id": 50989,
+        "Name": "Phantom Revolver Eclipticum",
+        "Level": 790,
+        "Job": 96,
+        "Icon": 34527,
+        "Stack": 1
+      },
+      {
+        "Id": 50994,
+        "Name": "Phantom Fans Eclipticum",
+        "Level": 790,
+        "Job": 150,
+        "Icon": 36323,
+        "Stack": 1
+      },
+      {
+        "Id": 51000,
+        "Name": "Phantom Sword Occultum",
+        "Level": 795,
+        "Job": 20,
+        "Icon": 30704,
+        "Stack": 1
+      },
+      {
+        "Id": 51021,
+        "Name": "Phantom Shield Occultum",
+        "Level": 795,
+        "Job": 20,
+        "Icon": 30293,
+        "Stack": 1
+      },
+      {
+        "Id": 51002,
+        "Name": "Phantom War Hammer Occultum",
+        "Level": 795,
+        "Job": 22,
+        "Icon": 31278,
+        "Stack": 1
+      },
+      {
+        "Id": 51010,
+        "Name": "Phantom Guillotine Occultum",
+        "Level": 795,
+        "Job": 98,
+        "Icon": 34033,
+        "Stack": 1
+      },
+      {
+        "Id": 51015,
+        "Name": "Phantom Gunblade Occultum",
+        "Level": 795,
+        "Job": 149,
+        "Icon": 36124,
+        "Stack": 1
+      },
+      {
+        "Id": 51003,
+        "Name": "Phantom Spear Occultum",
+        "Level": 795,
+        "Job": 23,
+        "Icon": 31680,
+        "Stack": 1
+      },
+      {
+        "Id": 51017,
+        "Name": "Phantom War Scythe Occultum",
+        "Level": 795,
+        "Job": 180,
+        "Icon": 37294,
+        "Stack": 1
+      },
+      {
+        "Id": 51001,
+        "Name": "Phantom Tonfa Occultum",
+        "Level": 795,
+        "Job": 21,
+        "Icon": 30868,
+        "Stack": 1
+      },
+      {
+        "Id": 51013,
+        "Name": "Phantom Blade Occultum",
+        "Level": 795,
+        "Job": 111,
+        "Icon": 36582,
+        "Stack": 1
+      },
+      {
+        "Id": 51009,
+        "Name": "Phantom Knives Occultum",
+        "Level": 795,
+        "Job": 92,
+        "Icon": 33654,
+        "Stack": 1
+      },
+      {
+        "Id": 51019,
+        "Name": "Phantom Twinfangs Occultum",
+        "Level": 795,
+        "Job": 196,
+        "Icon": 37457,
+        "Stack": 1
+      },
+      {
+        "Id": 51004,
+        "Name": "Phantom Harp Bow Occultum",
+        "Level": 795,
+        "Job": 24,
+        "Icon": 32068,
+        "Stack": 1
+      },
+      {
+        "Id": 51011,
+        "Name": "Phantom Revolver Occultum",
+        "Level": 795,
+        "Job": 96,
+        "Icon": 34527,
+        "Stack": 1
+      },
+      {
+        "Id": 51016,
+        "Name": "Phantom Fans Occultum",
+        "Level": 795,
+        "Job": 150,
+        "Icon": 36323,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Phantom Weapon Table",
+    "Items": [
+      {
+        "Id": 47875,
+        "Name": "Phantom Staff Penumbrae",
+        "Level": 745,
+        "Job": 26,
+        "Icon": 32904,
+        "Stack": 1
+      },
+      {
+        "Id": 47876,
+        "Name": "Phantom Index Penumbrae",
+        "Level": 745,
+        "Job": 28,
+        "Icon": 37838,
+        "Stack": 1
+      },
+      {
+        "Id": 47883,
+        "Name": "Phantom Rapier Penumbrae",
+        "Level": 745,
+        "Job": 112,
+        "Icon": 36871,
+        "Stack": 1
+      },
+      {
+        "Id": 47889,
+        "Name": "Phantom Flat Brush Penumbrae",
+        "Level": 745,
+        "Job": 197,
+        "Icon": 37657,
+        "Stack": 1
+      },
+      {
+        "Id": 47874,
+        "Name": "Phantom Crook Penumbrae",
+        "Level": 745,
+        "Job": 25,
+        "Icon": 32489,
+        "Stack": 1
+      },
+      {
+        "Id": 47877,
+        "Name": "Phantom Codex Penumbrae",
+        "Level": 745,
+        "Job": 29,
+        "Icon": 37839,
+        "Stack": 1
+      },
+      {
+        "Id": 47881,
+        "Name": "Phantom Star Globe Penumbrae",
+        "Level": 745,
+        "Job": 99,
+        "Icon": 34716,
+        "Stack": 1
+      },
+      {
+        "Id": 47887,
+        "Name": "Phantom Pendulums Penumbrae",
+        "Level": 745,
+        "Job": 181,
+        "Icon": 37080,
+        "Stack": 1
+      },
+      {
+        "Id": 47012,
+        "Name": "Phantom Staff Umbrae",
+        "Level": 760,
+        "Job": 26,
+        "Icon": 32904,
+        "Stack": 1
+      },
+      {
+        "Id": 47013,
+        "Name": "Phantom Index Umbrae",
+        "Level": 760,
+        "Job": 28,
+        "Icon": 37838,
+        "Stack": 1
+      },
+      {
+        "Id": 47020,
+        "Name": "Phantom Rapier Umbrae",
+        "Level": 760,
+        "Job": 112,
+        "Icon": 36871,
+        "Stack": 1
+      },
+      {
+        "Id": 47026,
+        "Name": "Phantom Flat Brush Umbrae",
+        "Level": 760,
+        "Job": 197,
+        "Icon": 37657,
+        "Stack": 1
+      },
+      {
+        "Id": 47011,
+        "Name": "Phantom Crook Umbrae",
+        "Level": 760,
+        "Job": 25,
+        "Icon": 32489,
+        "Stack": 1
+      },
+      {
+        "Id": 47014,
+        "Name": "Phantom Codex Umbrae",
+        "Level": 760,
+        "Job": 29,
+        "Icon": 37839,
+        "Stack": 1
+      },
+      {
+        "Id": 47018,
+        "Name": "Phantom Star Globe Umbrae",
+        "Level": 760,
+        "Job": 99,
+        "Icon": 34716,
+        "Stack": 1
+      },
+      {
+        "Id": 47024,
+        "Name": "Phantom Pendulums Umbrae",
+        "Level": 760,
+        "Job": 181,
+        "Icon": 37080,
+        "Stack": 1
+      },
+      {
+        "Id": 50038,
+        "Name": "Phantom Longpole Obscurum",
+        "Level": 775,
+        "Job": 26,
+        "Icon": 32909,
+        "Stack": 1
+      },
+      {
+        "Id": 50039,
+        "Name": "Phantom Index Obscurum",
+        "Level": 775,
+        "Job": 28,
+        "Icon": 37849,
+        "Stack": 1
+      },
+      {
+        "Id": 50046,
+        "Name": "Phantom Hanger Obscurum",
+        "Level": 775,
+        "Job": 112,
+        "Icon": 36876,
+        "Stack": 1
+      },
+      {
+        "Id": 50052,
+        "Name": "Phantom Round Brush Obscurum",
+        "Level": 775,
+        "Job": 197,
+        "Icon": 37662,
+        "Stack": 1
+      },
+      {
+        "Id": 50037,
+        "Name": "Phantom Cane Obscurum",
+        "Level": 775,
+        "Job": 25,
+        "Icon": 32494,
+        "Stack": 1
+      },
+      {
+        "Id": 50040,
+        "Name": "Phantom Codex Obscurum",
+        "Level": 775,
+        "Job": 29,
+        "Icon": 37848,
+        "Stack": 1
+      },
+      {
+        "Id": 50044,
+        "Name": "Phantom Star Pendant Obscurum",
+        "Level": 775,
+        "Job": 99,
+        "Icon": 34721,
+        "Stack": 1
+      },
+      {
+        "Id": 50050,
+        "Name": "Phantom Wings Obscurum",
+        "Level": 775,
+        "Job": 181,
+        "Icon": 37085,
+        "Stack": 1
+      },
+      {
+        "Id": 50984,
+        "Name": "Phantom Staff Eclipticum",
+        "Level": 790,
+        "Job": 26,
+        "Icon": 32914,
+        "Stack": 1
+      },
+      {
+        "Id": 50985,
+        "Name": "Phantom Index Eclipticum",
+        "Level": 790,
+        "Job": 28,
+        "Icon": 37859,
+        "Stack": 1
+      },
+      {
+        "Id": 50992,
+        "Name": "Phantom Degen Eclipticum",
+        "Level": 790,
+        "Job": 112,
+        "Icon": 36881,
+        "Stack": 1
+      },
+      {
+        "Id": 50998,
+        "Name": "Phantom Round Brush Eclipticum",
+        "Level": 790,
+        "Job": 197,
+        "Icon": 37667,
+        "Stack": 1
+      },
+      {
+        "Id": 50983,
+        "Name": "Phantom Cane Eclipticum",
+        "Level": 790,
+        "Job": 25,
+        "Icon": 32499,
+        "Stack": 1
+      },
+      {
+        "Id": 50986,
+        "Name": "Phantom Codex Eclipticum",
+        "Level": 790,
+        "Job": 29,
+        "Icon": 37858,
+        "Stack": 1
+      },
+      {
+        "Id": 50990,
+        "Name": "Phantom Star Globe Eclipticum",
+        "Level": 790,
+        "Job": 99,
+        "Icon": 34726,
+        "Stack": 1
+      },
+      {
+        "Id": 50996,
+        "Name": "Phantom Pendulums Eclipticum",
+        "Level": 790,
+        "Job": 181,
+        "Icon": 37090,
+        "Stack": 1
+      },
+      {
+        "Id": 51006,
+        "Name": "Phantom Staff Occultum",
+        "Level": 795,
+        "Job": 26,
+        "Icon": 32914,
+        "Stack": 1
+      },
+      {
+        "Id": 51007,
+        "Name": "Phantom Index Occultum",
+        "Level": 795,
+        "Job": 28,
+        "Icon": 37859,
+        "Stack": 1
+      },
+      {
+        "Id": 51014,
+        "Name": "Phantom Degen Occultum",
+        "Level": 795,
+        "Job": 112,
+        "Icon": 36881,
+        "Stack": 1
+      },
+      {
+        "Id": 51020,
+        "Name": "Phantom Round Brush Occultum",
+        "Level": 795,
+        "Job": 197,
+        "Icon": 37667,
+        "Stack": 1
+      },
+      {
+        "Id": 51005,
+        "Name": "Phantom Cane Occultum",
+        "Level": 795,
+        "Job": 25,
+        "Icon": 32499,
+        "Stack": 1
+      },
+      {
+        "Id": 51008,
+        "Name": "Phantom Codex Occultum",
+        "Level": 795,
+        "Job": 29,
+        "Icon": 37858,
+        "Stack": 1
+      },
+      {
+        "Id": 51012,
+        "Name": "Phantom Star Globe Occultum",
+        "Level": 795,
+        "Job": 99,
+        "Icon": 34726,
+        "Stack": 1
+      },
+      {
+        "Id": 51018,
+        "Name": "Phantom Pendulums Occultum",
+        "Level": 795,
+        "Job": 181,
+        "Icon": 37090,
+        "Stack": 1
+      }
+    ]
+  }
+]

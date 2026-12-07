@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — simplified daily workflow
+- Reworked the default screen around three answers: current weapon, purchases for the next step, and materials to save for the queue.
+- Reduced the primary navigation to Today / Weapons / Buy / Materials. Progress, Settings and Diagnostics are under More.
+- Added the next resulting weapon stage and a clear empty state when the next step has no direct purchase.
+- Kept detailed tables and all six series available without forcing them into the first screen.
+
 ## 0.2.0 — 2026-12-07 (local acceptance candidate)
 - Added all six combat relic series: 95 independent targets, 8/8/16/6/4/5 stages, 989 checked Item rows.
 - Added shared one-time prerequisites, first-free Resistance choice, Mathematics, Zodiac HQ-only inputs, sequential map/book/Mahatma budgets, and manual activity/paid progress.
@@ -14,3 +20,4 @@
 - Phase 2: GC alternative, real Sand token routes, strategy comparison, manual Growth/Light and duty-credit tracking, history, weekly/monthly confirmed-spend analytics, import/export, diagnostics.
 - Offline checks cover the 1840-Poetics fixture, full 23000 route, cache safety, two-target allocation, persistence recovery and 500 randomized budget cases.
 - Game loading, retainer transfers, UI DPI and game FPS still require live acceptance. This is not a claim of completed in-game testing.
+

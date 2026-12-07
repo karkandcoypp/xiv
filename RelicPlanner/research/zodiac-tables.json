@@ -1,0 +1,1463 @@
+[
+  {
+    "Heading": "Zodiac Weapons (IL 80)",
+    "Items": [
+      {
+        "Id": 1675,
+        "Name": "Curtana",
+        "Level": 80,
+        "Job": 20,
+        "Icon": 30446,
+        "Stack": 1
+      },
+      {
+        "Id": 2306,
+        "Name": "Holy Shield",
+        "Level": 80,
+        "Job": 20,
+        "Icon": 30056,
+        "Stack": 1
+      },
+      {
+        "Id": 1816,
+        "Name": "Bravura",
+        "Level": 80,
+        "Job": 22,
+        "Icon": 31440,
+        "Stack": 1
+      },
+      {
+        "Id": 1885,
+        "Name": "Gae Bolg",
+        "Level": 80,
+        "Job": 23,
+        "Icon": 31842,
+        "Stack": 1
+      },
+      {
+        "Id": 1746,
+        "Name": "Sphairai",
+        "Level": 80,
+        "Job": 21,
+        "Icon": 31034,
+        "Stack": 1
+      },
+      {
+        "Id": 7888,
+        "Name": "Yoshimitsu",
+        "Level": 80,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 1955,
+        "Name": "Artemis Bow",
+        "Level": 80,
+        "Job": 24,
+        "Icon": 32238,
+        "Stack": 1
+      },
+      {
+        "Id": 2140,
+        "Name": "Stardust Rod",
+        "Level": 80,
+        "Job": 26,
+        "Icon": 33012,
+        "Stack": 1
+      },
+      {
+        "Id": 2213,
+        "Name": "The Veil of Wiyu",
+        "Level": 80,
+        "Job": 28,
+        "Icon": 33457,
+        "Stack": 1
+      },
+      {
+        "Id": 2052,
+        "Name": "Thyrus",
+        "Level": 80,
+        "Job": 25,
+        "Icon": 32626,
+        "Stack": 1
+      },
+      {
+        "Id": 2214,
+        "Name": "Omnilex",
+        "Level": 80,
+        "Job": 29,
+        "Icon": 33458,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Zenith Zodiac Weapons (IL 90)",
+    "Items": [
+      {
+        "Id": 6257,
+        "Name": "Curtana Zenith",
+        "Level": 90,
+        "Job": 20,
+        "Icon": 30446,
+        "Stack": 1
+      },
+      {
+        "Id": 6266,
+        "Name": "Holy Shield Zenith",
+        "Level": 90,
+        "Job": 20,
+        "Icon": 30056,
+        "Stack": 1
+      },
+      {
+        "Id": 6259,
+        "Name": "Bravura Zenith",
+        "Level": 90,
+        "Job": 22,
+        "Icon": 31440,
+        "Stack": 1
+      },
+      {
+        "Id": 6260,
+        "Name": "Gae Bolg Zenith",
+        "Level": 90,
+        "Job": 23,
+        "Icon": 31842,
+        "Stack": 1
+      },
+      {
+        "Id": 6258,
+        "Name": "Sphairai Zenith",
+        "Level": 90,
+        "Job": 21,
+        "Icon": 31034,
+        "Stack": 1
+      },
+      {
+        "Id": 7888,
+        "Name": "Yoshimitsu",
+        "Level": 80,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 9250,
+        "Name": "Yoshimitsu Zenith",
+        "Level": 90,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 6261,
+        "Name": "Artemis Bow Zenith",
+        "Level": 90,
+        "Job": 24,
+        "Icon": 32238,
+        "Stack": 1
+      },
+      {
+        "Id": 6263,
+        "Name": "Stardust Rod Zenith",
+        "Level": 90,
+        "Job": 26,
+        "Icon": 33012,
+        "Stack": 1
+      },
+      {
+        "Id": 6264,
+        "Name": "The Veil of Wiyu Zenith",
+        "Level": 90,
+        "Job": 28,
+        "Icon": 33457,
+        "Stack": 1
+      },
+      {
+        "Id": 6262,
+        "Name": "Thyrus Zenith",
+        "Level": 90,
+        "Job": 25,
+        "Icon": 32626,
+        "Stack": 1
+      },
+      {
+        "Id": 6265,
+        "Name": "Omnilex Zenith",
+        "Level": 90,
+        "Job": 29,
+        "Icon": 33458,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Atma Zodiac Weapons (IL 100)",
+    "Items": [
+      {
+        "Id": 7824,
+        "Name": "Curtana Atma",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 7833,
+        "Name": "Holy Shield Atma",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 7826,
+        "Name": "Bravura Atma",
+        "Level": 100,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 7827,
+        "Name": "Gae Bolg Atma",
+        "Level": 100,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 7825,
+        "Name": "Sphairai Atma",
+        "Level": 100,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9251,
+        "Name": "Yoshimitsu Atma",
+        "Level": 100,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 7828,
+        "Name": "Artemis Bow Atma",
+        "Level": 100,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 7830,
+        "Name": "Stardust Rod Atma",
+        "Level": 100,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 7831,
+        "Name": "The Veil of Wiyu Atma",
+        "Level": 100,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 7829,
+        "Name": "Thyrus Atma",
+        "Level": 100,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 7832,
+        "Name": "Omnilex Atma",
+        "Level": 100,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Animus Zodiac Weapons (IL 100)",
+    "Items": [
+      {
+        "Id": 7834,
+        "Name": "Curtana Animus",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 7843,
+        "Name": "Holy Shield Animus",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 7836,
+        "Name": "Bravura Animus",
+        "Level": 100,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 7837,
+        "Name": "Gae Bolg Animus",
+        "Level": 100,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 7835,
+        "Name": "Sphairai Animus",
+        "Level": 100,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9252,
+        "Name": "Yoshimitsu Animus",
+        "Level": 100,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 7838,
+        "Name": "Artemis Bow Animus",
+        "Level": 100,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 7840,
+        "Name": "Stardust Rod Animus",
+        "Level": 100,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 7841,
+        "Name": "The Veil of Wiyu Animus",
+        "Level": 100,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 7839,
+        "Name": "Thyrus Animus",
+        "Level": 100,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 7842,
+        "Name": "Omnilex Animus",
+        "Level": 100,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Novus Zodiac Weapons (IL 110)",
+    "Items": [
+      {
+        "Id": 7863,
+        "Name": "Curtana Novus",
+        "Level": 110,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 7872,
+        "Name": "Holy Shield Novus",
+        "Level": 110,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 7865,
+        "Name": "Bravura Novus",
+        "Level": 110,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 7866,
+        "Name": "Gae Bolg Novus",
+        "Level": 110,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 7864,
+        "Name": "Sphairai Novus",
+        "Level": 110,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9253,
+        "Name": "Yoshimitsu Novus",
+        "Level": 110,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 7867,
+        "Name": "Artemis Bow Novus",
+        "Level": 110,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 7869,
+        "Name": "Stardust Rod Novus",
+        "Level": 110,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 7870,
+        "Name": "The Veil of Wiyu Novus",
+        "Level": 110,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 7868,
+        "Name": "Thyrus Novus",
+        "Level": 110,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 7871,
+        "Name": "Omnilex Novus",
+        "Level": 110,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Nexus Zodiac Weapons (IL 115)",
+    "Items": [
+      {
+        "Id": 8649,
+        "Name": "Curtana Nexus",
+        "Level": 115,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 8658,
+        "Name": "Holy Shield Nexus",
+        "Level": 115,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 8651,
+        "Name": "Bravura Nexus",
+        "Level": 115,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 8652,
+        "Name": "Gae Bolg Nexus",
+        "Level": 115,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 8650,
+        "Name": "Sphairai Nexus",
+        "Level": 115,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9254,
+        "Name": "Yoshimitsu Nexus",
+        "Level": 115,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 8653,
+        "Name": "Artemis Bow Nexus",
+        "Level": 115,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 8655,
+        "Name": "Stardust Rod Nexus",
+        "Level": 115,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 8656,
+        "Name": "The Veil of Wiyu Nexus",
+        "Level": 115,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 8654,
+        "Name": "Thyrus Nexus",
+        "Level": 115,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 8657,
+        "Name": "Omnilex Nexus",
+        "Level": 115,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Zodiac Braves Weapons (IL 125)",
+    "Items": [
+      {
+        "Id": 9491,
+        "Name": "Excalibur",
+        "Level": 125,
+        "Job": 20,
+        "Icon": 30515,
+        "Stack": 1
+      },
+      {
+        "Id": 9500,
+        "Name": "Aegis Shield",
+        "Level": 125,
+        "Job": 20,
+        "Icon": 30109,
+        "Stack": 1
+      },
+      {
+        "Id": 9493,
+        "Name": "Ragnarok",
+        "Level": 125,
+        "Job": 22,
+        "Icon": 31488,
+        "Stack": 1
+      },
+      {
+        "Id": 9494,
+        "Name": "Longinus",
+        "Level": 125,
+        "Job": 23,
+        "Icon": 31887,
+        "Stack": 1
+      },
+      {
+        "Id": 9492,
+        "Name": "Kaiser Knuckles",
+        "Level": 125,
+        "Job": 21,
+        "Icon": 31082,
+        "Stack": 1
+      },
+      {
+        "Id": 9501,
+        "Name": "Sasuke's Blades",
+        "Level": 125,
+        "Job": 92,
+        "Icon": 33870,
+        "Stack": 1
+      },
+      {
+        "Id": 9495,
+        "Name": "Yoichi Bow",
+        "Level": 125,
+        "Job": 24,
+        "Icon": 32283,
+        "Stack": 1
+      },
+      {
+        "Id": 9497,
+        "Name": "Lilith Rod",
+        "Level": 125,
+        "Job": 26,
+        "Icon": 33031,
+        "Stack": 1
+      },
+      {
+        "Id": 9498,
+        "Name": "Apocalypse",
+        "Level": 125,
+        "Job": 28,
+        "Icon": 33498,
+        "Stack": 1
+      },
+      {
+        "Id": 9496,
+        "Name": "Nirvana",
+        "Level": 125,
+        "Job": 25,
+        "Icon": 32663,
+        "Stack": 1
+      },
+      {
+        "Id": 9499,
+        "Name": "Last Resort",
+        "Level": 125,
+        "Job": 29,
+        "Icon": 33499,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Zodiac Zeta Weapons (IL 135)",
+    "Items": [
+      {
+        "Id": 10054,
+        "Name": "Excalibur Zeta",
+        "Level": 135,
+        "Job": 20,
+        "Icon": 30515,
+        "Stack": 1
+      },
+      {
+        "Id": 10063,
+        "Name": "Aegis Shield Zeta",
+        "Level": 135,
+        "Job": 20,
+        "Icon": 30109,
+        "Stack": 1
+      },
+      {
+        "Id": 10056,
+        "Name": "Ragnarok Zeta",
+        "Level": 135,
+        "Job": 22,
+        "Icon": 31488,
+        "Stack": 1
+      },
+      {
+        "Id": 10057,
+        "Name": "Longinus Zeta",
+        "Level": 135,
+        "Job": 23,
+        "Icon": 31887,
+        "Stack": 1
+      },
+      {
+        "Id": 10055,
+        "Name": "Kaiser Knuckles Zeta",
+        "Level": 135,
+        "Job": 21,
+        "Icon": 31082,
+        "Stack": 1
+      },
+      {
+        "Id": 10064,
+        "Name": "Sasuke's Blades Zeta",
+        "Level": 135,
+        "Job": 92,
+        "Icon": 33870,
+        "Stack": 1
+      },
+      {
+        "Id": 10058,
+        "Name": "Yoichi Bow Zeta",
+        "Level": 135,
+        "Job": 24,
+        "Icon": 32283,
+        "Stack": 1
+      },
+      {
+        "Id": 10060,
+        "Name": "Lilith Rod Zeta",
+        "Level": 135,
+        "Job": 26,
+        "Icon": 33031,
+        "Stack": 1
+      },
+      {
+        "Id": 10061,
+        "Name": "Apocalypse Zeta",
+        "Level": 135,
+        "Job": 28,
+        "Icon": 33498,
+        "Stack": 1
+      },
+      {
+        "Id": 10059,
+        "Name": "Nirvana Zeta",
+        "Level": 135,
+        "Job": 25,
+        "Icon": 32663,
+        "Stack": 1
+      },
+      {
+        "Id": 10062,
+        "Name": "Last Resort Zeta",
+        "Level": 135,
+        "Job": 29,
+        "Icon": 33499,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Relic Weapon Types",
+    "Items": [
+      {
+        "Id": 1675,
+        "Name": "Curtana",
+        "Level": 80,
+        "Job": 20,
+        "Icon": 30446,
+        "Stack": 1
+      },
+      {
+        "Id": 2306,
+        "Name": "Holy Shield",
+        "Level": 80,
+        "Job": 20,
+        "Icon": 30056,
+        "Stack": 1
+      },
+      {
+        "Id": 1816,
+        "Name": "Bravura",
+        "Level": 80,
+        "Job": 22,
+        "Icon": 31440,
+        "Stack": 1
+      },
+      {
+        "Id": 1885,
+        "Name": "Gae Bolg",
+        "Level": 80,
+        "Job": 23,
+        "Icon": 31842,
+        "Stack": 1
+      },
+      {
+        "Id": 1746,
+        "Name": "Sphairai",
+        "Level": 80,
+        "Job": 21,
+        "Icon": 31034,
+        "Stack": 1
+      },
+      {
+        "Id": 7888,
+        "Name": "Yoshimitsu",
+        "Level": 80,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 1955,
+        "Name": "Artemis Bow",
+        "Level": 80,
+        "Job": 24,
+        "Icon": 32238,
+        "Stack": 1
+      },
+      {
+        "Id": 2140,
+        "Name": "Stardust Rod",
+        "Level": 80,
+        "Job": 26,
+        "Icon": 33012,
+        "Stack": 1
+      },
+      {
+        "Id": 2213,
+        "Name": "The Veil of Wiyu",
+        "Level": 80,
+        "Job": 28,
+        "Icon": 33457,
+        "Stack": 1
+      },
+      {
+        "Id": 2052,
+        "Name": "Thyrus",
+        "Level": 80,
+        "Job": 25,
+        "Icon": 32626,
+        "Stack": 1
+      },
+      {
+        "Id": 2214,
+        "Name": "Omnilex",
+        "Level": 80,
+        "Job": 29,
+        "Icon": 33458,
+        "Stack": 1
+      },
+      {
+        "Id": 6257,
+        "Name": "Curtana Zenith",
+        "Level": 90,
+        "Job": 20,
+        "Icon": 30446,
+        "Stack": 1
+      },
+      {
+        "Id": 6266,
+        "Name": "Holy Shield Zenith",
+        "Level": 90,
+        "Job": 20,
+        "Icon": 30056,
+        "Stack": 1
+      },
+      {
+        "Id": 6259,
+        "Name": "Bravura Zenith",
+        "Level": 90,
+        "Job": 22,
+        "Icon": 31440,
+        "Stack": 1
+      },
+      {
+        "Id": 6260,
+        "Name": "Gae Bolg Zenith",
+        "Level": 90,
+        "Job": 23,
+        "Icon": 31842,
+        "Stack": 1
+      },
+      {
+        "Id": 6258,
+        "Name": "Sphairai Zenith",
+        "Level": 90,
+        "Job": 21,
+        "Icon": 31034,
+        "Stack": 1
+      },
+      {
+        "Id": 9250,
+        "Name": "Yoshimitsu Zenith",
+        "Level": 90,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 6261,
+        "Name": "Artemis Bow Zenith",
+        "Level": 90,
+        "Job": 24,
+        "Icon": 32238,
+        "Stack": 1
+      },
+      {
+        "Id": 6263,
+        "Name": "Stardust Rod Zenith",
+        "Level": 90,
+        "Job": 26,
+        "Icon": 33012,
+        "Stack": 1
+      },
+      {
+        "Id": 6264,
+        "Name": "The Veil of Wiyu Zenith",
+        "Level": 90,
+        "Job": 28,
+        "Icon": 33457,
+        "Stack": 1
+      },
+      {
+        "Id": 6262,
+        "Name": "Thyrus Zenith",
+        "Level": 90,
+        "Job": 25,
+        "Icon": 32626,
+        "Stack": 1
+      },
+      {
+        "Id": 6265,
+        "Name": "Omnilex Zenith",
+        "Level": 90,
+        "Job": 29,
+        "Icon": 33458,
+        "Stack": 1
+      },
+      {
+        "Id": 7824,
+        "Name": "Curtana Atma",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 7833,
+        "Name": "Holy Shield Atma",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 7826,
+        "Name": "Bravura Atma",
+        "Level": 100,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 7827,
+        "Name": "Gae Bolg Atma",
+        "Level": 100,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 7825,
+        "Name": "Sphairai Atma",
+        "Level": 100,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9251,
+        "Name": "Yoshimitsu Atma",
+        "Level": 100,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 7828,
+        "Name": "Artemis Bow Atma",
+        "Level": 100,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 7830,
+        "Name": "Stardust Rod Atma",
+        "Level": 100,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 7831,
+        "Name": "The Veil of Wiyu Atma",
+        "Level": 100,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 7829,
+        "Name": "Thyrus Atma",
+        "Level": 100,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 7832,
+        "Name": "Omnilex Atma",
+        "Level": 100,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      },
+      {
+        "Id": 7834,
+        "Name": "Curtana Animus",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 7843,
+        "Name": "Holy Shield Animus",
+        "Level": 100,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 7836,
+        "Name": "Bravura Animus",
+        "Level": 100,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 7837,
+        "Name": "Gae Bolg Animus",
+        "Level": 100,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 7835,
+        "Name": "Sphairai Animus",
+        "Level": 100,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9252,
+        "Name": "Yoshimitsu Animus",
+        "Level": 100,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 7838,
+        "Name": "Artemis Bow Animus",
+        "Level": 100,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 7840,
+        "Name": "Stardust Rod Animus",
+        "Level": 100,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 7841,
+        "Name": "The Veil of Wiyu Animus",
+        "Level": 100,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 7839,
+        "Name": "Thyrus Animus",
+        "Level": 100,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 7842,
+        "Name": "Omnilex Animus",
+        "Level": 100,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      },
+      {
+        "Id": 7863,
+        "Name": "Curtana Novus",
+        "Level": 110,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 7872,
+        "Name": "Holy Shield Novus",
+        "Level": 110,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 7865,
+        "Name": "Bravura Novus",
+        "Level": 110,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 7866,
+        "Name": "Gae Bolg Novus",
+        "Level": 110,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 7864,
+        "Name": "Sphairai Novus",
+        "Level": 110,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9253,
+        "Name": "Yoshimitsu Novus",
+        "Level": 110,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 7867,
+        "Name": "Artemis Bow Novus",
+        "Level": 110,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 7869,
+        "Name": "Stardust Rod Novus",
+        "Level": 110,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 7870,
+        "Name": "The Veil of Wiyu Novus",
+        "Level": 110,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 7868,
+        "Name": "Thyrus Novus",
+        "Level": 110,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 7871,
+        "Name": "Omnilex Novus",
+        "Level": 110,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      },
+      {
+        "Id": 8649,
+        "Name": "Curtana Nexus",
+        "Level": 115,
+        "Job": 20,
+        "Icon": 30486,
+        "Stack": 1
+      },
+      {
+        "Id": 8658,
+        "Name": "Holy Shield Nexus",
+        "Level": 115,
+        "Job": 20,
+        "Icon": 30102,
+        "Stack": 1
+      },
+      {
+        "Id": 8651,
+        "Name": "Bravura Nexus",
+        "Level": 115,
+        "Job": 22,
+        "Icon": 31478,
+        "Stack": 1
+      },
+      {
+        "Id": 8652,
+        "Name": "Gae Bolg Nexus",
+        "Level": 115,
+        "Job": 23,
+        "Icon": 31877,
+        "Stack": 1
+      },
+      {
+        "Id": 8650,
+        "Name": "Sphairai Nexus",
+        "Level": 115,
+        "Job": 21,
+        "Icon": 31072,
+        "Stack": 1
+      },
+      {
+        "Id": 9254,
+        "Name": "Yoshimitsu Nexus",
+        "Level": 115,
+        "Job": 92,
+        "Icon": 33860,
+        "Stack": 1
+      },
+      {
+        "Id": 8653,
+        "Name": "Artemis Bow Nexus",
+        "Level": 115,
+        "Job": 24,
+        "Icon": 32273,
+        "Stack": 1
+      },
+      {
+        "Id": 8655,
+        "Name": "Stardust Rod Nexus",
+        "Level": 115,
+        "Job": 26,
+        "Icon": 33026,
+        "Stack": 1
+      },
+      {
+        "Id": 8656,
+        "Name": "The Veil of Wiyu Nexus",
+        "Level": 115,
+        "Job": 28,
+        "Icon": 33478,
+        "Stack": 1
+      },
+      {
+        "Id": 8654,
+        "Name": "Thyrus Nexus",
+        "Level": 115,
+        "Job": 25,
+        "Icon": 32657,
+        "Stack": 1
+      },
+      {
+        "Id": 8657,
+        "Name": "Omnilex Nexus",
+        "Level": 115,
+        "Job": 29,
+        "Icon": 33479,
+        "Stack": 1
+      },
+      {
+        "Id": 9491,
+        "Name": "Excalibur",
+        "Level": 125,
+        "Job": 20,
+        "Icon": 30515,
+        "Stack": 1
+      },
+      {
+        "Id": 9500,
+        "Name": "Aegis Shield",
+        "Level": 125,
+        "Job": 20,
+        "Icon": 30109,
+        "Stack": 1
+      },
+      {
+        "Id": 9493,
+        "Name": "Ragnarok",
+        "Level": 125,
+        "Job": 22,
+        "Icon": 31488,
+        "Stack": 1
+      },
+      {
+        "Id": 9494,
+        "Name": "Longinus",
+        "Level": 125,
+        "Job": 23,
+        "Icon": 31887,
+        "Stack": 1
+      },
+      {
+        "Id": 9492,
+        "Name": "Kaiser Knuckles",
+        "Level": 125,
+        "Job": 21,
+        "Icon": 31082,
+        "Stack": 1
+      },
+      {
+        "Id": 9501,
+        "Name": "Sasuke's Blades",
+        "Level": 125,
+        "Job": 92,
+        "Icon": 33870,
+        "Stack": 1
+      },
+      {
+        "Id": 9495,
+        "Name": "Yoichi Bow",
+        "Level": 125,
+        "Job": 24,
+        "Icon": 32283,
+        "Stack": 1
+      },
+      {
+        "Id": 9497,
+        "Name": "Lilith Rod",
+        "Level": 125,
+        "Job": 26,
+        "Icon": 33031,
+        "Stack": 1
+      },
+      {
+        "Id": 9498,
+        "Name": "Apocalypse",
+        "Level": 125,
+        "Job": 28,
+        "Icon": 33498,
+        "Stack": 1
+      },
+      {
+        "Id": 9496,
+        "Name": "Nirvana",
+        "Level": 125,
+        "Job": 25,
+        "Icon": 32663,
+        "Stack": 1
+      },
+      {
+        "Id": 9499,
+        "Name": "Last Resort",
+        "Level": 125,
+        "Job": 29,
+        "Icon": 33499,
+        "Stack": 1
+      },
+      {
+        "Id": 10054,
+        "Name": "Excalibur Zeta",
+        "Level": 135,
+        "Job": 20,
+        "Icon": 30515,
+        "Stack": 1
+      },
+      {
+        "Id": 10063,
+        "Name": "Aegis Shield Zeta",
+        "Level": 135,
+        "Job": 20,
+        "Icon": 30109,
+        "Stack": 1
+      },
+      {
+        "Id": 10056,
+        "Name": "Ragnarok Zeta",
+        "Level": 135,
+        "Job": 22,
+        "Icon": 31488,
+        "Stack": 1
+      },
+      {
+        "Id": 10057,
+        "Name": "Longinus Zeta",
+        "Level": 135,
+        "Job": 23,
+        "Icon": 31887,
+        "Stack": 1
+      },
+      {
+        "Id": 10055,
+        "Name": "Kaiser Knuckles Zeta",
+        "Level": 135,
+        "Job": 21,
+        "Icon": 31082,
+        "Stack": 1
+      },
+      {
+        "Id": 10064,
+        "Name": "Sasuke's Blades Zeta",
+        "Level": 135,
+        "Job": 92,
+        "Icon": 33870,
+        "Stack": 1
+      },
+      {
+        "Id": 10058,
+        "Name": "Yoichi Bow Zeta",
+        "Level": 135,
+        "Job": 24,
+        "Icon": 32283,
+        "Stack": 1
+      },
+      {
+        "Id": 10060,
+        "Name": "Lilith Rod Zeta",
+        "Level": 135,
+        "Job": 26,
+        "Icon": 33031,
+        "Stack": 1
+      },
+      {
+        "Id": 10061,
+        "Name": "Apocalypse Zeta",
+        "Level": 135,
+        "Job": 28,
+        "Icon": 33498,
+        "Stack": 1
+      },
+      {
+        "Id": 10059,
+        "Name": "Nirvana Zeta",
+        "Level": 135,
+        "Job": 25,
+        "Icon": 32663,
+        "Stack": 1
+      },
+      {
+        "Id": 10062,
+        "Name": "Last Resort Zeta",
+        "Level": 135,
+        "Job": 29,
+        "Icon": 33499,
+        "Stack": 1
+      }
+    ]
+  }
+]

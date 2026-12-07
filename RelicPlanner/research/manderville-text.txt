@@ -1,0 +1,338 @@
+See also:
+Replica Manderville Weapons
+Contents
+1
+Lore
+2
+Manderville Weapons (IL 615)
+3
+Amazing Manderville Weapons (IL 630)
+4
+Majestic Manderville Weapons (IL 645)
+4.1
+Attributes
+5
+Mandervillous Weapons (IL 665)
+5.1
+Attributes
+6
+Manderville Weapon Table
+7
+Achievements
+8
+Notes
+9
+Gallery
+10
+References
+Manderville Weapons
+are the level 90
+Relic Weapons
+for
+Endwalker
+released in
+Patch 6.25
+and are arguably the most straightforward Relic Weapons to obtain in the game. Players need to complete the entire
+Hildibrand quest chain
+until
+The Imperfect Gentleman
+to unlock the
+Manderville Weapons Quests
+and thereby the relic weapons. To fully upgrade these weapons, players need to complete the entirety of the
+Somehow Further Hildibrand Adventures
+questline, which concludes with
+Gentlemen at Heart
+and includes
+The Gilded Araya
+trial.
+In contrast to the previous two expansions' Relic Weapons (
+Eurekan Weapons
+and
+Resistance Weapons
+), Manderville Weapons are not tied to a
+field operation
+series, as none were released for Endwalker. Unlike previous relic weapons, which had convoluted and time-consuming upgrade requirements, the upgrade process for Manderville Weapons has been greatly simplified: for each step, players must merely collect
+1,500
+Allagan Tomestones of Poetics
+, to purchase 3 upgrade items from
+Jubrunnah
+in
+Radz-at-Han
+(
+X:
+12.2,
+Y:
+10.9). It costs a total of
+6,000 Allagan Tomestones of Poetics
+for one final-stage weapon, and
+114,000 Allagan Tomestones of Poetics
+for all 19 final-stage weapons.
+Lore
+Patch 6.25 introduces a new series of weapon enhancements with the beginning of the Manderville weaponry saga, set to continue throughout 6.x. The events of the latest Hildibrand quests will drop you headfirst into the story surrounding these historically significant and astronomically magnificent armaments!
+—
+Patch 6.2 Official Site
+Lord Godbert has been diligently deciphering his ancestor's manual in a bid to recreate the magnificent Manderville weaponry. Though stymied by cryptic code for quite some time, the key to advancing the augmentation process is finally in his well-manicured hands!
+—
+Patch 6.3 Official Site
+Tireless in his quest, Lord Godbert has unlocked yet another secret of his ancestor's astonishing smithing techniques. He stands ready to advance your weaponry to the next stage...assuming Gerolt is still willing to cooperate.
+—
+Patch 6.4 Official Site
+The successful application of extraterrestrial smithing techniques has brought the Manderville weaponry to new heights of excellence. Poised on the precipice of perfection, could the entire endeavor yet be undone by the threat of mundane managerial woes?
+—
+Patch 6.5 Official Site
+Manderville Weapons (IL 615)
+Main article:
+Manderville Weapons/Quest
+Repeatable quest:
+Make Another Manderville
+To unlock the quest chain, players need to be level 90 with a
+Disciple of War
+or
+Disciple of Magic
+and complete the
+Main Scenario Quest
+Endwalker
+, as well as the entire
+Hildibrand
+quest line beginning with
+The Rise and Fall of Gentlemen
+up to
+The Imperfect Gentleman
+. Players can then obtain the first relic by speaking to the
+House Manderville Manservant
+in
+Radz-At-Han
+and completing the
+Side Quest
+Make It a Manderville
+.
+For subsequent relics, players must complete the
+Repeatable Quest
+Make Another Manderville
+.
+For these quests, the
+House Manderville Artisan
+requires players to obtain and turn in 3
+Manderium Meteorite
+s, which are available at
+Jubrunnah
+in
+Radz-at-Han
+(
+X:
+12.2,
+Y:
+10.9), for
+500
+Allagan Tomestones of Poetics
+each, or
+1,500 total).
+Amazing Manderville Weapons (IL 630)
+Main article:
+Amazing Manderville Weapons/Quest
+Repeatable quest:
+The Next Mander-level
+To upgrade their weapons, players need to be level 90 with a
+Disciple of War
+or
+Disciple of Magic
+and complete the the
+Somehow Further Hildibrand Adventures Quest
+Generational Bonding
+, as well as own one of the Manderville Weapons obtained in the
+Feature Quest
+Make It a Manderville
+.
+For subsequent relics, players must complete the
+Repeatable Quest
+The Next Mander-level
+.
+For these quests, the
+House Manderville Artisan
+requires players to obtain and turn in 3
+Complementary Chondrite
+s, which are available at
+Jubrunnah
+in
+Radz-at-Han
+(
+X:
+12.2,
+Y:
+10.9), for
+500
+Allagan Tomestones of Poetics
+each, or
+1,500 total).
+Majestic Manderville Weapons (IL 645)
+Main article:
+Majestic Manderville Weapons/Quest
+Repeatable quest:
+In Need of Adjustment
+To upgrade their weapons, players need to be level 90 with a
+Disciple of War
+or
+Disciple of Magic
+and complete the the
+Somehow Further Hildibrand Adventures Quest
+Not from Around Here
+, as well as own one of the Manderville Weapons obtained in the
+Feature Quest
+Well-oiled
+.
+For subsequent relics, players must complete the
+Repeatable Quest
+In Need of Adjustment
+.
+For these quests, the
+House Manderville Artisan
+requires players to obtain and turn in 3
+Amplifying Achondrite
+s, which are available at
+Jubrunnah
+in
+Radz-at-Han
+(
+X:
+12.2,
+Y:
+10.9), for
+500
+Allagan Tomestones of Poetics
+each, or
+1,500 total).
+Attributes
+This new iteration of the Manderville weapons allows players to allocate the weapon's
+attributes
+. Players may select two attributes to be maximized (at a value of 293), and a third attribute to be set to a lower value (72). The attributes to select from are
+Critical Hit
+,
+Determination
+, and two attribute that depends on the player's job (
+Direct Hit Rate
+,
+Spell Speed
+,
+Skill Speed
+,
+Tenacity
+, or
+Piety
+).
+Once chosen, the attributes can be changed at the
+House Manderville Alchemist
+at the cost of one
+Amplifying Achondrite
+.
+This adjustability, combined with an overall slightly higher total number of attribute points, makes the Majestic Manderville Weapons slightly stronger than the
+Voidcast Weapons
+of equal item level.
+Mandervillous Weapons (IL 665)
+Main article:
+Mandervillous Weapons/Quest
+Repeatable quest:
+Positively Mandervillous
+To upgrade their weapons a final time, players need to be level 90 with a
+Disciple of War
+or
+Disciple of Magic
+and complete the the
+Somehow Further Hildibrand Adventures Quest
+Gentlemen at Heart
+, as well as own one of the Manderville Weapons obtained in the
+Feature Quest
+A Spirited Reforging
+.
+For subsequent relics, players must complete the
+Repeatable Quest
+Positively Mandervillous
+.
+For these quests, the
+House Manderville Artisan
+requires players to obtain and turn in 3
+Cosmic Crystallite
+s, which are available at
+Jubrunnah
+in
+Radz-at-Han
+(
+X:
+12.2,
+Y:
+10.9), for
+500
+Allagan Tomestones of Poetics
+each, or
+1,500 total).
+Attributes
+This iteration of the Manderville weapons also allows players to allocate the weapon's
+attributes
+. Players may select two attributes to be maximized (at a value of 306), and a third attribute to be set to a lower value (72). The attributes to select from are
+Critical Hit
+,
+Determination
+, and two attribute that depends on the player's job (
+Direct Hit Rate
+,
+Spell Speed
+,
+Skill Speed
+,
+Tenacity
+, or
+Piety
+).
+Once chosen, the attributes can be changed at the
+House Manderville Alchemist
+at the cost of one
+Cosmic Crystallite
+.
+This adjustability, combined with an overall slightly higher total number of attribute points, makes the Mandervillous Weapons slightly stronger than the
+Ascension Weapons
+of equal item level, making them the strongest level 90 weapons.
+According to the recommendations of
+The Balance
+,
+[
+1
+]
+players who are not deliberately optimizing the rest of their gear for spell speed or skill speed should use the following attribute distribution for a "best in slot" level 90 endgame build. These recommendations, and the weapons, are now obsolete outside of Ultimate and Criterion optimization.
+Manderville Weapon Table
+Achievements
+Main article:
+Manderville Weapons Achievements
+Manderville Weapons are associated with several
+achievements
+.
+Notes
+Players can complete all
+Hildibrand quests
+added since
+A Realm Reborn
+until
+The Imperfect Gentleman
+in a few hours if they skip all cutscenes. This is recommended for players who are not interested in the Hildibrand story but would like to acquire Manderville weapons. The time-limiting factor is likely the
+Kugane Ohashi
+trial, which may have lengthy queue times in Duty Finder. An alternative way of completing it is to form an
+Unrestricted Party
+(unsynced) using
+Party Finder
+, which only requires two or three level 90 characters.
+With only four stages, this relic weapon series has the fewest number of steps of any series.
+When this relic weapon series was in the current expansion, players needed level 90 uncapped Allagan Tomestones to trade for the items instead of using Poetics:
+Allagan Tomestone of Astronomy
+(prior to
+patch 6.4
+)
+Allagan Tomestone of Causality
+(prior to
+patch 7.0
+)
+The cost per upgrade item was 500 tomestones, same as the number of Poetics needed.
+Gallery
+Video presentation of all Manderville weapons
+Weapons can be viewed in the following gallery.
+Manderville Weapon Gallery
+References
+↑
+https://www.thebalanceffxiv.com/

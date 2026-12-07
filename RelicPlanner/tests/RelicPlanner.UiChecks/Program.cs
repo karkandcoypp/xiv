@@ -58,7 +58,7 @@ class Program
    cases++;
   }
   ImGui.DestroyContext();
-  Console.WriteLine($"PASS {cases} native ImGui cases, 3 frames each, 6 series × 7 tabs × 2 languages × 5 display/window sizes. Offline smoke tests only; no live game, icon service, interactions or FPS verification.");
+  Console.WriteLine($"PASS {cases} native ImGui cases, 3 frames each, 6 series × 4 primary tabs + 3 More screens × 2 languages × 5 display/window sizes. Offline smoke tests only; no live game, icon service, interactions or FPS verification.");
  }
  static unsafe void Export(string tab,int width,int height)
  {
@@ -77,3 +77,8 @@ class Program
   File.WriteAllText(Path.Combine(output,"relicplanner-"+tab+".json"),JsonSerializer.Serialize(new{Width=width,Height=height,Font=tab,TextureWidth=tw,TextureHeight=th,Lists=lists}));
  }
 }
+
+
+
+
+

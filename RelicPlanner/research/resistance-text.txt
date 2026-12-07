@@ -1,0 +1,415 @@
+See also:
+Save the Queen: Blades of Gunnhildr
+and
+Replica Resistance Weapons
+Contents
+1
+Lore
+2
+Resistance Weapons (IL 485)
+2.1
+One-time segment
+2.2
+Repeatable segment
+3
+Augmented Resistance Weapons (IL 500)
+4
+Recollection Weapons (IL 500)
+5
+Law's Order Weapons (IL 510)
+6
+First One-Time Grind
+7
+Augmented Law's Order Weapons (IL 515)
+7.1
+Reallocation of Stats (Optional)
+8
+Second One-Time Grind
+9
+Blade's Weapons (IL 535)
+10
+Resistance Weapon Table
+11
+Achievements
+12
+Gallery
+13
+References
+Resistance Weapons
+are the level 80
+Relic Weapons
+for
+Shadowbringers
+first released in
+Patch 5.25
+. Players need to complete the
+Resistance Weapons quest chain
+to obtain one of the relics, and they are heavily tied in with the
+Save the Queen: Blades of Gunnhildr
+storyline. As players advance through the Resistance Weapons quests they will be able to obtain job-specific weapons which can be enhanced as they progress. The Resistance Weapon quests employ a system which will require players to proceed using the same class or job with which they accepted the quest.
+In contrast to
+Eurekan Weapons
+, wherein all upgrade items are obtained from
+the Forbidden Land, Eureka
+, players can choose to either participate in Save the Queen content for upgrade items or obtain them from other means. However, proceeding to a certain point in the Save the Queen storyline is required to unlock the final stages of Resistance Weapons.
+Replicas of completed Resistance Weapons
+can be purchased from
+Regana
+once players have finished
+The Will to Resist
+.
+Relic weapons from past expansions are not intended for combat use*, but for cosmetic,
+achievements
+, and collection purposes.
+Weapons of similar power, for the same player level, that are much more easily obtainable and are intended for character progression can be bought with
+Allagan Tomestones of Poetics
+.
+*Final-stage (Blade's) weapons are considered "best-in-slot" for older (Lv. 70 and 80)
+ultimate raids
+due to having more substats when synced down. However, the gains in damage compared to using a Lv. 90 weapon are marginal, and it is not necessary to go out of one's way to acquire them.
+Lore
+For years, Bozja─homeland of the Hrothgar─has remained at the mercy of Garlean rulers. But the Empire has fallen into disarray, and the people of Doma and Ala Mhigo have risen up to challenge their authority. The Bozjans, while heartened at this news, yet lack the means to join the rebellion. To that end, they seek a standard under which their people may gather. A weapon of legend...
+Resistance Weapons (IL 485)
+Main article:
+Resistance Weapons/Quest
+One-time segment
+Before beginning to create your
+Resistance Weapon
+, you must:
+Reach level 80 for your chosen
+job
+as a
+Disciple of War
+or
+Disciple of Magic
+.
+Complete
+Main Scenario Quests
+:
+Shadowbringers
+.
+Complete
+Side Quest
+:
+The City of Lost Angels
+.
+Once the above conditions are met, players can speak to
+Zlatan
+in
+Gangos
+and complete the
+Side Quest
+chain
+Hail to the Queen
+→
+Path to the Past
+→
+The Bozja Incident
+→
+Fire in the Forge
+.
+Upon completing
+Fire in the Forge
+, players will receive one resistance weapon based on the job with which they progressed through that quest. The above required quests are only done once and do not need to be repeated.
+Repeatable segment
+For subsequent relics, you will need to complete the
+Repeatable Quest
+Resistance Is (Not) Futile
+, in which
+Zlatan
+requires you to obtain and turn in 4
+Thavnairian Scalepowder
+s (Available at
+Auriana
+in
+Revenant's Toll
+(
+X:
+22.7,
+Y:
+6.7),
+Hismena
+in
+Idyllshire
+(
+X:
+5.8,
+Y:
+5.2), or
+Sundry Splendors
+near the main
+Aetheryte
+in any major city except
+Kugane
+and
+the Crystarium
+for 250
+Allagan Tomestones of Poetics
+each, or
+1,000 total).
+Augmented Resistance Weapons (IL 500)
+Main article:
+Augmented Resistance Weapons/Quest
+Repeatable Quest:
+For Want of a Memory
+To upgrade their weapons, players need to be level 80 with a
+Disciple of War
+or
+Disciple of Magic
+and the
+Main Scenario Quest
+Vows of Virtue, Deeds of Cruelty
+and the
+Side Quests
+Where Eagles Nest
+and
+A Sober Proposal
+, as well as own one of the Resistance Weapons obtained in the
+Side Quest
+Fire in the Forge
+.
+Players can take the first step to upgrading their relics by speaking to
+Zlatan
+in
+Gangos
+and completing the
+Repeatable Quest
+For Want of a Memory
+by trading in 20
+Tortured Memories of the Dying
+, 20
+Sorrowful Memories of the Dying
+and 20
+Harrowing Memories of the Dying
+obtained as random drops from Skirmishes, Critical Engagements, and enemies found in
+The Bozjan Southern Front
+or as guaranteed drops from
+FATEs
+located in
+Heavensward
+areas. You do not need to have your Resistance weapon equipped, or even be the same job, to earn tortured/sorrowful/harrowing memories.
+Although Skirmishes and Critical Engagements may not be the fastest way to collect memories of the dying, it's highly recommended that you run them anyway until you reach rank 10, because that's required for one of the later steps.
+After reaching rank 10, you may prefer to farm any remaining memories of the dying from Heavensward FATEs, as the drop rate is merely average in Bozja, but 100% from Heavensward FATEs with Gold rating.
+As every enemy killed by your party has a small chance to award a memory (even if the player is not near the mobs), farming
+Bozjan Clusters
+or
+forgotten fragments
+in an organized group split between multiple spots is a way to efficiently farm memories. Some Bozja-oriented Discord servers occasionally host large-scale farms that coordinate multiple parties to share credit on the same spots ("omnifarms"), speeding up this step even further.
+Augmented Resistance weapons look identical to their non-augmented versions.
+Recollection Weapons (IL 500)
+Main article:
+Recollection Weapons/Quest
+Repeatable quest:
+The Will to Resist
+Players can upgrade their weapons again by completing the
+Repeatable Quest
+The Will to Resist
+by trading in 6
+Bitter Memories of the Dying
+obtained from:
+As with the previous step, farming
+Bozjan Clusters
+or
+forgotten fragments
+in
+The Bozjan Southern Front
+in a group is an option to progress. If taking this route, it is recommended to accept
+For Want of a Memory
+on an another job to progress two steps at once.
+You do not need to have your Augmented Resistance weapon equipped, or even be the same job, to earn bitter memories.
+Recollection weapons gain an aetheric glowing effect, and can be dyed.
+Law's Order Weapons (IL 510)
+Main article:
+Law's Order Weapons/Quest
+Repeatable quest:
+Change of Arms
+Before you can proceed, you will first need to raise your Resistance Rank in Bozja to 10 and complete
+The Battle of Castrum Lacus Litore
+. Then you'll need to complete the one-time
+Side Quests
+A Sign of What's to Come
+,
+Fit for a Queen
+, and
+In the Queen's Image
+to advance the
+Save the Queen: Blades of Gunnhildr
+story.  This will require completing a solo story instanced duty, as well as clearing the
+Delubrum Reginae
+raid.
+The next stage comes from the
+Repeatable Quest
+Change of Arms
+.  You will need to obtain and turn in 15
+Loathsome Memories of the Dying
+. They can be acquired from any of the following sources:
+The Battle of Castrum Lacus Litore
+is the recommended route. On average, an active
+The Bozjan Southern Front
+instance will clear around 1 Castrum per hour (while the cooldown between entries is 1 hour, each skirmish and CE completed will reduce it). Time between Castrum entries can be spent on spawning and clearing Critical Engagements for additional loathsome memories and speeding up spawning another Castrum. If working on multiple relic weapons, while Castrum itself awards no memories for previous two steps, keeping their quests active can gain some progress during this break.
+As with previous steps, you do not need to have your Recollection weapon equipped, or even be the same job, to earn loathsome memories.
+When upgraded to Law's Order, the weapons will have a new model, and will no longer glow.
+First One-Time Grind
+Before you can unlock the ability to augment your Law's Order weapon, you will need to complete the one-time
+Side Quest
+The Resistance Remembers
+, which requires you to collect and turn in 18
+Haunting Memories of the Dying
+and 18
+Vexatious Memories of the Dying
+. This grind only needs to be done once, and does not need to be repeated for additional weapons.
+Augmented Law's Order Weapons (IL 515)
+Main article:
+Augmented Law's Order Weapons/Quest
+Repeatable quest:
+A New Path of Resistance
+Afterwards, to upgrade your weapon you will need to complete the
+Repeatable Quest
+A New Path of Resistance
+, which requires you to collect and turn in 15
+Timeworn Artifact
+s. Upon turning them in, you will need to decide how to allocate the stats on your weapon.
+When upgraded to Augmented Law's Order, the weapons will gain a glow effect.
+This is arguably the most annoying step in the Shadowbringers relic weapon series, especially because it must be repeated for each weapon the player wishes to obtain. The easiest way to acquire Timeworn Artifacts is to farm the
+Delubrum Reginae
+raid. Solo queuing using the Duty Finder equivalent is not recommended due to the unpopularity of the duty since the release of
+Endwalker
+(patch 6.0). While the queue is guaranteed to pop after 10 minutes, only a few players will likely be matched and the run could take a long time (1 hr+). A better method is to use
+Party Finder
+, preferably at peak hours in the data center. Note that these groups will require the use of damage-boosting
+Essences
+to expedite the run. There are also various Bozja-oriented Discord servers that sometimes have scheduled Delubrum Reginae runs.
+Reallocation of Stats (Optional)
+Should you decide the stats on your Augmented Law's Order weapon need to be changed, you can do so by talking to the
+Allagan Node
+(
+X:
+5.9,
+Y:
+4.8) in
+Gangos
+and selecting "Forged Anew".  You will need to equip your Augmented Law's Order weapon and turn in 4 phials of
+Aetherial Sealant
+, which can be purchased from
+Auriana
+in
+Revenant's Toll
+(
+X:
+22.7,
+Y:
+6.7) or
+Hismena
+in
+Idyllshire
+(
+X:
+5.8,
+Y:
+5.2) for 100
+Allagan Tomestones of Poetics
+each, or
+400 total.
+Second One-Time Grind
+After completing both the one-time quest
+A New Playing Field
+to unlock
+Zadnor
+and
+the
+Repeatable Quest
+A New Path of Resistance
+for your chosen weapon, you can complete the one-time quest
+What Dreams Are Made Of
+, which explains the next steps and requires you to talk to some NPCs.  After that you will need to complete the following one-time quests:
+Spare Parts
+,
+Tell Me a Story
+, and
+A Fond Memory
+, you can pick them all up at once. This grind only needs to be done once, and does not need to be repeated for additional weapons.
+Spare Parts
+: Collect 30
+Compact Axles
+and 30
+Compact Springs
+.
+Tell Me a Story
+: Collect 30 copies of
+A Day in the Life: Battles for the Realm
+and 30 copies of
+A Day in the Life: Beyond the Rift
+.
+A Fond Memory
+: Collect 30
+Bleak Memories of the Dying
+and 30
+Lurid Memories of the Dying
+.
+Skirmishes are strongly recommended for the first item of each quest - most of them spawn automatically and can be cleared solo in 1-2 minutes with usage of
+Lost Actions
+, while also awarding
+mettle
+for ranking up or obtaining
+resistance honors
+.
+Critical Engagements are recommended for the second item of each quest, but as they require a varying number of 4th Legion magitek kills to spawn, periods of low activity in Zadnor will often have a drought of CEs to kill. Pulling and killing magitek during or after skirmishes allows you to spawn CEs while working on the skirmish part of this step. If you are done with skirmishes and want to focus on the second item, it may be faster to finish the step by queueing for raids.
+The raids present an alternative source of obtaining these items that does not require participating in Zadnor content.
+Raids must be run synced, with a full party (8 members)!
+In general, the quickest raids to run are:
+Alexander - The Fist of the Father
+(A1) and
+Alexander - The Burden of the Father
+(A4)
+Deltascape V1.0
+(O1) and
+Deltascape V3.0
+(O3)
+Eden's Gate: Resurrection
+(E1) and
+Eden's Gate: Inundation
+(E3).
+With this relic series no longer being current content, queuing for the raids repeatedly in
+Duty Finder
+is not as fast as it previously was. It may be worthwhile to make a
+Party Finder
+party with 6 DPS, 1 tank, and 1 healer for more efficient farming.
+After completing the three quests listed above, complete the one time quest
+A Done Deal
+.
+Blade's Weapons (IL 535)
+Main article:
+Blade's Weapons/Quest
+Repeatable quest:
+Irresistible
+Next, you will need to do the repeatable quest
+Irresistible
+, which requires you to collect 15
+Raw Emotion
+s.  These can be obtained from the following sources:
+As
+Delubrum Reginae
+is the only efficient option for timeworn artifacts on the Augmented Law's Order step, if working on multiple weapons, it is recommended to keep
+A New Path of Resistance
+active on another job.
+Upon turning in the quest, you will need to decide how to allocate the stats on your weapon.
+This step will complete the Blade's weapon, which will gain a new model and a glow effect. In addition to the Replica that
+Regana
+sells, she will also offer a "Matte Replica" version of the Blade's weapon, which has the same model, but no glow effect.  Replicas cost
+1,000 each.
+Resistance Weapon Table
+Achievements
+Main article:
+Resistance Weapons Achievements
+Resistance Weapons are associated with several
+achievements
+.
+Gallery
+Video presentation of all Resistance weapons
+Weapons can be viewed in the following gallery, along with the collage of all weapons.
+Resistance Weapon Gallery
+References
+↑
+a
+b
+As of December 2023, tested with n=77, resulting in 47 drops.

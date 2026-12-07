@@ -20,14 +20,16 @@ if (-not $SkipUi) {
     if ($LASTEXITCODE -ne 0) { throw 'Native ImGui smoke checks failed' }
 }
 $output = Join-Path $PSScriptRoot 'src\RelicPlanner.Plugin\bin\Release'
-$package = Join-Path $PSScriptRoot 'artifacts\RelicPlanner-0.2.0'
+$package = Join-Path $PSScriptRoot 'artifacts\RelicPlanner-0.2.1'
 New-Item -ItemType Directory -Force $package | Out-Null
 foreach ($name in @('RelicPlanner.dll','RelicPlanner.Core.dll','RelicPlanner.Data.dll','RelicPlanner.json','RelicPlanner.deps.json')) {
     Copy-Item -LiteralPath (Join-Path $output $name) -Destination $package -Force
 }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'README.md'),(Join-Path $PSScriptRoot 'LICENSE'),(Join-Path $PSScriptRoot 'CHANGELOG.md'),(Join-Path $PSScriptRoot 'TODO.md') -Destination $package -Force
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'docs') -Destination $package -Recurse -Force
-$zip = Join-Path $PSScriptRoot 'artifacts\RelicPlanner-0.2.0.zip'
+$zip = Join-Path $PSScriptRoot 'artifacts\RelicPlanner-0.2.1.zip'
 Compress-Archive -Path (Join-Path $package '*') -DestinationPath $zip -Force
 Get-FileHash -LiteralPath $zip -Algorithm SHA256 | Format-List | Out-String | Set-Content (Join-Path $PSScriptRoot 'artifacts\SHA256.txt')
 Write-Output "Built, checked and packaged: $zip"
+
+

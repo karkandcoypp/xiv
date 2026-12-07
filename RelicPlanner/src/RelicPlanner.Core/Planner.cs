@@ -23,6 +23,8 @@ public sealed class Planner(Catalog catalog)
         var budget = profile.Balances.ToDictionary(k => k.Key, k => Math.Max(0, k.Value - profile.CurrencyReserves.GetValueOrDefault(k.Key)));
         var original = new Dictionary<string, long>(budget);
         var rows = new List<PlanRow>();
+        var routesByItem = catalog.Routes.GroupBy(s => s.Item).ToDictionary(g => g.Key, g => g.ToArray());
+        var requirementsBySeries = catalog.Requirements.GroupBy(r => r.Series).ToDictionary(g => g.Key, g => g.ToArray());
         var readiness = new Dictionary<string, double?>();
         var dryPool = new Dictionary<uint, long>(pool);
         var dryQuality = new Dictionary<uint, long>(quality);
@@ -37,7 +39,7 @@ public sealed class Planner(Catalog catalog)
             cancellation.ThrowIfCancellationRequested();
             var progress = profile.For(job);
             var weapon = catalog.Weapon(job);
-            var requirements = catalog.Needs(weapon).Where(r => r.Stage > progress.Stage).ToArray();
+            var requirements = requirementsBySeries.GetValueOrDefault(weapon.Series, []).Where(r => (r.Job == "" || r.Job == weapon.Job) && r.Stage > progress.Stage).ToArray();
             var fractions = new List<double>();
             foreach (var stage in weapon.Series == "Anima" ? requirements.Select(r => r.Stage).Distinct() : Enumerable.Range(progress.Stage + 1, weapon.Stages.Length - progress.Stage))
             {
@@ -96,14 +98,14 @@ public sealed class Planner(Catalog catalog)
             planned[item] = planned.GetValueOrDefault(item) - allocatedPlanned;
             var missing = quantity - owned - allocatedPlanned;
             if (missing == 0) { output?.Add(new(job, stage, item, quantity, owned, quantity - owned, 0, 0, "", "", 0, "Owned", allocatedPlanned)); path.Remove(item); return quantity; }
-            var sources = catalog.Routes.Where(s => s.Item == item).ToArray();
+            var sources = routesByItem.GetValueOrDefault(item, []);
             Source? source = null;
             if (profile.PreferredSources.TryGetValue(item, out var selected)) source = sources.FirstOrDefault(s => s.Key == selected);
             bool Preferred(Source candidate, HashSet<uint> visited)
             {
                 if (candidate.Currency == profile.Strategy) return true;
                 if (!visited.Add(candidate.Item)) return false;
-                return candidate.Ingredients.Any(i => catalog.Routes.Where(r => r.Item == i.Item).Any(r => Preferred(r, new HashSet<uint>(visited))));
+                return candidate.Ingredients.Any(i => routesByItem.GetValueOrDefault(i.Item, []).Any(r => Preferred(r, new HashSet<uint>(visited))));
             }
             source ??= sources.OrderBy(s => Preferred(s, []) ? 0 : s.Currency == "" ? 1 : 2).FirstOrDefault();
             long bought = 0, cost = 0;

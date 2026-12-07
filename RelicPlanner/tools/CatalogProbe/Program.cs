@@ -26,3 +26,4 @@ if (args.Length > 2)
         if (!duties.Any(x => x.Id == entry.GetProperty("Id").GetUInt32() && x.Name == entry.GetProperty("Name").GetString() && x.Territory == entry.GetProperty("Territory").GetUInt32())) throw new Exception("Duty mismatch");
     Console.WriteLine($"PASS {count} item IDs/names/item levels/job categories, all quest IDs and duty IDs/territories matched installed sheets.");
 }
+

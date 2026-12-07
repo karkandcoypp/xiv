@@ -1,0 +1,2114 @@
+[
+  {
+    "Heading": "Antiquated Weapons",
+    "Items": [
+      {
+        "Id": 17817,
+        "Name": "Antiquated Galatyn",
+        "Level": 290,
+        "Job": 20,
+        "Icon": 30575,
+        "Stack": 1
+      },
+      {
+        "Id": 17832,
+        "Name": "Antiquated Evalach",
+        "Level": 290,
+        "Job": 20,
+        "Icon": 30169,
+        "Stack": 1
+      },
+      {
+        "Id": 17819,
+        "Name": "Antiquated Farsha",
+        "Level": 290,
+        "Job": 22,
+        "Icon": 31541,
+        "Stack": 1
+      },
+      {
+        "Id": 17823,
+        "Name": "Antiquated Caladbolg",
+        "Level": 290,
+        "Job": 98,
+        "Icon": 34299,
+        "Stack": 1
+      },
+      {
+        "Id": 17820,
+        "Name": "Antiquated Ryunohige",
+        "Level": 290,
+        "Job": 23,
+        "Icon": 31947,
+        "Stack": 1
+      },
+      {
+        "Id": 17818,
+        "Name": "Antiquated Sudarshana Chakra",
+        "Level": 290,
+        "Job": 21,
+        "Icon": 31142,
+        "Stack": 1
+      },
+      {
+        "Id": 17830,
+        "Name": "Antiquated Kiku-ichimonji",
+        "Level": 290,
+        "Job": 111,
+        "Icon": 36412,
+        "Stack": 1
+      },
+      {
+        "Id": 17822,
+        "Name": "Antiquated Nagi",
+        "Level": 290,
+        "Job": 92,
+        "Icon": 33921,
+        "Stack": 1
+      },
+      {
+        "Id": 17821,
+        "Name": "Antiquated Failnaught",
+        "Level": 290,
+        "Job": 24,
+        "Icon": 32342,
+        "Stack": 1
+      },
+      {
+        "Id": 17824,
+        "Name": "Antiquated Outsider",
+        "Level": 290,
+        "Job": 96,
+        "Icon": 34693,
+        "Stack": 1
+      },
+      {
+        "Id": 17826,
+        "Name": "Antiquated Vanargand",
+        "Level": 290,
+        "Job": 26,
+        "Icon": 33093,
+        "Stack": 1
+      },
+      {
+        "Id": 17827,
+        "Name": "Antiquated Lemegeton",
+        "Level": 290,
+        "Job": 28,
+        "Icon": 33237,
+        "Stack": 1
+      },
+      {
+        "Id": 17831,
+        "Name": "Antiquated Murgleis",
+        "Level": 290,
+        "Job": 112,
+        "Icon": 36701,
+        "Stack": 1
+      },
+      {
+        "Id": 17825,
+        "Name": "Antiquated Aymur",
+        "Level": 290,
+        "Job": 25,
+        "Icon": 32724,
+        "Stack": 1
+      },
+      {
+        "Id": 17828,
+        "Name": "Antiquated Organum",
+        "Level": 290,
+        "Job": 29,
+        "Icon": 33240,
+        "Stack": 1
+      },
+      {
+        "Id": 17829,
+        "Name": "Antiquated Pleiades",
+        "Level": 290,
+        "Job": 99,
+        "Icon": 34900,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Anemos Weapons",
+    "Items": [
+      {
+        "Id": 21990,
+        "Name": "Galatyn Anemos",
+        "Level": 355,
+        "Job": 20,
+        "Icon": 30575,
+        "Stack": 1
+      },
+      {
+        "Id": 22005,
+        "Name": "Evalach Anemos",
+        "Level": 355,
+        "Job": 20,
+        "Icon": 30169,
+        "Stack": 1
+      },
+      {
+        "Id": 21992,
+        "Name": "Farsha Anemos",
+        "Level": 355,
+        "Job": 22,
+        "Icon": 31541,
+        "Stack": 1
+      },
+      {
+        "Id": 21996,
+        "Name": "Caladbolg Anemos",
+        "Level": 355,
+        "Job": 98,
+        "Icon": 34299,
+        "Stack": 1
+      },
+      {
+        "Id": 21993,
+        "Name": "Ryunohige Anemos",
+        "Level": 355,
+        "Job": 23,
+        "Icon": 31947,
+        "Stack": 1
+      },
+      {
+        "Id": 21991,
+        "Name": "Sudarshana Chakra Anemos",
+        "Level": 355,
+        "Job": 21,
+        "Icon": 31142,
+        "Stack": 1
+      },
+      {
+        "Id": 22003,
+        "Name": "Kiku-ichimonji Anemos",
+        "Level": 355,
+        "Job": 111,
+        "Icon": 36412,
+        "Stack": 1
+      },
+      {
+        "Id": 21995,
+        "Name": "Nagi Anemos",
+        "Level": 355,
+        "Job": 92,
+        "Icon": 33921,
+        "Stack": 1
+      },
+      {
+        "Id": 21994,
+        "Name": "Failnaught Anemos",
+        "Level": 355,
+        "Job": 24,
+        "Icon": 32342,
+        "Stack": 1
+      },
+      {
+        "Id": 21997,
+        "Name": "Outsider Anemos",
+        "Level": 355,
+        "Job": 96,
+        "Icon": 34693,
+        "Stack": 1
+      },
+      {
+        "Id": 21999,
+        "Name": "Vanargand Anemos",
+        "Level": 355,
+        "Job": 26,
+        "Icon": 33093,
+        "Stack": 1
+      },
+      {
+        "Id": 22000,
+        "Name": "Lemegeton Anemos",
+        "Level": 355,
+        "Job": 28,
+        "Icon": 33237,
+        "Stack": 1
+      },
+      {
+        "Id": 22004,
+        "Name": "Murgleis Anemos",
+        "Level": 355,
+        "Job": 112,
+        "Icon": 36701,
+        "Stack": 1
+      },
+      {
+        "Id": 21998,
+        "Name": "Aymur Anemos",
+        "Level": 355,
+        "Job": 25,
+        "Icon": 32724,
+        "Stack": 1
+      },
+      {
+        "Id": 22001,
+        "Name": "Organum Anemos",
+        "Level": 355,
+        "Job": 29,
+        "Icon": 33240,
+        "Stack": 1
+      },
+      {
+        "Id": 22002,
+        "Name": "Pleiades Anemos",
+        "Level": 355,
+        "Job": 99,
+        "Icon": 34900,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Elemental Weapons",
+    "Items": [
+      {
+        "Id": 22957,
+        "Name": "Elemental Sword",
+        "Level": 370,
+        "Job": 20,
+        "Icon": 30586,
+        "Stack": 1
+      },
+      {
+        "Id": 22972,
+        "Name": "Elemental Shield",
+        "Level": 370,
+        "Job": 20,
+        "Icon": 30179,
+        "Stack": 1
+      },
+      {
+        "Id": 22959,
+        "Name": "Elemental Battleaxe",
+        "Level": 370,
+        "Job": 22,
+        "Icon": 31560,
+        "Stack": 1
+      },
+      {
+        "Id": 22963,
+        "Name": "Elemental Guillotine",
+        "Level": 370,
+        "Job": 98,
+        "Icon": 34314,
+        "Stack": 1
+      },
+      {
+        "Id": 22960,
+        "Name": "Elemental Lance",
+        "Level": 370,
+        "Job": 23,
+        "Icon": 31960,
+        "Stack": 1
+      },
+      {
+        "Id": 22958,
+        "Name": "Elemental Knuckles",
+        "Level": 370,
+        "Job": 21,
+        "Icon": 31152,
+        "Stack": 1
+      },
+      {
+        "Id": 22970,
+        "Name": "Elemental Blade",
+        "Level": 370,
+        "Job": 111,
+        "Icon": 36468,
+        "Stack": 1
+      },
+      {
+        "Id": 22962,
+        "Name": "Elemental Knives",
+        "Level": 370,
+        "Job": 92,
+        "Icon": 33938,
+        "Stack": 1
+      },
+      {
+        "Id": 22961,
+        "Name": "Elemental Harp Bow",
+        "Level": 370,
+        "Job": 24,
+        "Icon": 32351,
+        "Stack": 1
+      },
+      {
+        "Id": 22964,
+        "Name": "Elemental Handgonne",
+        "Level": 370,
+        "Job": 96,
+        "Icon": 34437,
+        "Stack": 1
+      },
+      {
+        "Id": 22966,
+        "Name": "Elemental Rod",
+        "Level": 370,
+        "Job": 26,
+        "Icon": 33103,
+        "Stack": 1
+      },
+      {
+        "Id": 22967,
+        "Name": "Elemental Grimoire",
+        "Level": 370,
+        "Job": 28,
+        "Icon": 33258,
+        "Stack": 1
+      },
+      {
+        "Id": 22971,
+        "Name": "Elemental Tuck",
+        "Level": 370,
+        "Job": 112,
+        "Icon": 36769,
+        "Stack": 1
+      },
+      {
+        "Id": 22965,
+        "Name": "Elemental Cane",
+        "Level": 370,
+        "Job": 25,
+        "Icon": 32735,
+        "Stack": 1
+      },
+      {
+        "Id": 22968,
+        "Name": "Elemental Codex",
+        "Level": 370,
+        "Job": 29,
+        "Icon": 33257,
+        "Stack": 1
+      },
+      {
+        "Id": 22969,
+        "Name": "Elemental Astrometer",
+        "Level": 370,
+        "Job": 99,
+        "Icon": 34911,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Pyros Weapons",
+    "Items": [
+      {
+        "Id": 24071,
+        "Name": "Pyros Sword",
+        "Level": 385,
+        "Job": 20,
+        "Icon": 30586,
+        "Stack": 1
+      },
+      {
+        "Id": 24086,
+        "Name": "Pyros Shield",
+        "Level": 385,
+        "Job": 20,
+        "Icon": 30179,
+        "Stack": 1
+      },
+      {
+        "Id": 24073,
+        "Name": "Pyros Battleaxe",
+        "Level": 385,
+        "Job": 22,
+        "Icon": 31560,
+        "Stack": 1
+      },
+      {
+        "Id": 24077,
+        "Name": "Pyros Guillotine",
+        "Level": 385,
+        "Job": 98,
+        "Icon": 34314,
+        "Stack": 1
+      },
+      {
+        "Id": 24074,
+        "Name": "Pyros Lance",
+        "Level": 385,
+        "Job": 23,
+        "Icon": 31960,
+        "Stack": 1
+      },
+      {
+        "Id": 24072,
+        "Name": "Pyros Knuckles",
+        "Level": 385,
+        "Job": 21,
+        "Icon": 31152,
+        "Stack": 1
+      },
+      {
+        "Id": 24084,
+        "Name": "Pyros Blade",
+        "Level": 385,
+        "Job": 111,
+        "Icon": 36468,
+        "Stack": 1
+      },
+      {
+        "Id": 24076,
+        "Name": "Pyros Knives",
+        "Level": 385,
+        "Job": 92,
+        "Icon": 33938,
+        "Stack": 1
+      },
+      {
+        "Id": 24075,
+        "Name": "Pyros Harp Bow",
+        "Level": 385,
+        "Job": 24,
+        "Icon": 32351,
+        "Stack": 1
+      },
+      {
+        "Id": 24078,
+        "Name": "Pyros Handgonne",
+        "Level": 385,
+        "Job": 96,
+        "Icon": 34437,
+        "Stack": 1
+      },
+      {
+        "Id": 24080,
+        "Name": "Pyros Rod",
+        "Level": 385,
+        "Job": 26,
+        "Icon": 33103,
+        "Stack": 1
+      },
+      {
+        "Id": 24081,
+        "Name": "Pyros Grimoire",
+        "Level": 385,
+        "Job": 28,
+        "Icon": 33258,
+        "Stack": 1
+      },
+      {
+        "Id": 24085,
+        "Name": "Pyros Tuck",
+        "Level": 385,
+        "Job": 112,
+        "Icon": 36769,
+        "Stack": 1
+      },
+      {
+        "Id": 24079,
+        "Name": "Pyros Cane",
+        "Level": 385,
+        "Job": 25,
+        "Icon": 32735,
+        "Stack": 1
+      },
+      {
+        "Id": 24082,
+        "Name": "Pyros Codex",
+        "Level": 385,
+        "Job": 29,
+        "Icon": 33257,
+        "Stack": 1
+      },
+      {
+        "Id": 24083,
+        "Name": "Pyros Astrometer",
+        "Level": 385,
+        "Job": 99,
+        "Icon": 34911,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Eureka Weapons",
+    "Items": [
+      {
+        "Id": 24691,
+        "Name": "Antea Eureka",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30598,
+        "Stack": 1
+      },
+      {
+        "Id": 24706,
+        "Name": "Bellerophon Eureka",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30188,
+        "Stack": 1
+      },
+      {
+        "Id": 24693,
+        "Name": "Shamash Eureka",
+        "Level": 405,
+        "Job": 22,
+        "Icon": 31572,
+        "Stack": 1
+      },
+      {
+        "Id": 24697,
+        "Name": "Xiphias Eureka",
+        "Level": 405,
+        "Job": 98,
+        "Icon": 34327,
+        "Stack": 1
+      },
+      {
+        "Id": 24694,
+        "Name": "Daboya Eureka",
+        "Level": 405,
+        "Job": 23,
+        "Icon": 31974,
+        "Stack": 1
+      },
+      {
+        "Id": 24692,
+        "Name": "Dumuzis Eureka",
+        "Level": 405,
+        "Job": 21,
+        "Icon": 31164,
+        "Stack": 1
+      },
+      {
+        "Id": 24704,
+        "Name": "Torigashira Eureka",
+        "Level": 405,
+        "Job": 111,
+        "Icon": 36481,
+        "Stack": 1
+      },
+      {
+        "Id": 24696,
+        "Name": "Kasasagi Eureka",
+        "Level": 405,
+        "Job": 92,
+        "Icon": 33950,
+        "Stack": 1
+      },
+      {
+        "Id": 7888,
+        "Name": "Yoshimitsu",
+        "Level": 80,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 24695,
+        "Name": "Circinae Eureka",
+        "Level": 405,
+        "Job": 24,
+        "Icon": 32363,
+        "Stack": 1
+      },
+      {
+        "Id": 24698,
+        "Name": "Mollfrith Eureka",
+        "Level": 405,
+        "Job": 96,
+        "Icon": 34449,
+        "Stack": 1
+      },
+      {
+        "Id": 24700,
+        "Name": "Paikea Eureka",
+        "Level": 405,
+        "Job": 26,
+        "Icon": 33116,
+        "Stack": 1
+      },
+      {
+        "Id": 24701,
+        "Name": "Tuah Eureka",
+        "Level": 405,
+        "Job": 28,
+        "Icon": 33282,
+        "Stack": 1
+      },
+      {
+        "Id": 24705,
+        "Name": "Brunello Eureka",
+        "Level": 405,
+        "Job": 112,
+        "Icon": 36781,
+        "Stack": 1
+      },
+      {
+        "Id": 24699,
+        "Name": "Rose Couverte Eureka",
+        "Level": 405,
+        "Job": 25,
+        "Icon": 32747,
+        "Stack": 1
+      },
+      {
+        "Id": 24702,
+        "Name": "Jebat Eureka",
+        "Level": 405,
+        "Job": 29,
+        "Icon": 33281,
+        "Stack": 1
+      },
+      {
+        "Id": 24703,
+        "Name": "Albireo Eureka",
+        "Level": 405,
+        "Job": 99,
+        "Icon": 34923,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Physeos Weapons",
+    "Items": [
+      {
+        "Id": 24707,
+        "Name": "Antea Physeos",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30598,
+        "Stack": 1
+      },
+      {
+        "Id": 24722,
+        "Name": "Bellerophon Physeos",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30188,
+        "Stack": 1
+      },
+      {
+        "Id": 24709,
+        "Name": "Shamash Physeos",
+        "Level": 405,
+        "Job": 22,
+        "Icon": 31572,
+        "Stack": 1
+      },
+      {
+        "Id": 24713,
+        "Name": "Xiphias Physeos",
+        "Level": 405,
+        "Job": 98,
+        "Icon": 34327,
+        "Stack": 1
+      },
+      {
+        "Id": 24710,
+        "Name": "Daboya Physeos",
+        "Level": 405,
+        "Job": 23,
+        "Icon": 31974,
+        "Stack": 1
+      },
+      {
+        "Id": 24708,
+        "Name": "Dumuzis Physeos",
+        "Level": 405,
+        "Job": 21,
+        "Icon": 31164,
+        "Stack": 1
+      },
+      {
+        "Id": 24720,
+        "Name": "Torigashira Physeos",
+        "Level": 405,
+        "Job": 111,
+        "Icon": 36481,
+        "Stack": 1
+      },
+      {
+        "Id": 24712,
+        "Name": "Kasasagi Physeos",
+        "Level": 405,
+        "Job": 92,
+        "Icon": 33950,
+        "Stack": 1
+      },
+      {
+        "Id": 7888,
+        "Name": "Yoshimitsu",
+        "Level": 80,
+        "Job": 92,
+        "Icon": 33855,
+        "Stack": 1
+      },
+      {
+        "Id": 24711,
+        "Name": "Circinae Physeos",
+        "Level": 405,
+        "Job": 24,
+        "Icon": 32363,
+        "Stack": 1
+      },
+      {
+        "Id": 24714,
+        "Name": "Mollfrith Physeos",
+        "Level": 405,
+        "Job": 96,
+        "Icon": 34449,
+        "Stack": 1
+      },
+      {
+        "Id": 24716,
+        "Name": "Paikea Physeos",
+        "Level": 405,
+        "Job": 26,
+        "Icon": 33116,
+        "Stack": 1
+      },
+      {
+        "Id": 24717,
+        "Name": "Tuah Physeos",
+        "Level": 405,
+        "Job": 28,
+        "Icon": 33282,
+        "Stack": 1
+      },
+      {
+        "Id": 24721,
+        "Name": "Brunello Physeos",
+        "Level": 405,
+        "Job": 112,
+        "Icon": 36781,
+        "Stack": 1
+      },
+      {
+        "Id": 24715,
+        "Name": "Rose Couverte Physeos",
+        "Level": 405,
+        "Job": 25,
+        "Icon": 32747,
+        "Stack": 1
+      },
+      {
+        "Id": 24718,
+        "Name": "Jebat Physeos",
+        "Level": 405,
+        "Job": 29,
+        "Icon": 33281,
+        "Stack": 1
+      },
+      {
+        "Id": 24719,
+        "Name": "Albireo Physeos",
+        "Level": 405,
+        "Job": 99,
+        "Icon": 34923,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Secondary Stats",
+    "Items": [
+      {
+        "Id": 30245,
+        "Name": "Tenacity",
+        "Level": 485,
+        "Job": 20,
+        "Icon": 30209,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Eureka Weapon Types",
+    "Items": [
+      {
+        "Id": 17817,
+        "Name": "Antiquated Galatyn",
+        "Level": 290,
+        "Job": 20,
+        "Icon": 30575,
+        "Stack": 1
+      },
+      {
+        "Id": 17832,
+        "Name": "Antiquated Evalach",
+        "Level": 290,
+        "Job": 20,
+        "Icon": 30169,
+        "Stack": 1
+      },
+      {
+        "Id": 17819,
+        "Name": "Antiquated Farsha",
+        "Level": 290,
+        "Job": 22,
+        "Icon": 31541,
+        "Stack": 1
+      },
+      {
+        "Id": 17823,
+        "Name": "Antiquated Caladbolg",
+        "Level": 290,
+        "Job": 98,
+        "Icon": 34299,
+        "Stack": 1
+      },
+      {
+        "Id": 17820,
+        "Name": "Antiquated Ryunohige",
+        "Level": 290,
+        "Job": 23,
+        "Icon": 31947,
+        "Stack": 1
+      },
+      {
+        "Id": 17818,
+        "Name": "Antiquated Sudarshana Chakra",
+        "Level": 290,
+        "Job": 21,
+        "Icon": 31142,
+        "Stack": 1
+      },
+      {
+        "Id": 17830,
+        "Name": "Antiquated Kiku-ichimonji",
+        "Level": 290,
+        "Job": 111,
+        "Icon": 36412,
+        "Stack": 1
+      },
+      {
+        "Id": 17822,
+        "Name": "Antiquated Nagi",
+        "Level": 290,
+        "Job": 92,
+        "Icon": 33921,
+        "Stack": 1
+      },
+      {
+        "Id": 17821,
+        "Name": "Antiquated Failnaught",
+        "Level": 290,
+        "Job": 24,
+        "Icon": 32342,
+        "Stack": 1
+      },
+      {
+        "Id": 17824,
+        "Name": "Antiquated Outsider",
+        "Level": 290,
+        "Job": 96,
+        "Icon": 34693,
+        "Stack": 1
+      },
+      {
+        "Id": 17826,
+        "Name": "Antiquated Vanargand",
+        "Level": 290,
+        "Job": 26,
+        "Icon": 33093,
+        "Stack": 1
+      },
+      {
+        "Id": 17827,
+        "Name": "Antiquated Lemegeton",
+        "Level": 290,
+        "Job": 28,
+        "Icon": 33237,
+        "Stack": 1
+      },
+      {
+        "Id": 17831,
+        "Name": "Antiquated Murgleis",
+        "Level": 290,
+        "Job": 112,
+        "Icon": 36701,
+        "Stack": 1
+      },
+      {
+        "Id": 17825,
+        "Name": "Antiquated Aymur",
+        "Level": 290,
+        "Job": 25,
+        "Icon": 32724,
+        "Stack": 1
+      },
+      {
+        "Id": 17828,
+        "Name": "Antiquated Organum",
+        "Level": 290,
+        "Job": 29,
+        "Icon": 33240,
+        "Stack": 1
+      },
+      {
+        "Id": 17829,
+        "Name": "Antiquated Pleiades",
+        "Level": 290,
+        "Job": 99,
+        "Icon": 34900,
+        "Stack": 1
+      },
+      {
+        "Id": 21942,
+        "Name": "Galatyn",
+        "Level": 335,
+        "Job": 20,
+        "Icon": 30575,
+        "Stack": 1
+      },
+      {
+        "Id": 21957,
+        "Name": "Evalach",
+        "Level": 335,
+        "Job": 20,
+        "Icon": 30169,
+        "Stack": 1
+      },
+      {
+        "Id": 21944,
+        "Name": "Farsha",
+        "Level": 335,
+        "Job": 22,
+        "Icon": 31541,
+        "Stack": 1
+      },
+      {
+        "Id": 21948,
+        "Name": "Caladbolg",
+        "Level": 335,
+        "Job": 98,
+        "Icon": 34299,
+        "Stack": 1
+      },
+      {
+        "Id": 21945,
+        "Name": "Ryunohige",
+        "Level": 335,
+        "Job": 23,
+        "Icon": 31947,
+        "Stack": 1
+      },
+      {
+        "Id": 21943,
+        "Name": "Sudarshana Chakra",
+        "Level": 335,
+        "Job": 21,
+        "Icon": 31142,
+        "Stack": 1
+      },
+      {
+        "Id": 21955,
+        "Name": "Kiku-ichimonji",
+        "Level": 335,
+        "Job": 111,
+        "Icon": 36412,
+        "Stack": 1
+      },
+      {
+        "Id": 21947,
+        "Name": "Nagi",
+        "Level": 335,
+        "Job": 92,
+        "Icon": 33921,
+        "Stack": 1
+      },
+      {
+        "Id": 21946,
+        "Name": "Failnaught",
+        "Level": 335,
+        "Job": 24,
+        "Icon": 32342,
+        "Stack": 1
+      },
+      {
+        "Id": 21949,
+        "Name": "Outsider",
+        "Level": 335,
+        "Job": 96,
+        "Icon": 34693,
+        "Stack": 1
+      },
+      {
+        "Id": 21951,
+        "Name": "Vanargand",
+        "Level": 335,
+        "Job": 26,
+        "Icon": 33093,
+        "Stack": 1
+      },
+      {
+        "Id": 21952,
+        "Name": "Lemegeton",
+        "Level": 335,
+        "Job": 28,
+        "Icon": 33237,
+        "Stack": 1
+      },
+      {
+        "Id": 21956,
+        "Name": "Murgleis",
+        "Level": 335,
+        "Job": 112,
+        "Icon": 36701,
+        "Stack": 1
+      },
+      {
+        "Id": 21950,
+        "Name": "Aymur",
+        "Level": 335,
+        "Job": 25,
+        "Icon": 32724,
+        "Stack": 1
+      },
+      {
+        "Id": 21953,
+        "Name": "Organum",
+        "Level": 335,
+        "Job": 29,
+        "Icon": 33240,
+        "Stack": 1
+      },
+      {
+        "Id": 21954,
+        "Name": "Pleiades",
+        "Level": 335,
+        "Job": 99,
+        "Icon": 34900,
+        "Stack": 1
+      },
+      {
+        "Id": 21990,
+        "Name": "Galatyn Anemos",
+        "Level": 355,
+        "Job": 20,
+        "Icon": 30575,
+        "Stack": 1
+      },
+      {
+        "Id": 22005,
+        "Name": "Evalach Anemos",
+        "Level": 355,
+        "Job": 20,
+        "Icon": 30169,
+        "Stack": 1
+      },
+      {
+        "Id": 21992,
+        "Name": "Farsha Anemos",
+        "Level": 355,
+        "Job": 22,
+        "Icon": 31541,
+        "Stack": 1
+      },
+      {
+        "Id": 21996,
+        "Name": "Caladbolg Anemos",
+        "Level": 355,
+        "Job": 98,
+        "Icon": 34299,
+        "Stack": 1
+      },
+      {
+        "Id": 21993,
+        "Name": "Ryunohige Anemos",
+        "Level": 355,
+        "Job": 23,
+        "Icon": 31947,
+        "Stack": 1
+      },
+      {
+        "Id": 21991,
+        "Name": "Sudarshana Chakra Anemos",
+        "Level": 355,
+        "Job": 21,
+        "Icon": 31142,
+        "Stack": 1
+      },
+      {
+        "Id": 22003,
+        "Name": "Kiku-ichimonji Anemos",
+        "Level": 355,
+        "Job": 111,
+        "Icon": 36412,
+        "Stack": 1
+      },
+      {
+        "Id": 21995,
+        "Name": "Nagi Anemos",
+        "Level": 355,
+        "Job": 92,
+        "Icon": 33921,
+        "Stack": 1
+      },
+      {
+        "Id": 21994,
+        "Name": "Failnaught Anemos",
+        "Level": 355,
+        "Job": 24,
+        "Icon": 32342,
+        "Stack": 1
+      },
+      {
+        "Id": 21997,
+        "Name": "Outsider Anemos",
+        "Level": 355,
+        "Job": 96,
+        "Icon": 34693,
+        "Stack": 1
+      },
+      {
+        "Id": 21999,
+        "Name": "Vanargand Anemos",
+        "Level": 355,
+        "Job": 26,
+        "Icon": 33093,
+        "Stack": 1
+      },
+      {
+        "Id": 22000,
+        "Name": "Lemegeton Anemos",
+        "Level": 355,
+        "Job": 28,
+        "Icon": 33237,
+        "Stack": 1
+      },
+      {
+        "Id": 22004,
+        "Name": "Murgleis Anemos",
+        "Level": 355,
+        "Job": 112,
+        "Icon": 36701,
+        "Stack": 1
+      },
+      {
+        "Id": 21998,
+        "Name": "Aymur Anemos",
+        "Level": 355,
+        "Job": 25,
+        "Icon": 32724,
+        "Stack": 1
+      },
+      {
+        "Id": 22001,
+        "Name": "Organum Anemos",
+        "Level": 355,
+        "Job": 29,
+        "Icon": 33240,
+        "Stack": 1
+      },
+      {
+        "Id": 22002,
+        "Name": "Pleiades Anemos",
+        "Level": 355,
+        "Job": 99,
+        "Icon": 34900,
+        "Stack": 1
+      },
+      {
+        "Id": 22925,
+        "Name": "Galatyn Pagos",
+        "Level": 360,
+        "Job": 20,
+        "Icon": 30575,
+        "Stack": 1
+      },
+      {
+        "Id": 22940,
+        "Name": "Evalach Pagos",
+        "Level": 360,
+        "Job": 20,
+        "Icon": 30169,
+        "Stack": 1
+      },
+      {
+        "Id": 22927,
+        "Name": "Farsha Pagos",
+        "Level": 360,
+        "Job": 22,
+        "Icon": 31541,
+        "Stack": 1
+      },
+      {
+        "Id": 22931,
+        "Name": "Caladbolg Pagos",
+        "Level": 360,
+        "Job": 98,
+        "Icon": 34299,
+        "Stack": 1
+      },
+      {
+        "Id": 22928,
+        "Name": "Ryunohige Pagos",
+        "Level": 360,
+        "Job": 23,
+        "Icon": 31947,
+        "Stack": 1
+      },
+      {
+        "Id": 22926,
+        "Name": "Sudarshana Chakra Pagos",
+        "Level": 360,
+        "Job": 21,
+        "Icon": 31142,
+        "Stack": 1
+      },
+      {
+        "Id": 22938,
+        "Name": "Kiku-ichimonji Pagos",
+        "Level": 360,
+        "Job": 111,
+        "Icon": 36412,
+        "Stack": 1
+      },
+      {
+        "Id": 22930,
+        "Name": "Nagi Pagos",
+        "Level": 360,
+        "Job": 92,
+        "Icon": 33921,
+        "Stack": 1
+      },
+      {
+        "Id": 22929,
+        "Name": "Failnaught Pagos",
+        "Level": 360,
+        "Job": 24,
+        "Icon": 32342,
+        "Stack": 1
+      },
+      {
+        "Id": 22932,
+        "Name": "Outsider Pagos",
+        "Level": 360,
+        "Job": 96,
+        "Icon": 34693,
+        "Stack": 1
+      },
+      {
+        "Id": 22934,
+        "Name": "Vanargand Pagos",
+        "Level": 360,
+        "Job": 26,
+        "Icon": 33093,
+        "Stack": 1
+      },
+      {
+        "Id": 22935,
+        "Name": "Lemegeton Pagos",
+        "Level": 360,
+        "Job": 28,
+        "Icon": 33237,
+        "Stack": 1
+      },
+      {
+        "Id": 22939,
+        "Name": "Murgleis Pagos",
+        "Level": 360,
+        "Job": 112,
+        "Icon": 36701,
+        "Stack": 1
+      },
+      {
+        "Id": 22933,
+        "Name": "Aymur Pagos",
+        "Level": 360,
+        "Job": 25,
+        "Icon": 32724,
+        "Stack": 1
+      },
+      {
+        "Id": 22936,
+        "Name": "Organum Pagos",
+        "Level": 360,
+        "Job": 29,
+        "Icon": 33240,
+        "Stack": 1
+      },
+      {
+        "Id": 22937,
+        "Name": "Pleiades Pagos",
+        "Level": 360,
+        "Job": 99,
+        "Icon": 34900,
+        "Stack": 1
+      },
+      {
+        "Id": 22957,
+        "Name": "Elemental Sword",
+        "Level": 370,
+        "Job": 20,
+        "Icon": 30586,
+        "Stack": 1
+      },
+      {
+        "Id": 22972,
+        "Name": "Elemental Shield",
+        "Level": 370,
+        "Job": 20,
+        "Icon": 30179,
+        "Stack": 1
+      },
+      {
+        "Id": 22959,
+        "Name": "Elemental Battleaxe",
+        "Level": 370,
+        "Job": 22,
+        "Icon": 31560,
+        "Stack": 1
+      },
+      {
+        "Id": 22963,
+        "Name": "Elemental Guillotine",
+        "Level": 370,
+        "Job": 98,
+        "Icon": 34314,
+        "Stack": 1
+      },
+      {
+        "Id": 22960,
+        "Name": "Elemental Lance",
+        "Level": 370,
+        "Job": 23,
+        "Icon": 31960,
+        "Stack": 1
+      },
+      {
+        "Id": 22958,
+        "Name": "Elemental Knuckles",
+        "Level": 370,
+        "Job": 21,
+        "Icon": 31152,
+        "Stack": 1
+      },
+      {
+        "Id": 22970,
+        "Name": "Elemental Blade",
+        "Level": 370,
+        "Job": 111,
+        "Icon": 36468,
+        "Stack": 1
+      },
+      {
+        "Id": 22962,
+        "Name": "Elemental Knives",
+        "Level": 370,
+        "Job": 92,
+        "Icon": 33938,
+        "Stack": 1
+      },
+      {
+        "Id": 22961,
+        "Name": "Elemental Harp Bow",
+        "Level": 370,
+        "Job": 24,
+        "Icon": 32351,
+        "Stack": 1
+      },
+      {
+        "Id": 22964,
+        "Name": "Elemental Handgonne",
+        "Level": 370,
+        "Job": 96,
+        "Icon": 34437,
+        "Stack": 1
+      },
+      {
+        "Id": 22966,
+        "Name": "Elemental Rod",
+        "Level": 370,
+        "Job": 26,
+        "Icon": 33103,
+        "Stack": 1
+      },
+      {
+        "Id": 22967,
+        "Name": "Elemental Grimoire",
+        "Level": 370,
+        "Job": 28,
+        "Icon": 33258,
+        "Stack": 1
+      },
+      {
+        "Id": 22971,
+        "Name": "Elemental Tuck",
+        "Level": 370,
+        "Job": 112,
+        "Icon": 36769,
+        "Stack": 1
+      },
+      {
+        "Id": 22965,
+        "Name": "Elemental Cane",
+        "Level": 370,
+        "Job": 25,
+        "Icon": 32735,
+        "Stack": 1
+      },
+      {
+        "Id": 22968,
+        "Name": "Elemental Codex",
+        "Level": 370,
+        "Job": 29,
+        "Icon": 33257,
+        "Stack": 1
+      },
+      {
+        "Id": 22969,
+        "Name": "Elemental Astrometer",
+        "Level": 370,
+        "Job": 99,
+        "Icon": 34911,
+        "Stack": 1
+      },
+      {
+        "Id": 24071,
+        "Name": "Pyros Sword",
+        "Level": 385,
+        "Job": 20,
+        "Icon": 30586,
+        "Stack": 1
+      },
+      {
+        "Id": 24086,
+        "Name": "Pyros Shield",
+        "Level": 385,
+        "Job": 20,
+        "Icon": 30179,
+        "Stack": 1
+      },
+      {
+        "Id": 24073,
+        "Name": "Pyros Battleaxe",
+        "Level": 385,
+        "Job": 22,
+        "Icon": 31560,
+        "Stack": 1
+      },
+      {
+        "Id": 24077,
+        "Name": "Pyros Guillotine",
+        "Level": 385,
+        "Job": 98,
+        "Icon": 34314,
+        "Stack": 1
+      },
+      {
+        "Id": 24074,
+        "Name": "Pyros Lance",
+        "Level": 385,
+        "Job": 23,
+        "Icon": 31960,
+        "Stack": 1
+      },
+      {
+        "Id": 24072,
+        "Name": "Pyros Knuckles",
+        "Level": 385,
+        "Job": 21,
+        "Icon": 31152,
+        "Stack": 1
+      },
+      {
+        "Id": 24084,
+        "Name": "Pyros Blade",
+        "Level": 385,
+        "Job": 111,
+        "Icon": 36468,
+        "Stack": 1
+      },
+      {
+        "Id": 24076,
+        "Name": "Pyros Knives",
+        "Level": 385,
+        "Job": 92,
+        "Icon": 33938,
+        "Stack": 1
+      },
+      {
+        "Id": 24075,
+        "Name": "Pyros Harp Bow",
+        "Level": 385,
+        "Job": 24,
+        "Icon": 32351,
+        "Stack": 1
+      },
+      {
+        "Id": 24078,
+        "Name": "Pyros Handgonne",
+        "Level": 385,
+        "Job": 96,
+        "Icon": 34437,
+        "Stack": 1
+      },
+      {
+        "Id": 24080,
+        "Name": "Pyros Rod",
+        "Level": 385,
+        "Job": 26,
+        "Icon": 33103,
+        "Stack": 1
+      },
+      {
+        "Id": 24081,
+        "Name": "Pyros Grimoire",
+        "Level": 385,
+        "Job": 28,
+        "Icon": 33258,
+        "Stack": 1
+      },
+      {
+        "Id": 24085,
+        "Name": "Pyros Tuck",
+        "Level": 385,
+        "Job": 112,
+        "Icon": 36769,
+        "Stack": 1
+      },
+      {
+        "Id": 24079,
+        "Name": "Pyros Cane",
+        "Level": 385,
+        "Job": 25,
+        "Icon": 32735,
+        "Stack": 1
+      },
+      {
+        "Id": 24082,
+        "Name": "Pyros Codex",
+        "Level": 385,
+        "Job": 29,
+        "Icon": 33257,
+        "Stack": 1
+      },
+      {
+        "Id": 24083,
+        "Name": "Pyros Astrometer",
+        "Level": 385,
+        "Job": 99,
+        "Icon": 34911,
+        "Stack": 1
+      },
+      {
+        "Id": 24643,
+        "Name": "Hydatos Sword",
+        "Level": 390,
+        "Job": 20,
+        "Icon": 30586,
+        "Stack": 1
+      },
+      {
+        "Id": 24658,
+        "Name": "Hydatos Shield",
+        "Level": 390,
+        "Job": 20,
+        "Icon": 30179,
+        "Stack": 1
+      },
+      {
+        "Id": 24645,
+        "Name": "Hydatos Battleaxe",
+        "Level": 390,
+        "Job": 22,
+        "Icon": 31560,
+        "Stack": 1
+      },
+      {
+        "Id": 24649,
+        "Name": "Hydatos Guillotine",
+        "Level": 390,
+        "Job": 98,
+        "Icon": 34314,
+        "Stack": 1
+      },
+      {
+        "Id": 24646,
+        "Name": "Hydatos Lance",
+        "Level": 390,
+        "Job": 23,
+        "Icon": 31960,
+        "Stack": 1
+      },
+      {
+        "Id": 24644,
+        "Name": "Hydatos Knuckles",
+        "Level": 390,
+        "Job": 21,
+        "Icon": 31152,
+        "Stack": 1
+      },
+      {
+        "Id": 24656,
+        "Name": "Hydatos Blade",
+        "Level": 390,
+        "Job": 111,
+        "Icon": 36468,
+        "Stack": 1
+      },
+      {
+        "Id": 24648,
+        "Name": "Hydatos Knives",
+        "Level": 390,
+        "Job": 92,
+        "Icon": 33938,
+        "Stack": 1
+      },
+      {
+        "Id": 24647,
+        "Name": "Hydatos Harp Bow",
+        "Level": 390,
+        "Job": 24,
+        "Icon": 32351,
+        "Stack": 1
+      },
+      {
+        "Id": 24650,
+        "Name": "Hydatos Handgonne",
+        "Level": 390,
+        "Job": 96,
+        "Icon": 34437,
+        "Stack": 1
+      },
+      {
+        "Id": 24652,
+        "Name": "Hydatos Rod",
+        "Level": 390,
+        "Job": 26,
+        "Icon": 33103,
+        "Stack": 1
+      },
+      {
+        "Id": 24653,
+        "Name": "Hydatos Grimoire",
+        "Level": 390,
+        "Job": 28,
+        "Icon": 33258,
+        "Stack": 1
+      },
+      {
+        "Id": 24657,
+        "Name": "Hydatos Tuck",
+        "Level": 390,
+        "Job": 112,
+        "Icon": 36769,
+        "Stack": 1
+      },
+      {
+        "Id": 24651,
+        "Name": "Hydatos Cane",
+        "Level": 390,
+        "Job": 25,
+        "Icon": 32735,
+        "Stack": 1
+      },
+      {
+        "Id": 24654,
+        "Name": "Hydatos Codex",
+        "Level": 390,
+        "Job": 29,
+        "Icon": 33257,
+        "Stack": 1
+      },
+      {
+        "Id": 24655,
+        "Name": "Hydatos Astrometer",
+        "Level": 390,
+        "Job": 99,
+        "Icon": 34911,
+        "Stack": 1
+      },
+      {
+        "Id": 24675,
+        "Name": "Antea",
+        "Level": 400,
+        "Job": 20,
+        "Icon": 30596,
+        "Stack": 1
+      },
+      {
+        "Id": 24690,
+        "Name": "Bellerophon",
+        "Level": 400,
+        "Job": 20,
+        "Icon": 30186,
+        "Stack": 1
+      },
+      {
+        "Id": 24677,
+        "Name": "Shamash",
+        "Level": 400,
+        "Job": 22,
+        "Icon": 31570,
+        "Stack": 1
+      },
+      {
+        "Id": 24681,
+        "Name": "Xiphias",
+        "Level": 400,
+        "Job": 98,
+        "Icon": 34324,
+        "Stack": 1
+      },
+      {
+        "Id": 24678,
+        "Name": "Daboya",
+        "Level": 400,
+        "Job": 23,
+        "Icon": 31970,
+        "Stack": 1
+      },
+      {
+        "Id": 24676,
+        "Name": "Dumuzis",
+        "Level": 400,
+        "Job": 21,
+        "Icon": 31162,
+        "Stack": 1
+      },
+      {
+        "Id": 24688,
+        "Name": "Torigashira",
+        "Level": 400,
+        "Job": 111,
+        "Icon": 36478,
+        "Stack": 1
+      },
+      {
+        "Id": 24680,
+        "Name": "Kasasagi",
+        "Level": 400,
+        "Job": 92,
+        "Icon": 33948,
+        "Stack": 1
+      },
+      {
+        "Id": 24679,
+        "Name": "Circinae",
+        "Level": 400,
+        "Job": 24,
+        "Icon": 32361,
+        "Stack": 1
+      },
+      {
+        "Id": 24682,
+        "Name": "Mollfrith",
+        "Level": 400,
+        "Job": 96,
+        "Icon": 34447,
+        "Stack": 1
+      },
+      {
+        "Id": 24684,
+        "Name": "Paikea",
+        "Level": 400,
+        "Job": 26,
+        "Icon": 33113,
+        "Stack": 1
+      },
+      {
+        "Id": 24685,
+        "Name": "Tuah",
+        "Level": 400,
+        "Job": 28,
+        "Icon": 33278,
+        "Stack": 1
+      },
+      {
+        "Id": 24689,
+        "Name": "Brunello",
+        "Level": 400,
+        "Job": 112,
+        "Icon": 36779,
+        "Stack": 1
+      },
+      {
+        "Id": 24683,
+        "Name": "Rose Couverte",
+        "Level": 400,
+        "Job": 25,
+        "Icon": 32745,
+        "Stack": 1
+      },
+      {
+        "Id": 24686,
+        "Name": "Jebat",
+        "Level": 400,
+        "Job": 29,
+        "Icon": 33277,
+        "Stack": 1
+      },
+      {
+        "Id": 24687,
+        "Name": "Albireo",
+        "Level": 400,
+        "Job": 99,
+        "Icon": 34921,
+        "Stack": 1
+      },
+      {
+        "Id": 24691,
+        "Name": "Antea Eureka",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30598,
+        "Stack": 1
+      },
+      {
+        "Id": 24706,
+        "Name": "Bellerophon Eureka",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30188,
+        "Stack": 1
+      },
+      {
+        "Id": 24693,
+        "Name": "Shamash Eureka",
+        "Level": 405,
+        "Job": 22,
+        "Icon": 31572,
+        "Stack": 1
+      },
+      {
+        "Id": 24697,
+        "Name": "Xiphias Eureka",
+        "Level": 405,
+        "Job": 98,
+        "Icon": 34327,
+        "Stack": 1
+      },
+      {
+        "Id": 24694,
+        "Name": "Daboya Eureka",
+        "Level": 405,
+        "Job": 23,
+        "Icon": 31974,
+        "Stack": 1
+      },
+      {
+        "Id": 24692,
+        "Name": "Dumuzis Eureka",
+        "Level": 405,
+        "Job": 21,
+        "Icon": 31164,
+        "Stack": 1
+      },
+      {
+        "Id": 24704,
+        "Name": "Torigashira Eureka",
+        "Level": 405,
+        "Job": 111,
+        "Icon": 36481,
+        "Stack": 1
+      },
+      {
+        "Id": 24696,
+        "Name": "Kasasagi Eureka",
+        "Level": 405,
+        "Job": 92,
+        "Icon": 33950,
+        "Stack": 1
+      },
+      {
+        "Id": 24695,
+        "Name": "Circinae Eureka",
+        "Level": 405,
+        "Job": 24,
+        "Icon": 32363,
+        "Stack": 1
+      },
+      {
+        "Id": 24698,
+        "Name": "Mollfrith Eureka",
+        "Level": 405,
+        "Job": 96,
+        "Icon": 34449,
+        "Stack": 1
+      },
+      {
+        "Id": 24700,
+        "Name": "Paikea Eureka",
+        "Level": 405,
+        "Job": 26,
+        "Icon": 33116,
+        "Stack": 1
+      },
+      {
+        "Id": 24701,
+        "Name": "Tuah Eureka",
+        "Level": 405,
+        "Job": 28,
+        "Icon": 33282,
+        "Stack": 1
+      },
+      {
+        "Id": 24705,
+        "Name": "Brunello Eureka",
+        "Level": 405,
+        "Job": 112,
+        "Icon": 36781,
+        "Stack": 1
+      },
+      {
+        "Id": 24699,
+        "Name": "Rose Couverte Eureka",
+        "Level": 405,
+        "Job": 25,
+        "Icon": 32747,
+        "Stack": 1
+      },
+      {
+        "Id": 24702,
+        "Name": "Jebat Eureka",
+        "Level": 405,
+        "Job": 29,
+        "Icon": 33281,
+        "Stack": 1
+      },
+      {
+        "Id": 24703,
+        "Name": "Albireo Eureka",
+        "Level": 405,
+        "Job": 99,
+        "Icon": 34923,
+        "Stack": 1
+      },
+      {
+        "Id": 24707,
+        "Name": "Antea Physeos",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30598,
+        "Stack": 1
+      },
+      {
+        "Id": 24722,
+        "Name": "Bellerophon Physeos",
+        "Level": 405,
+        "Job": 20,
+        "Icon": 30188,
+        "Stack": 1
+      },
+      {
+        "Id": 24709,
+        "Name": "Shamash Physeos",
+        "Level": 405,
+        "Job": 22,
+        "Icon": 31572,
+        "Stack": 1
+      },
+      {
+        "Id": 24713,
+        "Name": "Xiphias Physeos",
+        "Level": 405,
+        "Job": 98,
+        "Icon": 34327,
+        "Stack": 1
+      },
+      {
+        "Id": 24710,
+        "Name": "Daboya Physeos",
+        "Level": 405,
+        "Job": 23,
+        "Icon": 31974,
+        "Stack": 1
+      },
+      {
+        "Id": 24708,
+        "Name": "Dumuzis Physeos",
+        "Level": 405,
+        "Job": 21,
+        "Icon": 31164,
+        "Stack": 1
+      },
+      {
+        "Id": 24720,
+        "Name": "Torigashira Physeos",
+        "Level": 405,
+        "Job": 111,
+        "Icon": 36481,
+        "Stack": 1
+      },
+      {
+        "Id": 24712,
+        "Name": "Kasasagi Physeos",
+        "Level": 405,
+        "Job": 92,
+        "Icon": 33950,
+        "Stack": 1
+      },
+      {
+        "Id": 24711,
+        "Name": "Circinae Physeos",
+        "Level": 405,
+        "Job": 24,
+        "Icon": 32363,
+        "Stack": 1
+      },
+      {
+        "Id": 24714,
+        "Name": "Mollfrith Physeos",
+        "Level": 405,
+        "Job": 96,
+        "Icon": 34449,
+        "Stack": 1
+      },
+      {
+        "Id": 24716,
+        "Name": "Paikea Physeos",
+        "Level": 405,
+        "Job": 26,
+        "Icon": 33116,
+        "Stack": 1
+      },
+      {
+        "Id": 24717,
+        "Name": "Tuah Physeos",
+        "Level": 405,
+        "Job": 28,
+        "Icon": 33282,
+        "Stack": 1
+      },
+      {
+        "Id": 24721,
+        "Name": "Brunello Physeos",
+        "Level": 405,
+        "Job": 112,
+        "Icon": 36781,
+        "Stack": 1
+      },
+      {
+        "Id": 24715,
+        "Name": "Rose Couverte Physeos",
+        "Level": 405,
+        "Job": 25,
+        "Icon": 32747,
+        "Stack": 1
+      },
+      {
+        "Id": 24718,
+        "Name": "Jebat Physeos",
+        "Level": 405,
+        "Job": 29,
+        "Icon": 33281,
+        "Stack": 1
+      },
+      {
+        "Id": 24719,
+        "Name": "Albireo Physeos",
+        "Level": 405,
+        "Job": 99,
+        "Icon": 34923,
+        "Stack": 1
+      }
+    ]
+  }
+]

@@ -53,6 +53,7 @@ public sealed class Profile
     public int Schema { get; set; } = 3;
     public ulong CharacterId { get; set; }
     public string Name { get; set; } = "";
+    public string CatalogVersion { get; set; } = "";
     public Dictionary<string, Progress> Progress { get; set; } = [];
     public List<string> Queue { get; set; } = [];
     public Dictionary<string, Container> Containers { get; set; } = [];
@@ -99,5 +100,14 @@ public static class HistoryAnalytics
 }
 public sealed record PlanRow(string Target, int Stage, uint Item, long Required, long Owned,
     long Missing, long Buy, long Remaining, string Source, string Currency, long Cost, string Action, long AllocatedPlanned = 0, string Label = "");
+public enum PlanRowKind { Material, Activity }
+public static class PlanRowExtensions
+{
+    public static PlanRowKind Kind(this PlanRow row) => row.Item == 0 ? PlanRowKind.Activity : PlanRowKind.Material;
+    public static string DisplayName(this PlanRow row, Catalog catalog) => row.Label != "" ? row.Label : catalog.Name(row.Item);
+    public static bool IsPurchase(this PlanRow row) => row.Cost > 0 || row.Action is "Buy" or "Buy sequentially" or "Exchange" or "No budget" or "Unknown balance";
+}
 public sealed record Plan(PlanRow[] Rows, Dictionary<string, long> Spent,
     Dictionary<string, long> RemainingBudget, Dictionary<string, double?> Readiness, string[] Warnings, bool Preliminary);
+public sealed record DailySummary(string Target, int CurrentStage, int NextStage, PlanRow[] BuyNow, PlanRow[] QueueNeeds,
+    double? CurrentReadiness, double? OverallReadiness);

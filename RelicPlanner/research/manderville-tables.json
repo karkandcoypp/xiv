@@ -1,0 +1,1312 @@
+[
+  {
+    "Heading": "Manderville Weapons (IL 615)",
+    "Items": [
+      {
+        "Id": 38400,
+        "Name": "Manderville Sword",
+        "Level": 615,
+        "Job": 20,
+        "Icon": 30654,
+        "Stack": 1
+      },
+      {
+        "Id": 38419,
+        "Name": "Manderville Kite Shield",
+        "Level": 615,
+        "Job": 20,
+        "Icon": 30244,
+        "Stack": 1
+      },
+      {
+        "Id": 38402,
+        "Name": "Manderville Axe",
+        "Level": 615,
+        "Job": 22,
+        "Icon": 31228,
+        "Stack": 1
+      },
+      {
+        "Id": 38406,
+        "Name": "Manderville Zweihander",
+        "Level": 615,
+        "Job": 98,
+        "Icon": 34382,
+        "Stack": 1
+      },
+      {
+        "Id": 38415,
+        "Name": "Manderville Gunblade",
+        "Level": 615,
+        "Job": 149,
+        "Icon": 36075,
+        "Stack": 1
+      },
+      {
+        "Id": 38403,
+        "Name": "Manderville Spear",
+        "Level": 615,
+        "Job": 23,
+        "Icon": 31630,
+        "Stack": 1
+      },
+      {
+        "Id": 38418,
+        "Name": "Manderville Scythe",
+        "Level": 615,
+        "Job": 180,
+        "Icon": 37242,
+        "Stack": 1
+      },
+      {
+        "Id": 38401,
+        "Name": "Manderville Knuckles",
+        "Level": 615,
+        "Job": 21,
+        "Icon": 30819,
+        "Stack": 1
+      },
+      {
+        "Id": 38413,
+        "Name": "Manderville Samurai Blade",
+        "Level": 615,
+        "Job": 111,
+        "Icon": 36533,
+        "Stack": 1
+      },
+      {
+        "Id": 38405,
+        "Name": "Manderville Knives",
+        "Level": 615,
+        "Job": 92,
+        "Icon": 33605,
+        "Stack": 1
+      },
+      {
+        "Id": 38404,
+        "Name": "Manderville Harp Bow",
+        "Level": 615,
+        "Job": 24,
+        "Icon": 32019,
+        "Stack": 1
+      },
+      {
+        "Id": 38407,
+        "Name": "Manderville Revolver",
+        "Level": 615,
+        "Job": 96,
+        "Icon": 34478,
+        "Stack": 1
+      },
+      {
+        "Id": 38416,
+        "Name": "Manderville Chakrams",
+        "Level": 615,
+        "Job": 150,
+        "Icon": 36274,
+        "Stack": 1
+      },
+      {
+        "Id": 38409,
+        "Name": "Manderville Rod",
+        "Level": 615,
+        "Job": 26,
+        "Icon": 32863,
+        "Stack": 1
+      },
+      {
+        "Id": 38410,
+        "Name": "Manderville Index",
+        "Level": 615,
+        "Job": 28,
+        "Icon": 33362,
+        "Stack": 1
+      },
+      {
+        "Id": 38414,
+        "Name": "Manderville Rapier",
+        "Level": 615,
+        "Job": 112,
+        "Icon": 36832,
+        "Stack": 1
+      },
+      {
+        "Id": 38408,
+        "Name": "Manderville Cane",
+        "Level": 615,
+        "Job": 25,
+        "Icon": 32448,
+        "Stack": 1
+      },
+      {
+        "Id": 38411,
+        "Name": "Manderville Codex",
+        "Level": 615,
+        "Job": 29,
+        "Icon": 33361,
+        "Stack": 1
+      },
+      {
+        "Id": 38412,
+        "Name": "Manderville Torquetum",
+        "Level": 615,
+        "Job": 99,
+        "Icon": 34976,
+        "Stack": 1
+      },
+      {
+        "Id": 38417,
+        "Name": "Manderville Milpreves",
+        "Level": 615,
+        "Job": 181,
+        "Icon": 37040,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Amazing Manderville Weapons (IL 630)",
+    "Items": [
+      {
+        "Id": 39144,
+        "Name": "Amazing Manderville Sword",
+        "Level": 630,
+        "Job": 20,
+        "Icon": 30660,
+        "Stack": 1
+      },
+      {
+        "Id": 39163,
+        "Name": "Amazing Manderville Kite Shield",
+        "Level": 630,
+        "Job": 20,
+        "Icon": 30250,
+        "Stack": 1
+      },
+      {
+        "Id": 39146,
+        "Name": "Amazing Manderville Axe",
+        "Level": 630,
+        "Job": 22,
+        "Icon": 31234,
+        "Stack": 1
+      },
+      {
+        "Id": 39150,
+        "Name": "Amazing Manderville Zweihander",
+        "Level": 630,
+        "Job": 98,
+        "Icon": 34388,
+        "Stack": 1
+      },
+      {
+        "Id": 39159,
+        "Name": "Amazing Manderville Gunblade",
+        "Level": 630,
+        "Job": 149,
+        "Icon": 36081,
+        "Stack": 1
+      },
+      {
+        "Id": 39147,
+        "Name": "Amazing Manderville Spear",
+        "Level": 630,
+        "Job": 23,
+        "Icon": 31636,
+        "Stack": 1
+      },
+      {
+        "Id": 39162,
+        "Name": "Amazing Manderville Scythe",
+        "Level": 630,
+        "Job": 180,
+        "Icon": 37250,
+        "Stack": 1
+      },
+      {
+        "Id": 39145,
+        "Name": "Amazing Manderville Knuckles",
+        "Level": 630,
+        "Job": 21,
+        "Icon": 30825,
+        "Stack": 1
+      },
+      {
+        "Id": 39157,
+        "Name": "Amazing Manderville Samurai Blade",
+        "Level": 630,
+        "Job": 111,
+        "Icon": 36539,
+        "Stack": 1
+      },
+      {
+        "Id": 39149,
+        "Name": "Amazing Manderville Knives",
+        "Level": 630,
+        "Job": 92,
+        "Icon": 33611,
+        "Stack": 1
+      },
+      {
+        "Id": 39148,
+        "Name": "Amazing Manderville Harp Bow",
+        "Level": 630,
+        "Job": 24,
+        "Icon": 32025,
+        "Stack": 1
+      },
+      {
+        "Id": 39151,
+        "Name": "Amazing Manderville Revolver",
+        "Level": 630,
+        "Job": 96,
+        "Icon": 34484,
+        "Stack": 1
+      },
+      {
+        "Id": 39160,
+        "Name": "Amazing Manderville Chakrams",
+        "Level": 630,
+        "Job": 150,
+        "Icon": 36280,
+        "Stack": 1
+      },
+      {
+        "Id": 39153,
+        "Name": "Amazing Manderville Rod",
+        "Level": 630,
+        "Job": 26,
+        "Icon": 32869,
+        "Stack": 1
+      },
+      {
+        "Id": 39154,
+        "Name": "Amazing Manderville Index",
+        "Level": 630,
+        "Job": 28,
+        "Icon": 33373,
+        "Stack": 1
+      },
+      {
+        "Id": 39158,
+        "Name": "Amazing Manderville Rapier",
+        "Level": 630,
+        "Job": 112,
+        "Icon": 36838,
+        "Stack": 1
+      },
+      {
+        "Id": 39152,
+        "Name": "Amazing Manderville Cane",
+        "Level": 630,
+        "Job": 25,
+        "Icon": 32454,
+        "Stack": 1
+      },
+      {
+        "Id": 39155,
+        "Name": "Amazing Manderville Codex",
+        "Level": 630,
+        "Job": 29,
+        "Icon": 33378,
+        "Stack": 1
+      },
+      {
+        "Id": 39156,
+        "Name": "Amazing Manderville Torquetum",
+        "Level": 630,
+        "Job": 99,
+        "Icon": 34984,
+        "Stack": 1
+      },
+      {
+        "Id": 39161,
+        "Name": "Amazing Manderville Milpreves",
+        "Level": 630,
+        "Job": 181,
+        "Icon": 37048,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Attributes",
+    "Items": [
+      {
+        "Id": 39920,
+        "Name": "Majestic Manderville Sword",
+        "Level": 645,
+        "Job": 20,
+        "Icon": 30665,
+        "Stack": 1
+      },
+      {
+        "Id": 39939,
+        "Name": "Majestic Manderville Shield",
+        "Level": 645,
+        "Job": 20,
+        "Icon": 30254,
+        "Stack": 1
+      },
+      {
+        "Id": 39922,
+        "Name": "Majestic Manderville Bardiche",
+        "Level": 645,
+        "Job": 22,
+        "Icon": 31239,
+        "Stack": 1
+      },
+      {
+        "Id": 39926,
+        "Name": "Majestic Manderville Greatsword",
+        "Level": 645,
+        "Job": 98,
+        "Icon": 34393,
+        "Stack": 1
+      },
+      {
+        "Id": 39935,
+        "Name": "Majestic Manderville Bayonet",
+        "Level": 645,
+        "Job": 149,
+        "Icon": 36085,
+        "Stack": 1
+      },
+      {
+        "Id": 39923,
+        "Name": "Majestic Manderville Spear",
+        "Level": 645,
+        "Job": 23,
+        "Icon": 31641,
+        "Stack": 1
+      },
+      {
+        "Id": 39938,
+        "Name": "Majestic Manderville War Scythe",
+        "Level": 645,
+        "Job": 180,
+        "Icon": 37254,
+        "Stack": 1
+      },
+      {
+        "Id": 39921,
+        "Name": "Majestic Manderville Fists",
+        "Level": 645,
+        "Job": 21,
+        "Icon": 30829,
+        "Stack": 1
+      },
+      {
+        "Id": 39933,
+        "Name": "Majestic Manderville Samurai Blade",
+        "Level": 645,
+        "Job": 111,
+        "Icon": 36543,
+        "Stack": 1
+      },
+      {
+        "Id": 39925,
+        "Name": "Majestic Manderville Knives",
+        "Level": 645,
+        "Job": 92,
+        "Icon": 33615,
+        "Stack": 1
+      },
+      {
+        "Id": 39924,
+        "Name": "Majestic Manderville Harp Bow",
+        "Level": 645,
+        "Job": 24,
+        "Icon": 32029,
+        "Stack": 1
+      },
+      {
+        "Id": 39927,
+        "Name": "Majestic Manderville Pistol",
+        "Level": 645,
+        "Job": 96,
+        "Icon": 34488,
+        "Stack": 1
+      },
+      {
+        "Id": 39936,
+        "Name": "Majestic Manderville Chakrams",
+        "Level": 645,
+        "Job": 150,
+        "Icon": 36284,
+        "Stack": 1
+      },
+      {
+        "Id": 39929,
+        "Name": "Majestic Manderville Staff",
+        "Level": 645,
+        "Job": 26,
+        "Icon": 32874,
+        "Stack": 1
+      },
+      {
+        "Id": 39930,
+        "Name": "Majestic Manderville Index",
+        "Level": 645,
+        "Job": 28,
+        "Icon": 33382,
+        "Stack": 1
+      },
+      {
+        "Id": 39934,
+        "Name": "Majestic Manderville Degen",
+        "Level": 645,
+        "Job": 112,
+        "Icon": 36842,
+        "Stack": 1
+      },
+      {
+        "Id": 39928,
+        "Name": "Majestic Manderville Wand",
+        "Level": 645,
+        "Job": 25,
+        "Icon": 32459,
+        "Stack": 1
+      },
+      {
+        "Id": 39931,
+        "Name": "Majestic Manderville Codex",
+        "Level": 645,
+        "Job": 29,
+        "Icon": 33381,
+        "Stack": 1
+      },
+      {
+        "Id": 39932,
+        "Name": "Majestic Manderville Orrery",
+        "Level": 645,
+        "Job": 99,
+        "Icon": 34986,
+        "Stack": 1
+      },
+      {
+        "Id": 39937,
+        "Name": "Majestic Manderville Wings",
+        "Level": 645,
+        "Job": 181,
+        "Icon": 37051,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Attributes",
+    "Items": [
+      {
+        "Id": 40932,
+        "Name": "Mandervillous Falchion",
+        "Level": 665,
+        "Job": 20,
+        "Icon": 30670,
+        "Stack": 1
+      },
+      {
+        "Id": 40951,
+        "Name": "Mandervillous Kite Shield",
+        "Level": 665,
+        "Job": 20,
+        "Icon": 30259,
+        "Stack": 1
+      },
+      {
+        "Id": 40934,
+        "Name": "Mandervillous Battleaxe",
+        "Level": 665,
+        "Job": 22,
+        "Icon": 31244,
+        "Stack": 1
+      },
+      {
+        "Id": 40938,
+        "Name": "Mandervillous Greatsword",
+        "Level": 665,
+        "Job": 98,
+        "Icon": 34398,
+        "Stack": 1
+      },
+      {
+        "Id": 40947,
+        "Name": "Mandervillous Gunblade",
+        "Level": 665,
+        "Job": 149,
+        "Icon": 36090,
+        "Stack": 1
+      },
+      {
+        "Id": 40935,
+        "Name": "Mandervillous Trident",
+        "Level": 665,
+        "Job": 23,
+        "Icon": 31646,
+        "Stack": 1
+      },
+      {
+        "Id": 40950,
+        "Name": "Mandervillous Zaghnal",
+        "Level": 665,
+        "Job": 180,
+        "Icon": 37259,
+        "Stack": 1
+      },
+      {
+        "Id": 40933,
+        "Name": "Mandervillous Fists",
+        "Level": 665,
+        "Job": 21,
+        "Icon": 30834,
+        "Stack": 1
+      },
+      {
+        "Id": 40945,
+        "Name": "Mandervillous Samurai Blade",
+        "Level": 665,
+        "Job": 111,
+        "Icon": 36548,
+        "Stack": 1
+      },
+      {
+        "Id": 40937,
+        "Name": "Mandervillous Knives",
+        "Level": 665,
+        "Job": 92,
+        "Icon": 33620,
+        "Stack": 1
+      },
+      {
+        "Id": 40936,
+        "Name": "Mandervillous Compound Bow",
+        "Level": 665,
+        "Job": 24,
+        "Icon": 32034,
+        "Stack": 1
+      },
+      {
+        "Id": 40939,
+        "Name": "Mandervillous Revolver",
+        "Level": 665,
+        "Job": 96,
+        "Icon": 34493,
+        "Stack": 1
+      },
+      {
+        "Id": 40948,
+        "Name": "Mandervillous Chakrams",
+        "Level": 665,
+        "Job": 150,
+        "Icon": 36289,
+        "Stack": 1
+      },
+      {
+        "Id": 40941,
+        "Name": "Mandervillous Rod",
+        "Level": 665,
+        "Job": 26,
+        "Icon": 32879,
+        "Stack": 1
+      },
+      {
+        "Id": 40942,
+        "Name": "Mandervillous Index",
+        "Level": 665,
+        "Job": 28,
+        "Icon": 33392,
+        "Stack": 1
+      },
+      {
+        "Id": 40946,
+        "Name": "Mandervillous Rapier",
+        "Level": 665,
+        "Job": 112,
+        "Icon": 36847,
+        "Stack": 1
+      },
+      {
+        "Id": 40940,
+        "Name": "Mandervillous Cane",
+        "Level": 665,
+        "Job": 25,
+        "Icon": 32464,
+        "Stack": 1
+      },
+      {
+        "Id": 40943,
+        "Name": "Mandervillous Codex",
+        "Level": 665,
+        "Job": 29,
+        "Icon": 33391,
+        "Stack": 1
+      },
+      {
+        "Id": 40944,
+        "Name": "Mandervillous Torquetum",
+        "Level": 665,
+        "Job": 99,
+        "Icon": 34991,
+        "Stack": 1
+      },
+      {
+        "Id": 40949,
+        "Name": "Mandervillous Wings",
+        "Level": 665,
+        "Job": 181,
+        "Icon": 37056,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Manderville Weapon Table",
+    "Items": [
+      {
+        "Id": 38400,
+        "Name": "Manderville Sword",
+        "Level": 615,
+        "Job": 20,
+        "Icon": 30654,
+        "Stack": 1
+      },
+      {
+        "Id": 38419,
+        "Name": "Manderville Kite Shield",
+        "Level": 615,
+        "Job": 20,
+        "Icon": 30244,
+        "Stack": 1
+      },
+      {
+        "Id": 38402,
+        "Name": "Manderville Axe",
+        "Level": 615,
+        "Job": 22,
+        "Icon": 31228,
+        "Stack": 1
+      },
+      {
+        "Id": 38406,
+        "Name": "Manderville Zweihander",
+        "Level": 615,
+        "Job": 98,
+        "Icon": 34382,
+        "Stack": 1
+      },
+      {
+        "Id": 38415,
+        "Name": "Manderville Gunblade",
+        "Level": 615,
+        "Job": 149,
+        "Icon": 36075,
+        "Stack": 1
+      },
+      {
+        "Id": 38403,
+        "Name": "Manderville Spear",
+        "Level": 615,
+        "Job": 23,
+        "Icon": 31630,
+        "Stack": 1
+      },
+      {
+        "Id": 38418,
+        "Name": "Manderville Scythe",
+        "Level": 615,
+        "Job": 180,
+        "Icon": 37242,
+        "Stack": 1
+      },
+      {
+        "Id": 38401,
+        "Name": "Manderville Knuckles",
+        "Level": 615,
+        "Job": 21,
+        "Icon": 30819,
+        "Stack": 1
+      },
+      {
+        "Id": 38413,
+        "Name": "Manderville Samurai Blade",
+        "Level": 615,
+        "Job": 111,
+        "Icon": 36533,
+        "Stack": 1
+      },
+      {
+        "Id": 38405,
+        "Name": "Manderville Knives",
+        "Level": 615,
+        "Job": 92,
+        "Icon": 33605,
+        "Stack": 1
+      },
+      {
+        "Id": 38404,
+        "Name": "Manderville Harp Bow",
+        "Level": 615,
+        "Job": 24,
+        "Icon": 32019,
+        "Stack": 1
+      },
+      {
+        "Id": 38407,
+        "Name": "Manderville Revolver",
+        "Level": 615,
+        "Job": 96,
+        "Icon": 34478,
+        "Stack": 1
+      },
+      {
+        "Id": 38416,
+        "Name": "Manderville Chakrams",
+        "Level": 615,
+        "Job": 150,
+        "Icon": 36274,
+        "Stack": 1
+      },
+      {
+        "Id": 39144,
+        "Name": "Amazing Manderville Sword",
+        "Level": 630,
+        "Job": 20,
+        "Icon": 30660,
+        "Stack": 1
+      },
+      {
+        "Id": 39163,
+        "Name": "Amazing Manderville Kite Shield",
+        "Level": 630,
+        "Job": 20,
+        "Icon": 30250,
+        "Stack": 1
+      },
+      {
+        "Id": 39146,
+        "Name": "Amazing Manderville Axe",
+        "Level": 630,
+        "Job": 22,
+        "Icon": 31234,
+        "Stack": 1
+      },
+      {
+        "Id": 39150,
+        "Name": "Amazing Manderville Zweihander",
+        "Level": 630,
+        "Job": 98,
+        "Icon": 34388,
+        "Stack": 1
+      },
+      {
+        "Id": 39159,
+        "Name": "Amazing Manderville Gunblade",
+        "Level": 630,
+        "Job": 149,
+        "Icon": 36081,
+        "Stack": 1
+      },
+      {
+        "Id": 39147,
+        "Name": "Amazing Manderville Spear",
+        "Level": 630,
+        "Job": 23,
+        "Icon": 31636,
+        "Stack": 1
+      },
+      {
+        "Id": 39162,
+        "Name": "Amazing Manderville Scythe",
+        "Level": 630,
+        "Job": 180,
+        "Icon": 37250,
+        "Stack": 1
+      },
+      {
+        "Id": 39145,
+        "Name": "Amazing Manderville Knuckles",
+        "Level": 630,
+        "Job": 21,
+        "Icon": 30825,
+        "Stack": 1
+      },
+      {
+        "Id": 39157,
+        "Name": "Amazing Manderville Samurai Blade",
+        "Level": 630,
+        "Job": 111,
+        "Icon": 36539,
+        "Stack": 1
+      },
+      {
+        "Id": 39149,
+        "Name": "Amazing Manderville Knives",
+        "Level": 630,
+        "Job": 92,
+        "Icon": 33611,
+        "Stack": 1
+      },
+      {
+        "Id": 39148,
+        "Name": "Amazing Manderville Harp Bow",
+        "Level": 630,
+        "Job": 24,
+        "Icon": 32025,
+        "Stack": 1
+      },
+      {
+        "Id": 39151,
+        "Name": "Amazing Manderville Revolver",
+        "Level": 630,
+        "Job": 96,
+        "Icon": 34484,
+        "Stack": 1
+      },
+      {
+        "Id": 39160,
+        "Name": "Amazing Manderville Chakrams",
+        "Level": 630,
+        "Job": 150,
+        "Icon": 36280,
+        "Stack": 1
+      },
+      {
+        "Id": 39920,
+        "Name": "Majestic Manderville Sword",
+        "Level": 645,
+        "Job": 20,
+        "Icon": 30665,
+        "Stack": 1
+      },
+      {
+        "Id": 39939,
+        "Name": "Majestic Manderville Shield",
+        "Level": 645,
+        "Job": 20,
+        "Icon": 30254,
+        "Stack": 1
+      },
+      {
+        "Id": 39922,
+        "Name": "Majestic Manderville Bardiche",
+        "Level": 645,
+        "Job": 22,
+        "Icon": 31239,
+        "Stack": 1
+      },
+      {
+        "Id": 39926,
+        "Name": "Majestic Manderville Greatsword",
+        "Level": 645,
+        "Job": 98,
+        "Icon": 34393,
+        "Stack": 1
+      },
+      {
+        "Id": 39935,
+        "Name": "Majestic Manderville Bayonet",
+        "Level": 645,
+        "Job": 149,
+        "Icon": 36085,
+        "Stack": 1
+      },
+      {
+        "Id": 39923,
+        "Name": "Majestic Manderville Spear",
+        "Level": 645,
+        "Job": 23,
+        "Icon": 31641,
+        "Stack": 1
+      },
+      {
+        "Id": 39938,
+        "Name": "Majestic Manderville War Scythe",
+        "Level": 645,
+        "Job": 180,
+        "Icon": 37254,
+        "Stack": 1
+      },
+      {
+        "Id": 39921,
+        "Name": "Majestic Manderville Fists",
+        "Level": 645,
+        "Job": 21,
+        "Icon": 30829,
+        "Stack": 1
+      },
+      {
+        "Id": 39933,
+        "Name": "Majestic Manderville Samurai Blade",
+        "Level": 645,
+        "Job": 111,
+        "Icon": 36543,
+        "Stack": 1
+      },
+      {
+        "Id": 39925,
+        "Name": "Majestic Manderville Knives",
+        "Level": 645,
+        "Job": 92,
+        "Icon": 33615,
+        "Stack": 1
+      },
+      {
+        "Id": 39924,
+        "Name": "Majestic Manderville Harp Bow",
+        "Level": 645,
+        "Job": 24,
+        "Icon": 32029,
+        "Stack": 1
+      },
+      {
+        "Id": 39927,
+        "Name": "Majestic Manderville Pistol",
+        "Level": 645,
+        "Job": 96,
+        "Icon": 34488,
+        "Stack": 1
+      },
+      {
+        "Id": 39936,
+        "Name": "Majestic Manderville Chakrams",
+        "Level": 645,
+        "Job": 150,
+        "Icon": 36284,
+        "Stack": 1
+      },
+      {
+        "Id": 40932,
+        "Name": "Mandervillous Falchion",
+        "Level": 665,
+        "Job": 20,
+        "Icon": 30670,
+        "Stack": 1
+      },
+      {
+        "Id": 40951,
+        "Name": "Mandervillous Kite Shield",
+        "Level": 665,
+        "Job": 20,
+        "Icon": 30259,
+        "Stack": 1
+      },
+      {
+        "Id": 40934,
+        "Name": "Mandervillous Battleaxe",
+        "Level": 665,
+        "Job": 22,
+        "Icon": 31244,
+        "Stack": 1
+      },
+      {
+        "Id": 40938,
+        "Name": "Mandervillous Greatsword",
+        "Level": 665,
+        "Job": 98,
+        "Icon": 34398,
+        "Stack": 1
+      },
+      {
+        "Id": 40947,
+        "Name": "Mandervillous Gunblade",
+        "Level": 665,
+        "Job": 149,
+        "Icon": 36090,
+        "Stack": 1
+      },
+      {
+        "Id": 40935,
+        "Name": "Mandervillous Trident",
+        "Level": 665,
+        "Job": 23,
+        "Icon": 31646,
+        "Stack": 1
+      },
+      {
+        "Id": 40950,
+        "Name": "Mandervillous Zaghnal",
+        "Level": 665,
+        "Job": 180,
+        "Icon": 37259,
+        "Stack": 1
+      },
+      {
+        "Id": 40933,
+        "Name": "Mandervillous Fists",
+        "Level": 665,
+        "Job": 21,
+        "Icon": 30834,
+        "Stack": 1
+      },
+      {
+        "Id": 40945,
+        "Name": "Mandervillous Samurai Blade",
+        "Level": 665,
+        "Job": 111,
+        "Icon": 36548,
+        "Stack": 1
+      },
+      {
+        "Id": 40937,
+        "Name": "Mandervillous Knives",
+        "Level": 665,
+        "Job": 92,
+        "Icon": 33620,
+        "Stack": 1
+      },
+      {
+        "Id": 40936,
+        "Name": "Mandervillous Compound Bow",
+        "Level": 665,
+        "Job": 24,
+        "Icon": 32034,
+        "Stack": 1
+      },
+      {
+        "Id": 40939,
+        "Name": "Mandervillous Revolver",
+        "Level": 665,
+        "Job": 96,
+        "Icon": 34493,
+        "Stack": 1
+      },
+      {
+        "Id": 40948,
+        "Name": "Mandervillous Chakrams",
+        "Level": 665,
+        "Job": 150,
+        "Icon": 36289,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Manderville Weapon Table",
+    "Items": [
+      {
+        "Id": 38409,
+        "Name": "Manderville Rod",
+        "Level": 615,
+        "Job": 26,
+        "Icon": 32863,
+        "Stack": 1
+      },
+      {
+        "Id": 38410,
+        "Name": "Manderville Index",
+        "Level": 615,
+        "Job": 28,
+        "Icon": 33362,
+        "Stack": 1
+      },
+      {
+        "Id": 38414,
+        "Name": "Manderville Rapier",
+        "Level": 615,
+        "Job": 112,
+        "Icon": 36832,
+        "Stack": 1
+      },
+      {
+        "Id": 38408,
+        "Name": "Manderville Cane",
+        "Level": 615,
+        "Job": 25,
+        "Icon": 32448,
+        "Stack": 1
+      },
+      {
+        "Id": 38411,
+        "Name": "Manderville Codex",
+        "Level": 615,
+        "Job": 29,
+        "Icon": 33361,
+        "Stack": 1
+      },
+      {
+        "Id": 38412,
+        "Name": "Manderville Torquetum",
+        "Level": 615,
+        "Job": 99,
+        "Icon": 34976,
+        "Stack": 1
+      },
+      {
+        "Id": 38417,
+        "Name": "Manderville Milpreves",
+        "Level": 615,
+        "Job": 181,
+        "Icon": 37040,
+        "Stack": 1
+      },
+      {
+        "Id": 39153,
+        "Name": "Amazing Manderville Rod",
+        "Level": 630,
+        "Job": 26,
+        "Icon": 32869,
+        "Stack": 1
+      },
+      {
+        "Id": 39154,
+        "Name": "Amazing Manderville Index",
+        "Level": 630,
+        "Job": 28,
+        "Icon": 33373,
+        "Stack": 1
+      },
+      {
+        "Id": 39158,
+        "Name": "Amazing Manderville Rapier",
+        "Level": 630,
+        "Job": 112,
+        "Icon": 36838,
+        "Stack": 1
+      },
+      {
+        "Id": 39152,
+        "Name": "Amazing Manderville Cane",
+        "Level": 630,
+        "Job": 25,
+        "Icon": 32454,
+        "Stack": 1
+      },
+      {
+        "Id": 39155,
+        "Name": "Amazing Manderville Codex",
+        "Level": 630,
+        "Job": 29,
+        "Icon": 33378,
+        "Stack": 1
+      },
+      {
+        "Id": 39156,
+        "Name": "Amazing Manderville Torquetum",
+        "Level": 630,
+        "Job": 99,
+        "Icon": 34984,
+        "Stack": 1
+      },
+      {
+        "Id": 39161,
+        "Name": "Amazing Manderville Milpreves",
+        "Level": 630,
+        "Job": 181,
+        "Icon": 37048,
+        "Stack": 1
+      },
+      {
+        "Id": 39929,
+        "Name": "Majestic Manderville Staff",
+        "Level": 645,
+        "Job": 26,
+        "Icon": 32874,
+        "Stack": 1
+      },
+      {
+        "Id": 39930,
+        "Name": "Majestic Manderville Index",
+        "Level": 645,
+        "Job": 28,
+        "Icon": 33382,
+        "Stack": 1
+      },
+      {
+        "Id": 39934,
+        "Name": "Majestic Manderville Degen",
+        "Level": 645,
+        "Job": 112,
+        "Icon": 36842,
+        "Stack": 1
+      },
+      {
+        "Id": 39928,
+        "Name": "Majestic Manderville Wand",
+        "Level": 645,
+        "Job": 25,
+        "Icon": 32459,
+        "Stack": 1
+      },
+      {
+        "Id": 39931,
+        "Name": "Majestic Manderville Codex",
+        "Level": 645,
+        "Job": 29,
+        "Icon": 33381,
+        "Stack": 1
+      },
+      {
+        "Id": 39932,
+        "Name": "Majestic Manderville Orrery",
+        "Level": 645,
+        "Job": 99,
+        "Icon": 34986,
+        "Stack": 1
+      },
+      {
+        "Id": 39937,
+        "Name": "Majestic Manderville Wings",
+        "Level": 645,
+        "Job": 181,
+        "Icon": 37051,
+        "Stack": 1
+      },
+      {
+        "Id": 40941,
+        "Name": "Mandervillous Rod",
+        "Level": 665,
+        "Job": 26,
+        "Icon": 32879,
+        "Stack": 1
+      },
+      {
+        "Id": 40942,
+        "Name": "Mandervillous Index",
+        "Level": 665,
+        "Job": 28,
+        "Icon": 33392,
+        "Stack": 1
+      },
+      {
+        "Id": 40946,
+        "Name": "Mandervillous Rapier",
+        "Level": 665,
+        "Job": 112,
+        "Icon": 36847,
+        "Stack": 1
+      },
+      {
+        "Id": 40940,
+        "Name": "Mandervillous Cane",
+        "Level": 665,
+        "Job": 25,
+        "Icon": 32464,
+        "Stack": 1
+      },
+      {
+        "Id": 40943,
+        "Name": "Mandervillous Codex",
+        "Level": 665,
+        "Job": 29,
+        "Icon": 33391,
+        "Stack": 1
+      },
+      {
+        "Id": 40944,
+        "Name": "Mandervillous Torquetum",
+        "Level": 665,
+        "Job": 99,
+        "Icon": 34991,
+        "Stack": 1
+      },
+      {
+        "Id": 40949,
+        "Name": "Mandervillous Wings",
+        "Level": 665,
+        "Job": 181,
+        "Icon": 37056,
+        "Stack": 1
+      }
+    ]
+  }
+]

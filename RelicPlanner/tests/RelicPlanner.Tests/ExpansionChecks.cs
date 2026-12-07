@@ -102,6 +102,26 @@ static class ExpansionChecks
             if (p.For(w.Key).Stage != w.Stages.Length) throw new Exception("Auto detector failed " + w.Key);
         }
         check(true,"all 95 final original sets detected using actual IDs");
+        p = Make("AST");
+        p.For("AST").Stage = 1;
+        var stagePlan = Calc(p);
+        var daily = DailySummaryBuilder.Build(c, p, stagePlan, stagePlan)!;
+        check(daily.NextStage == 2 && daily.BuyNow.All(r => r.Stage == 2), "daily buy-now rows are limited to the nearest unfinished stage");
+        check(stagePlan.Rows.Any(r => r.Target == "AST" && r.Stage > 2), "planner retains later-stage requirements for queue savings");
+        p.Scope = "Current";
+        var queueProfile = ProfileStore.Clone(p); queueProfile.Scope = "Queue";
+        var queuePlan = new Planner(c).Calculate(queueProfile, now);
+        var queueDaily = DailySummaryBuilder.Build(c, p, stagePlan, queuePlan)!;
+        check(queueDaily.QueueNeeds.Count() >= daily.QueueNeeds.Count(), "daily savings use an independent queue plan when active scope is Current");
+        check(daily.BuyNow.All(r => r.Currency != null && r.Currency != "" || r.Source != ""), "daily rows preserve source and currency fields for display");
+        var blockedPlan = new Plan([
+            new PlanRow("AST", 2, c.Id("Aether Oil"), 5, 0, 5, 5, 5, "Vendor", "Poetics", 500, "No budget")
+        ], new(), new(), new(), [], false);
+        p = Make("AST"); p.For("AST").Stage = 1;
+        var blockedDaily = DailySummaryBuilder.Build(c, p, blockedPlan, blockedPlan)!;
+        check(blockedDaily.BuyNow.Any(r => r.Action == "No budget"), "daily buy-now keeps blocked purchases visible");
+        p.For("AST").Confirmed = false;
+        check(DailySummaryBuilder.Build(c, p, blockedPlan, blockedPlan) == null, "daily summary requires a confirmed current target");
         p = Make(c.Weapons.Select(w=>w.Key).ToArray());
         var random = new Random(9005);
         for (var i=0;i<100;i++)

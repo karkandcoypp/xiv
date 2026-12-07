@@ -36,3 +36,4 @@ for i,n in enumerate(dnames):
 cat={'Schema':1,'Version':'2026.12.06.1','GameVersion':'2026.11.25.0000.0000','Items':[by[n] for n in sorted(used)],'Weapons':weapons,'Quests':quests,'Duties':duties,'Sources':['https://ffxiv.consolegameswiki.com/wiki/Anima_Weapons/Quest','https://ffxiv.consolegameswiki.com/wiki/Reconditioned_Anima_Weapons/Quest','https://ffxiv.consolegameswiki.com/wiki/Complete_Anima_Weapons/Quest']}
 (p/'data/anima.json').write_text(json.dumps(cat,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Catalog',len(used),'items;',len(quests),'quests;',len(duties),'duties; replicas',sum(len(s['Replicas']) for w in weapons for s in w['Stages']))
+

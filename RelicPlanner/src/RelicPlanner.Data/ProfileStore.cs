@@ -48,7 +48,8 @@ public sealed class ProfileStore(string directory, Catalog catalog)
         p.CooldownSeconds = Math.Clamp(p.CooldownSeconds, 30, 86400);
         if (p.Thresholds.Length > 10 || p.Thresholds.Any(t => t < 1 || t > 2000)) throw new InvalidDataException("Invalid thresholds");
         p.History = p.History.TakeLast(2000).ToList();
-        if (p.History.Any(h => h.Amount is < 0 or > 1000000000 || h.CompletedStage is < 0 or > 16 || h.Job != "" && !jobs.Contains(h.Job))) throw new InvalidDataException("Invalid history");
+        if (p.History.Any(h => h.Amount is < 0 or > 1000000000 || h.CompletedStage < 0 ||
+                (h.Job != "" && (!jobs.Contains(h.Job) || h.CompletedStage > catalog.StageCount(h.Job))))) throw new InvalidDataException("Invalid history");
         return p;
     }
     public void Save(Profile p)

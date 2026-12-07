@@ -1,0 +1,1762 @@
+[
+  {
+    "Heading": "Repeatable segment",
+    "Items": [
+      {
+        "Id": 30228,
+        "Name": "Honorbound",
+        "Level": 485,
+        "Job": 20,
+        "Icon": 30620,
+        "Stack": 1
+      },
+      {
+        "Id": 30245,
+        "Name": "Tenacity",
+        "Level": 485,
+        "Job": 20,
+        "Icon": 30209,
+        "Stack": 1
+      },
+      {
+        "Id": 30230,
+        "Name": "Skullrender",
+        "Level": 485,
+        "Job": 22,
+        "Icon": 31593,
+        "Stack": 1
+      },
+      {
+        "Id": 30234,
+        "Name": "Woeborn",
+        "Level": 485,
+        "Job": 98,
+        "Icon": 34352,
+        "Stack": 1
+      },
+      {
+        "Id": 30243,
+        "Name": "Crownsblade",
+        "Level": 485,
+        "Job": 149,
+        "Icon": 36041,
+        "Stack": 1
+      },
+      {
+        "Id": 30231,
+        "Name": "Dreizack",
+        "Level": 485,
+        "Job": 23,
+        "Icon": 31995,
+        "Stack": 1
+      },
+      {
+        "Id": 30229,
+        "Name": "Samsara",
+        "Level": 485,
+        "Job": 21,
+        "Icon": 31186,
+        "Stack": 1
+      },
+      {
+        "Id": 30241,
+        "Name": "Hoshikiri",
+        "Level": 485,
+        "Job": 111,
+        "Icon": 36502,
+        "Stack": 1
+      },
+      {
+        "Id": 30233,
+        "Name": "Honeshirazu",
+        "Level": 485,
+        "Job": 92,
+        "Icon": 33970,
+        "Stack": 1
+      },
+      {
+        "Id": 30232,
+        "Name": "Brilliance",
+        "Level": 485,
+        "Job": 24,
+        "Icon": 32386,
+        "Stack": 1
+      },
+      {
+        "Id": 30235,
+        "Name": "Lawman",
+        "Level": 485,
+        "Job": 96,
+        "Icon": 34468,
+        "Stack": 1
+      },
+      {
+        "Id": 30244,
+        "Name": "Enchufla",
+        "Level": 485,
+        "Job": 150,
+        "Icon": 36244,
+        "Stack": 1
+      },
+      {
+        "Id": 30237,
+        "Name": "Soulscourge",
+        "Level": 485,
+        "Job": 26,
+        "Icon": 33140,
+        "Stack": 1
+      },
+      {
+        "Id": 30238,
+        "Name": "Espiritus",
+        "Level": 485,
+        "Job": 28,
+        "Icon": 33322,
+        "Stack": 1
+      },
+      {
+        "Id": 30242,
+        "Name": "Talekeeper",
+        "Level": 485,
+        "Job": 112,
+        "Icon": 36801,
+        "Stack": 1
+      },
+      {
+        "Id": 30236,
+        "Name": "Ingrimm",
+        "Level": 485,
+        "Job": 25,
+        "Icon": 32769,
+        "Stack": 1
+      },
+      {
+        "Id": 30239,
+        "Name": "Akademos",
+        "Level": 485,
+        "Job": 29,
+        "Icon": 33321,
+        "Stack": 1
+      },
+      {
+        "Id": 30240,
+        "Name": "Solstice",
+        "Level": 485,
+        "Job": 99,
+        "Icon": 34945,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Augmented Resistance Weapons (IL 500)",
+    "Items": [
+      {
+        "Id": 30767,
+        "Name": "Augmented Honorbound",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30620,
+        "Stack": 1
+      },
+      {
+        "Id": 30784,
+        "Name": "Augmented Tenacity",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30209,
+        "Stack": 1
+      },
+      {
+        "Id": 30769,
+        "Name": "Augmented Skullrender",
+        "Level": 500,
+        "Job": 22,
+        "Icon": 31593,
+        "Stack": 1
+      },
+      {
+        "Id": 30773,
+        "Name": "Augmented Woeborn",
+        "Level": 500,
+        "Job": 98,
+        "Icon": 34352,
+        "Stack": 1
+      },
+      {
+        "Id": 30782,
+        "Name": "Augmented Crownsblade",
+        "Level": 500,
+        "Job": 149,
+        "Icon": 36041,
+        "Stack": 1
+      },
+      {
+        "Id": 30770,
+        "Name": "Augmented Dreizack",
+        "Level": 500,
+        "Job": 23,
+        "Icon": 31995,
+        "Stack": 1
+      },
+      {
+        "Id": 30768,
+        "Name": "Augmented Samsara",
+        "Level": 500,
+        "Job": 21,
+        "Icon": 31186,
+        "Stack": 1
+      },
+      {
+        "Id": 30780,
+        "Name": "Augmented Hoshikiri",
+        "Level": 500,
+        "Job": 111,
+        "Icon": 36502,
+        "Stack": 1
+      },
+      {
+        "Id": 30772,
+        "Name": "Augmented Honeshirazu",
+        "Level": 500,
+        "Job": 92,
+        "Icon": 33970,
+        "Stack": 1
+      },
+      {
+        "Id": 30771,
+        "Name": "Augmented Brilliance",
+        "Level": 500,
+        "Job": 24,
+        "Icon": 32386,
+        "Stack": 1
+      },
+      {
+        "Id": 30774,
+        "Name": "Augmented Lawman",
+        "Level": 500,
+        "Job": 96,
+        "Icon": 34468,
+        "Stack": 1
+      },
+      {
+        "Id": 30783,
+        "Name": "Augmented Enchufla",
+        "Level": 500,
+        "Job": 150,
+        "Icon": 36244,
+        "Stack": 1
+      },
+      {
+        "Id": 30776,
+        "Name": "Augmented Soulscourge",
+        "Level": 500,
+        "Job": 26,
+        "Icon": 33140,
+        "Stack": 1
+      },
+      {
+        "Id": 30777,
+        "Name": "Augmented Espiritus",
+        "Level": 500,
+        "Job": 28,
+        "Icon": 33322,
+        "Stack": 1
+      },
+      {
+        "Id": 30781,
+        "Name": "Augmented Talekeeper",
+        "Level": 500,
+        "Job": 112,
+        "Icon": 36801,
+        "Stack": 1
+      },
+      {
+        "Id": 30775,
+        "Name": "Augmented Ingrimm",
+        "Level": 500,
+        "Job": 25,
+        "Icon": 32769,
+        "Stack": 1
+      },
+      {
+        "Id": 30778,
+        "Name": "Augmented Akademos",
+        "Level": 500,
+        "Job": 29,
+        "Icon": 33321,
+        "Stack": 1
+      },
+      {
+        "Id": 30779,
+        "Name": "Augmented Solstice",
+        "Level": 500,
+        "Job": 99,
+        "Icon": 34945,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Recollection Weapons (IL 500)",
+    "Items": [
+      {
+        "Id": 30785,
+        "Name": "Honorbound Recollection",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30620,
+        "Stack": 1
+      },
+      {
+        "Id": 30802,
+        "Name": "Tenacity Recollection",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30209,
+        "Stack": 1
+      },
+      {
+        "Id": 30787,
+        "Name": "Skullrender Recollection",
+        "Level": 500,
+        "Job": 22,
+        "Icon": 31593,
+        "Stack": 1
+      },
+      {
+        "Id": 30791,
+        "Name": "Woeborn Recollection",
+        "Level": 500,
+        "Job": 98,
+        "Icon": 34352,
+        "Stack": 1
+      },
+      {
+        "Id": 30800,
+        "Name": "Crownsblade Recollection",
+        "Level": 500,
+        "Job": 149,
+        "Icon": 36041,
+        "Stack": 1
+      },
+      {
+        "Id": 30788,
+        "Name": "Dreizack Recollection",
+        "Level": 500,
+        "Job": 23,
+        "Icon": 31995,
+        "Stack": 1
+      },
+      {
+        "Id": 30786,
+        "Name": "Samsara Recollection",
+        "Level": 500,
+        "Job": 21,
+        "Icon": 31186,
+        "Stack": 1
+      },
+      {
+        "Id": 30798,
+        "Name": "Hoshikiri Recollection",
+        "Level": 500,
+        "Job": 111,
+        "Icon": 36502,
+        "Stack": 1
+      },
+      {
+        "Id": 30790,
+        "Name": "Honeshirazu Recollection",
+        "Level": 500,
+        "Job": 92,
+        "Icon": 33970,
+        "Stack": 1
+      },
+      {
+        "Id": 30789,
+        "Name": "Brilliance Recollection",
+        "Level": 500,
+        "Job": 24,
+        "Icon": 32386,
+        "Stack": 1
+      },
+      {
+        "Id": 30792,
+        "Name": "Lawman Recollection",
+        "Level": 500,
+        "Job": 96,
+        "Icon": 34468,
+        "Stack": 1
+      },
+      {
+        "Id": 30801,
+        "Name": "Enchufla Recollection",
+        "Level": 500,
+        "Job": 150,
+        "Icon": 36244,
+        "Stack": 1
+      },
+      {
+        "Id": 30794,
+        "Name": "Soulscourge Recollection",
+        "Level": 500,
+        "Job": 26,
+        "Icon": 33140,
+        "Stack": 1
+      },
+      {
+        "Id": 30795,
+        "Name": "Espiritus Recollection",
+        "Level": 500,
+        "Job": 28,
+        "Icon": 33322,
+        "Stack": 1
+      },
+      {
+        "Id": 30799,
+        "Name": "Talekeeper Recollection",
+        "Level": 500,
+        "Job": 112,
+        "Icon": 36801,
+        "Stack": 1
+      },
+      {
+        "Id": 30793,
+        "Name": "Ingrimm Recollection",
+        "Level": 500,
+        "Job": 25,
+        "Icon": 32769,
+        "Stack": 1
+      },
+      {
+        "Id": 30796,
+        "Name": "Akademos Recollection",
+        "Level": 500,
+        "Job": 29,
+        "Icon": 33321,
+        "Stack": 1
+      },
+      {
+        "Id": 30797,
+        "Name": "Solstice Recollection",
+        "Level": 500,
+        "Job": 99,
+        "Icon": 34945,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Law's Order Weapons (IL 510)",
+    "Items": [
+      {
+        "Id": 32651,
+        "Name": "Law's Order Bastard Sword",
+        "Level": 510,
+        "Job": 20,
+        "Icon": 30629,
+        "Stack": 1
+      },
+      {
+        "Id": 32668,
+        "Name": "Law's Order Kite Shield",
+        "Level": 510,
+        "Job": 20,
+        "Icon": 30219,
+        "Stack": 1
+      },
+      {
+        "Id": 32653,
+        "Name": "Law's Order Labrys",
+        "Level": 510,
+        "Job": 22,
+        "Icon": 31204,
+        "Stack": 1
+      },
+      {
+        "Id": 32657,
+        "Name": "Law's Order Zweihander",
+        "Level": 510,
+        "Job": 98,
+        "Icon": 34358,
+        "Stack": 1
+      },
+      {
+        "Id": 32666,
+        "Name": "Law's Order Manatrigger",
+        "Level": 510,
+        "Job": 149,
+        "Icon": 36050,
+        "Stack": 1
+      },
+      {
+        "Id": 32654,
+        "Name": "Law's Order Spear",
+        "Level": 510,
+        "Job": 23,
+        "Icon": 31606,
+        "Stack": 1
+      },
+      {
+        "Id": 32652,
+        "Name": "Law's Order Knuckles",
+        "Level": 510,
+        "Job": 21,
+        "Icon": 31194,
+        "Stack": 1
+      },
+      {
+        "Id": 32664,
+        "Name": "Law's Order Samurai Blade",
+        "Level": 510,
+        "Job": 111,
+        "Icon": 36509,
+        "Stack": 1
+      },
+      {
+        "Id": 32656,
+        "Name": "Law's Order Knives",
+        "Level": 510,
+        "Job": 92,
+        "Icon": 33980,
+        "Stack": 1
+      },
+      {
+        "Id": 32655,
+        "Name": "Law's Order Composite Bow",
+        "Level": 510,
+        "Job": 24,
+        "Icon": 32393,
+        "Stack": 1
+      },
+      {
+        "Id": 32658,
+        "Name": "Law's Order Revolver",
+        "Level": 510,
+        "Job": 96,
+        "Icon": 34404,
+        "Stack": 1
+      },
+      {
+        "Id": 32667,
+        "Name": "Law's Order Chakrams",
+        "Level": 510,
+        "Job": 150,
+        "Icon": 36249,
+        "Stack": 1
+      },
+      {
+        "Id": 32660,
+        "Name": "Law's Order Rod",
+        "Level": 510,
+        "Job": 26,
+        "Icon": 33148,
+        "Stack": 1
+      },
+      {
+        "Id": 32661,
+        "Name": "Law's Order Index",
+        "Level": 510,
+        "Job": 28,
+        "Icon": 33213,
+        "Stack": 1
+      },
+      {
+        "Id": 32665,
+        "Name": "Law's Order Rapier",
+        "Level": 510,
+        "Job": 112,
+        "Icon": 36808,
+        "Stack": 1
+      },
+      {
+        "Id": 32659,
+        "Name": "Law's Order Cane",
+        "Level": 510,
+        "Job": 25,
+        "Icon": 32777,
+        "Stack": 1
+      },
+      {
+        "Id": 32662,
+        "Name": "Law's Order Codex",
+        "Level": 510,
+        "Job": 29,
+        "Icon": 33214,
+        "Stack": 1
+      },
+      {
+        "Id": 32663,
+        "Name": "Law's Order Astrometer",
+        "Level": 510,
+        "Job": 99,
+        "Icon": 34952,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Augmented Law's Order Weapons (IL 515)",
+    "Items": [
+      {
+        "Id": 32669,
+        "Name": "Augmented Law's Order Bastard Sword",
+        "Level": 515,
+        "Job": 20,
+        "Icon": 30629,
+        "Stack": 1
+      },
+      {
+        "Id": 32686,
+        "Name": "Augmented Law's Order Kite Shield",
+        "Level": 515,
+        "Job": 20,
+        "Icon": 30219,
+        "Stack": 1
+      },
+      {
+        "Id": 32671,
+        "Name": "Augmented Law's Order Labrys",
+        "Level": 515,
+        "Job": 22,
+        "Icon": 31204,
+        "Stack": 1
+      },
+      {
+        "Id": 32675,
+        "Name": "Augmented Law's Order Zweihander",
+        "Level": 515,
+        "Job": 98,
+        "Icon": 34358,
+        "Stack": 1
+      },
+      {
+        "Id": 32684,
+        "Name": "Augmented Law's Order Manatrigger",
+        "Level": 515,
+        "Job": 149,
+        "Icon": 36050,
+        "Stack": 1
+      },
+      {
+        "Id": 32672,
+        "Name": "Augmented Law's Order Spear",
+        "Level": 515,
+        "Job": 23,
+        "Icon": 31606,
+        "Stack": 1
+      },
+      {
+        "Id": 32670,
+        "Name": "Augmented Law's Order Knuckles",
+        "Level": 515,
+        "Job": 21,
+        "Icon": 31194,
+        "Stack": 1
+      },
+      {
+        "Id": 32682,
+        "Name": "Augmented Law's Order Samurai Blade",
+        "Level": 515,
+        "Job": 111,
+        "Icon": 36509,
+        "Stack": 1
+      },
+      {
+        "Id": 32674,
+        "Name": "Augmented Law's Order Knives",
+        "Level": 515,
+        "Job": 92,
+        "Icon": 33980,
+        "Stack": 1
+      },
+      {
+        "Id": 32673,
+        "Name": "Augmented Law's Order Composite Bow",
+        "Level": 515,
+        "Job": 24,
+        "Icon": 32393,
+        "Stack": 1
+      },
+      {
+        "Id": 32676,
+        "Name": "Augmented Law's Order Revolver",
+        "Level": 515,
+        "Job": 96,
+        "Icon": 34404,
+        "Stack": 1
+      },
+      {
+        "Id": 32685,
+        "Name": "Augmented Law's Order Chakrams",
+        "Level": 515,
+        "Job": 150,
+        "Icon": 36249,
+        "Stack": 1
+      },
+      {
+        "Id": 32678,
+        "Name": "Augmented Law's Order Rod",
+        "Level": 515,
+        "Job": 26,
+        "Icon": 33148,
+        "Stack": 1
+      },
+      {
+        "Id": 32679,
+        "Name": "Augmented Law's Order Index",
+        "Level": 515,
+        "Job": 28,
+        "Icon": 33213,
+        "Stack": 1
+      },
+      {
+        "Id": 32683,
+        "Name": "Augmented Law's Order Rapier",
+        "Level": 515,
+        "Job": 112,
+        "Icon": 36808,
+        "Stack": 1
+      },
+      {
+        "Id": 32677,
+        "Name": "Augmented Law's Order Cane",
+        "Level": 515,
+        "Job": 25,
+        "Icon": 32777,
+        "Stack": 1
+      },
+      {
+        "Id": 32680,
+        "Name": "Augmented Law's Order Codex",
+        "Level": 515,
+        "Job": 29,
+        "Icon": 33214,
+        "Stack": 1
+      },
+      {
+        "Id": 32681,
+        "Name": "Augmented Law's Order Astrometer",
+        "Level": 515,
+        "Job": 99,
+        "Icon": 34952,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Blade's Weapons (IL 535)",
+    "Items": [
+      {
+        "Id": 33462,
+        "Name": "Blade's Honor",
+        "Level": 535,
+        "Job": 20,
+        "Icon": 30633,
+        "Stack": 1
+      },
+      {
+        "Id": 33479,
+        "Name": "Blade's Fortitude",
+        "Level": 535,
+        "Job": 20,
+        "Icon": 30223,
+        "Stack": 1
+      },
+      {
+        "Id": 33464,
+        "Name": "Blade's Valor",
+        "Level": 535,
+        "Job": 22,
+        "Icon": 31208,
+        "Stack": 1
+      },
+      {
+        "Id": 33468,
+        "Name": "Blade's Justice",
+        "Level": 535,
+        "Job": 98,
+        "Icon": 34362,
+        "Stack": 1
+      },
+      {
+        "Id": 33477,
+        "Name": "Blade's Resolve",
+        "Level": 535,
+        "Job": 149,
+        "Icon": 36054,
+        "Stack": 1
+      },
+      {
+        "Id": 33465,
+        "Name": "Blade's Glory",
+        "Level": 535,
+        "Job": 23,
+        "Icon": 31610,
+        "Stack": 1
+      },
+      {
+        "Id": 33463,
+        "Name": "Blade's Serenity",
+        "Level": 535,
+        "Job": 21,
+        "Icon": 31198,
+        "Stack": 1
+      },
+      {
+        "Id": 33475,
+        "Name": "Blade's Fealty",
+        "Level": 535,
+        "Job": 111,
+        "Icon": 36513,
+        "Stack": 1
+      },
+      {
+        "Id": 33467,
+        "Name": "Blade's Subtlety",
+        "Level": 535,
+        "Job": 92,
+        "Icon": 33984,
+        "Stack": 1
+      },
+      {
+        "Id": 33466,
+        "Name": "Blade's Muse",
+        "Level": 535,
+        "Job": 24,
+        "Icon": 32397,
+        "Stack": 1
+      },
+      {
+        "Id": 33469,
+        "Name": "Blade's Ingenuity",
+        "Level": 535,
+        "Job": 96,
+        "Icon": 34408,
+        "Stack": 1
+      },
+      {
+        "Id": 33478,
+        "Name": "Blade's Euphoria",
+        "Level": 535,
+        "Job": 150,
+        "Icon": 36253,
+        "Stack": 1
+      },
+      {
+        "Id": 33471,
+        "Name": "Blade's Fury",
+        "Level": 535,
+        "Job": 26,
+        "Icon": 33152,
+        "Stack": 1
+      },
+      {
+        "Id": 33472,
+        "Name": "Blade's Acumen",
+        "Level": 535,
+        "Job": 28,
+        "Icon": 33222,
+        "Stack": 1
+      },
+      {
+        "Id": 33476,
+        "Name": "Blade's Temperance",
+        "Level": 535,
+        "Job": 112,
+        "Icon": 36812,
+        "Stack": 1
+      },
+      {
+        "Id": 33470,
+        "Name": "Blade's Mercy",
+        "Level": 535,
+        "Job": 25,
+        "Icon": 32781,
+        "Stack": 1
+      },
+      {
+        "Id": 33473,
+        "Name": "Blade's Wisdom",
+        "Level": 535,
+        "Job": 29,
+        "Icon": 33221,
+        "Stack": 1
+      },
+      {
+        "Id": 33474,
+        "Name": "Blade's Providence",
+        "Level": 535,
+        "Job": 99,
+        "Icon": 34956,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Resistance Weapon Table",
+    "Items": [
+      {
+        "Id": 30228,
+        "Name": "Honorbound",
+        "Level": 485,
+        "Job": 20,
+        "Icon": 30620,
+        "Stack": 1
+      },
+      {
+        "Id": 30230,
+        "Name": "Skullrender",
+        "Level": 485,
+        "Job": 22,
+        "Icon": 31593,
+        "Stack": 1
+      },
+      {
+        "Id": 30234,
+        "Name": "Woeborn",
+        "Level": 485,
+        "Job": 98,
+        "Icon": 34352,
+        "Stack": 1
+      },
+      {
+        "Id": 30243,
+        "Name": "Crownsblade",
+        "Level": 485,
+        "Job": 149,
+        "Icon": 36041,
+        "Stack": 1
+      },
+      {
+        "Id": 30231,
+        "Name": "Dreizack",
+        "Level": 485,
+        "Job": 23,
+        "Icon": 31995,
+        "Stack": 1
+      },
+      {
+        "Id": 30229,
+        "Name": "Samsara",
+        "Level": 485,
+        "Job": 21,
+        "Icon": 31186,
+        "Stack": 1
+      },
+      {
+        "Id": 30241,
+        "Name": "Hoshikiri",
+        "Level": 485,
+        "Job": 111,
+        "Icon": 36502,
+        "Stack": 1
+      },
+      {
+        "Id": 30233,
+        "Name": "Honeshirazu",
+        "Level": 485,
+        "Job": 92,
+        "Icon": 33970,
+        "Stack": 1
+      },
+      {
+        "Id": 30232,
+        "Name": "Brilliance",
+        "Level": 485,
+        "Job": 24,
+        "Icon": 32386,
+        "Stack": 1
+      },
+      {
+        "Id": 30235,
+        "Name": "Lawman",
+        "Level": 485,
+        "Job": 96,
+        "Icon": 34468,
+        "Stack": 1
+      },
+      {
+        "Id": 30244,
+        "Name": "Enchufla",
+        "Level": 485,
+        "Job": 150,
+        "Icon": 36244,
+        "Stack": 1
+      },
+      {
+        "Id": 30767,
+        "Name": "Augmented Honorbound",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30620,
+        "Stack": 1
+      },
+      {
+        "Id": 30784,
+        "Name": "Augmented Tenacity",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30209,
+        "Stack": 1
+      },
+      {
+        "Id": 30769,
+        "Name": "Augmented Skullrender",
+        "Level": 500,
+        "Job": 22,
+        "Icon": 31593,
+        "Stack": 1
+      },
+      {
+        "Id": 30773,
+        "Name": "Augmented Woeborn",
+        "Level": 500,
+        "Job": 98,
+        "Icon": 34352,
+        "Stack": 1
+      },
+      {
+        "Id": 30782,
+        "Name": "Augmented Crownsblade",
+        "Level": 500,
+        "Job": 149,
+        "Icon": 36041,
+        "Stack": 1
+      },
+      {
+        "Id": 30770,
+        "Name": "Augmented Dreizack",
+        "Level": 500,
+        "Job": 23,
+        "Icon": 31995,
+        "Stack": 1
+      },
+      {
+        "Id": 30768,
+        "Name": "Augmented Samsara",
+        "Level": 500,
+        "Job": 21,
+        "Icon": 31186,
+        "Stack": 1
+      },
+      {
+        "Id": 30780,
+        "Name": "Augmented Hoshikiri",
+        "Level": 500,
+        "Job": 111,
+        "Icon": 36502,
+        "Stack": 1
+      },
+      {
+        "Id": 30772,
+        "Name": "Augmented Honeshirazu",
+        "Level": 500,
+        "Job": 92,
+        "Icon": 33970,
+        "Stack": 1
+      },
+      {
+        "Id": 30771,
+        "Name": "Augmented Brilliance",
+        "Level": 500,
+        "Job": 24,
+        "Icon": 32386,
+        "Stack": 1
+      },
+      {
+        "Id": 30774,
+        "Name": "Augmented Lawman",
+        "Level": 500,
+        "Job": 96,
+        "Icon": 34468,
+        "Stack": 1
+      },
+      {
+        "Id": 30783,
+        "Name": "Augmented Enchufla",
+        "Level": 500,
+        "Job": 150,
+        "Icon": 36244,
+        "Stack": 1
+      },
+      {
+        "Id": 30785,
+        "Name": "Honorbound Recollection",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30620,
+        "Stack": 1
+      },
+      {
+        "Id": 30802,
+        "Name": "Tenacity Recollection",
+        "Level": 500,
+        "Job": 20,
+        "Icon": 30209,
+        "Stack": 1
+      },
+      {
+        "Id": 30787,
+        "Name": "Skullrender Recollection",
+        "Level": 500,
+        "Job": 22,
+        "Icon": 31593,
+        "Stack": 1
+      },
+      {
+        "Id": 30791,
+        "Name": "Woeborn Recollection",
+        "Level": 500,
+        "Job": 98,
+        "Icon": 34352,
+        "Stack": 1
+      },
+      {
+        "Id": 30800,
+        "Name": "Crownsblade Recollection",
+        "Level": 500,
+        "Job": 149,
+        "Icon": 36041,
+        "Stack": 1
+      },
+      {
+        "Id": 30788,
+        "Name": "Dreizack Recollection",
+        "Level": 500,
+        "Job": 23,
+        "Icon": 31995,
+        "Stack": 1
+      },
+      {
+        "Id": 30786,
+        "Name": "Samsara Recollection",
+        "Level": 500,
+        "Job": 21,
+        "Icon": 31186,
+        "Stack": 1
+      },
+      {
+        "Id": 30798,
+        "Name": "Hoshikiri Recollection",
+        "Level": 500,
+        "Job": 111,
+        "Icon": 36502,
+        "Stack": 1
+      },
+      {
+        "Id": 30790,
+        "Name": "Honeshirazu Recollection",
+        "Level": 500,
+        "Job": 92,
+        "Icon": 33970,
+        "Stack": 1
+      },
+      {
+        "Id": 30789,
+        "Name": "Brilliance Recollection",
+        "Level": 500,
+        "Job": 24,
+        "Icon": 32386,
+        "Stack": 1
+      },
+      {
+        "Id": 30792,
+        "Name": "Lawman Recollection",
+        "Level": 500,
+        "Job": 96,
+        "Icon": 34468,
+        "Stack": 1
+      },
+      {
+        "Id": 30801,
+        "Name": "Enchufla Recollection",
+        "Level": 500,
+        "Job": 150,
+        "Icon": 36244,
+        "Stack": 1
+      },
+      {
+        "Id": 32651,
+        "Name": "Law's Order Bastard Sword",
+        "Level": 510,
+        "Job": 20,
+        "Icon": 30629,
+        "Stack": 1
+      },
+      {
+        "Id": 32668,
+        "Name": "Law's Order Kite Shield",
+        "Level": 510,
+        "Job": 20,
+        "Icon": 30219,
+        "Stack": 1
+      },
+      {
+        "Id": 32653,
+        "Name": "Law's Order Labrys",
+        "Level": 510,
+        "Job": 22,
+        "Icon": 31204,
+        "Stack": 1
+      },
+      {
+        "Id": 32657,
+        "Name": "Law's Order Zweihander",
+        "Level": 510,
+        "Job": 98,
+        "Icon": 34358,
+        "Stack": 1
+      },
+      {
+        "Id": 32666,
+        "Name": "Law's Order Manatrigger",
+        "Level": 510,
+        "Job": 149,
+        "Icon": 36050,
+        "Stack": 1
+      },
+      {
+        "Id": 32654,
+        "Name": "Law's Order Spear",
+        "Level": 510,
+        "Job": 23,
+        "Icon": 31606,
+        "Stack": 1
+      },
+      {
+        "Id": 32652,
+        "Name": "Law's Order Knuckles",
+        "Level": 510,
+        "Job": 21,
+        "Icon": 31194,
+        "Stack": 1
+      },
+      {
+        "Id": 32664,
+        "Name": "Law's Order Samurai Blade",
+        "Level": 510,
+        "Job": 111,
+        "Icon": 36509,
+        "Stack": 1
+      },
+      {
+        "Id": 32656,
+        "Name": "Law's Order Knives",
+        "Level": 510,
+        "Job": 92,
+        "Icon": 33980,
+        "Stack": 1
+      },
+      {
+        "Id": 32655,
+        "Name": "Law's Order Composite Bow",
+        "Level": 510,
+        "Job": 24,
+        "Icon": 32393,
+        "Stack": 1
+      },
+      {
+        "Id": 32658,
+        "Name": "Law's Order Revolver",
+        "Level": 510,
+        "Job": 96,
+        "Icon": 34404,
+        "Stack": 1
+      },
+      {
+        "Id": 32667,
+        "Name": "Law's Order Chakrams",
+        "Level": 510,
+        "Job": 150,
+        "Icon": 36249,
+        "Stack": 1
+      },
+      {
+        "Id": 32669,
+        "Name": "Augmented Law's Order Bastard Sword",
+        "Level": 515,
+        "Job": 20,
+        "Icon": 30629,
+        "Stack": 1
+      },
+      {
+        "Id": 32686,
+        "Name": "Augmented Law's Order Kite Shield",
+        "Level": 515,
+        "Job": 20,
+        "Icon": 30219,
+        "Stack": 1
+      },
+      {
+        "Id": 32671,
+        "Name": "Augmented Law's Order Labrys",
+        "Level": 515,
+        "Job": 22,
+        "Icon": 31204,
+        "Stack": 1
+      },
+      {
+        "Id": 32675,
+        "Name": "Augmented Law's Order Zweihander",
+        "Level": 515,
+        "Job": 98,
+        "Icon": 34358,
+        "Stack": 1
+      },
+      {
+        "Id": 32684,
+        "Name": "Augmented Law's Order Manatrigger",
+        "Level": 515,
+        "Job": 149,
+        "Icon": 36050,
+        "Stack": 1
+      },
+      {
+        "Id": 32672,
+        "Name": "Augmented Law's Order Spear",
+        "Level": 515,
+        "Job": 23,
+        "Icon": 31606,
+        "Stack": 1
+      },
+      {
+        "Id": 32670,
+        "Name": "Augmented Law's Order Knuckles",
+        "Level": 515,
+        "Job": 21,
+        "Icon": 31194,
+        "Stack": 1
+      },
+      {
+        "Id": 32682,
+        "Name": "Augmented Law's Order Samurai Blade",
+        "Level": 515,
+        "Job": 111,
+        "Icon": 36509,
+        "Stack": 1
+      },
+      {
+        "Id": 32674,
+        "Name": "Augmented Law's Order Knives",
+        "Level": 515,
+        "Job": 92,
+        "Icon": 33980,
+        "Stack": 1
+      },
+      {
+        "Id": 32673,
+        "Name": "Augmented Law's Order Composite Bow",
+        "Level": 515,
+        "Job": 24,
+        "Icon": 32393,
+        "Stack": 1
+      },
+      {
+        "Id": 32676,
+        "Name": "Augmented Law's Order Revolver",
+        "Level": 515,
+        "Job": 96,
+        "Icon": 34404,
+        "Stack": 1
+      },
+      {
+        "Id": 32685,
+        "Name": "Augmented Law's Order Chakrams",
+        "Level": 515,
+        "Job": 150,
+        "Icon": 36249,
+        "Stack": 1
+      },
+      {
+        "Id": 33462,
+        "Name": "Blade's Honor",
+        "Level": 535,
+        "Job": 20,
+        "Icon": 30633,
+        "Stack": 1
+      },
+      {
+        "Id": 33479,
+        "Name": "Blade's Fortitude",
+        "Level": 535,
+        "Job": 20,
+        "Icon": 30223,
+        "Stack": 1
+      },
+      {
+        "Id": 33464,
+        "Name": "Blade's Valor",
+        "Level": 535,
+        "Job": 22,
+        "Icon": 31208,
+        "Stack": 1
+      },
+      {
+        "Id": 33468,
+        "Name": "Blade's Justice",
+        "Level": 535,
+        "Job": 98,
+        "Icon": 34362,
+        "Stack": 1
+      },
+      {
+        "Id": 33477,
+        "Name": "Blade's Resolve",
+        "Level": 535,
+        "Job": 149,
+        "Icon": 36054,
+        "Stack": 1
+      },
+      {
+        "Id": 33465,
+        "Name": "Blade's Glory",
+        "Level": 535,
+        "Job": 23,
+        "Icon": 31610,
+        "Stack": 1
+      },
+      {
+        "Id": 33463,
+        "Name": "Blade's Serenity",
+        "Level": 535,
+        "Job": 21,
+        "Icon": 31198,
+        "Stack": 1
+      },
+      {
+        "Id": 33475,
+        "Name": "Blade's Fealty",
+        "Level": 535,
+        "Job": 111,
+        "Icon": 36513,
+        "Stack": 1
+      },
+      {
+        "Id": 33467,
+        "Name": "Blade's Subtlety",
+        "Level": 535,
+        "Job": 92,
+        "Icon": 33984,
+        "Stack": 1
+      },
+      {
+        "Id": 33466,
+        "Name": "Blade's Muse",
+        "Level": 535,
+        "Job": 24,
+        "Icon": 32397,
+        "Stack": 1
+      },
+      {
+        "Id": 33469,
+        "Name": "Blade's Ingenuity",
+        "Level": 535,
+        "Job": 96,
+        "Icon": 34408,
+        "Stack": 1
+      },
+      {
+        "Id": 33478,
+        "Name": "Blade's Euphoria",
+        "Level": 535,
+        "Job": 150,
+        "Icon": 36253,
+        "Stack": 1
+      }
+    ]
+  },
+  {
+    "Heading": "Resistance Weapon Table",
+    "Items": [
+      {
+        "Id": 30237,
+        "Name": "Soulscourge",
+        "Level": 485,
+        "Job": 26,
+        "Icon": 33140,
+        "Stack": 1
+      },
+      {
+        "Id": 30238,
+        "Name": "Espiritus",
+        "Level": 485,
+        "Job": 28,
+        "Icon": 33322,
+        "Stack": 1
+      },
+      {
+        "Id": 30242,
+        "Name": "Talekeeper",
+        "Level": 485,
+        "Job": 112,
+        "Icon": 36801,
+        "Stack": 1
+      },
+      {
+        "Id": 30236,
+        "Name": "Ingrimm",
+        "Level": 485,
+        "Job": 25,
+        "Icon": 32769,
+        "Stack": 1
+      },
+      {
+        "Id": 30239,
+        "Name": "Akademos",
+        "Level": 485,
+        "Job": 29,
+        "Icon": 33321,
+        "Stack": 1
+      },
+      {
+        "Id": 30240,
+        "Name": "Solstice",
+        "Level": 485,
+        "Job": 99,
+        "Icon": 34945,
+        "Stack": 1
+      },
+      {
+        "Id": 30776,
+        "Name": "Augmented Soulscourge",
+        "Level": 500,
+        "Job": 26,
+        "Icon": 33140,
+        "Stack": 1
+      },
+      {
+        "Id": 30777,
+        "Name": "Augmented Espiritus",
+        "Level": 500,
+        "Job": 28,
+        "Icon": 33322,
+        "Stack": 1
+      },
+      {
+        "Id": 30781,
+        "Name": "Augmented Talekeeper",
+        "Level": 500,
+        "Job": 112,
+        "Icon": 36801,
+        "Stack": 1
+      },
+      {
+        "Id": 30775,
+        "Name": "Augmented Ingrimm",
+        "Level": 500,
+        "Job": 25,
+        "Icon": 32769,
+        "Stack": 1
+      },
+      {
+        "Id": 30778,
+        "Name": "Augmented Akademos",
+        "Level": 500,
+        "Job": 29,
+        "Icon": 33321,
+        "Stack": 1
+      },
+      {
+        "Id": 30779,
+        "Name": "Augmented Solstice",
+        "Level": 500,
+        "Job": 99,
+        "Icon": 34945,
+        "Stack": 1
+      },
+      {
+        "Id": 30794,
+        "Name": "Soulscourge Recollection",
+        "Level": 500,
+        "Job": 26,
+        "Icon": 33140,
+        "Stack": 1
+      },
+      {
+        "Id": 30795,
+        "Name": "Espiritus Recollection",
+        "Level": 500,
+        "Job": 28,
+        "Icon": 33322,
+        "Stack": 1
+      },
+      {
+        "Id": 30799,
+        "Name": "Talekeeper Recollection",
+        "Level": 500,
+        "Job": 112,
+        "Icon": 36801,
+        "Stack": 1
+      },
+      {
+        "Id": 30793,
+        "Name": "Ingrimm Recollection",
+        "Level": 500,
+        "Job": 25,
+        "Icon": 32769,
+        "Stack": 1
+      },
+      {
+        "Id": 30796,
+        "Name": "Akademos Recollection",
+        "Level": 500,
+        "Job": 29,
+        "Icon": 33321,
+        "Stack": 1
+      },
+      {
+        "Id": 30797,
+        "Name": "Solstice Recollection",
+        "Level": 500,
+        "Job": 99,
+        "Icon": 34945,
+        "Stack": 1
+      },
+      {
+        "Id": 32660,
+        "Name": "Law's Order Rod",
+        "Level": 510,
+        "Job": 26,
+        "Icon": 33148,
+        "Stack": 1
+      },
+      {
+        "Id": 32661,
+        "Name": "Law's Order Index",
+        "Level": 510,
+        "Job": 28,
+        "Icon": 33213,
+        "Stack": 1
+      },
+      {
+        "Id": 32665,
+        "Name": "Law's Order Rapier",
+        "Level": 510,
+        "Job": 112,
+        "Icon": 36808,
+        "Stack": 1
+      },
+      {
+        "Id": 32659,
+        "Name": "Law's Order Cane",
+        "Level": 510,
+        "Job": 25,
+        "Icon": 32777,
+        "Stack": 1
+      },
+      {
+        "Id": 32662,
+        "Name": "Law's Order Codex",
+        "Level": 510,
+        "Job": 29,
+        "Icon": 33214,
+        "Stack": 1
+      },
+      {
+        "Id": 32663,
+        "Name": "Law's Order Astrometer",
+        "Level": 510,
+        "Job": 99,
+        "Icon": 34952,
+        "Stack": 1
+      },
+      {
+        "Id": 32678,
+        "Name": "Augmented Law's Order Rod",
+        "Level": 515,
+        "Job": 26,
+        "Icon": 33148,
+        "Stack": 1
+      },
+      {
+        "Id": 32679,
+        "Name": "Augmented Law's Order Index",
+        "Level": 515,
+        "Job": 28,
+        "Icon": 33213,
+        "Stack": 1
+      },
+      {
+        "Id": 32683,
+        "Name": "Augmented Law's Order Rapier",
+        "Level": 515,
+        "Job": 112,
+        "Icon": 36808,
+        "Stack": 1
+      },
+      {
+        "Id": 32677,
+        "Name": "Augmented Law's Order Cane",
+        "Level": 515,
+        "Job": 25,
+        "Icon": 32777,
+        "Stack": 1
+      },
+      {
+        "Id": 32680,
+        "Name": "Augmented Law's Order Codex",
+        "Level": 515,
+        "Job": 29,
+        "Icon": 33214,
+        "Stack": 1
+      },
+      {
+        "Id": 32681,
+        "Name": "Augmented Law's Order Astrometer",
+        "Level": 515,
+        "Job": 99,
+        "Icon": 34952,
+        "Stack": 1
+      },
+      {
+        "Id": 33471,
+        "Name": "Blade's Fury",
+        "Level": 535,
+        "Job": 26,
+        "Icon": 33152,
+        "Stack": 1
+      },
+      {
+        "Id": 33472,
+        "Name": "Blade's Acumen",
+        "Level": 535,
+        "Job": 28,
+        "Icon": 33222,
+        "Stack": 1
+      },
+      {
+        "Id": 33476,
+        "Name": "Blade's Temperance",
+        "Level": 535,
+        "Job": 112,
+        "Icon": 36812,
+        "Stack": 1
+      },
+      {
+        "Id": 33470,
+        "Name": "Blade's Mercy",
+        "Level": 535,
+        "Job": 25,
+        "Icon": 32781,
+        "Stack": 1
+      },
+      {
+        "Id": 33473,
+        "Name": "Blade's Wisdom",
+        "Level": 535,
+        "Job": 29,
+        "Icon": 33221,
+        "Stack": 1
+      },
+      {
+        "Id": 33474,
+        "Name": "Blade's Providence",
+        "Level": 535,
+        "Job": 99,
+        "Icon": 34956,
+        "Stack": 1
+      }
+    ]
+  }
+]

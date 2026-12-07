@@ -1,6 +1,6 @@
 # Phase 0 — Research (2026-12-06)
 
-Read the complete supplied specification (original specification retained locally). UI_REFERENCE.png is a design reference, never a data source.
+Read the complete supplied specification (archived in SPEC.md). UI_REFERENCE.png is a design reference, never a data source.
 
 Installed game build: **2026.11.25.0000.0000** (`game/ffxivgame.ver`). Installed stable Dalamud **15.0.4.2**, API **15**, supports that exact game build (`Hooks/15.0.4.2/version.json`). SDK **Dalamud.NET.Sdk/15.0.0**, target **net10.0-windows**, x64, C# 14. Workspace .NET SDK **10.0.402**. System dotnet 9 is unsuitable. Official SamplePlugin checked on 2026-12-06: https://github.com/goatcorp/SamplePlugin . SDK props verified locally, including references and target. Installed DLL compilation is authoritative; old research source is only a discovery aid.
 
