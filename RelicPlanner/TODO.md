@@ -1,4 +1,4 @@
-# TODO / acceptance status — 0.2.2
+# TODO / acceptance status — 0.2.3
 
 ## Implemented and checked offline
 
@@ -13,6 +13,7 @@
 - [x] Simplified daily UI: current weapon, next stage result, buy-now list, queue-wide savings list, and advanced screens under More.
 - [x] Today shows fully affordable purchases, budget blockers, and the next eligible target independently of the advanced plan scope.
 - [x] Six series cards, Now/Later shopping, currency savings after reserves, and retainer pickups with snapshot freshness.
+- [x] Today shows completed/current stages and current-stage required, available, submitted and missing materials.
 
 ## Requires a running game / acceptance remains open
 

@@ -103,9 +103,11 @@ internal sealed class MainWindow : Window
             var weapon = C.Weapon(daily.Target);
             Section(T("Сейчас делаю", "Current weapon"));
             ImGui.TextColored(Gold, weapon.Name + " · " + weapon.Job);
-            ImGui.TextUnformatted(weapon.Series + "  ·  " + T($"Стадия {daily.CurrentStage} из {weapon.Stages.Length}", $"Stage {daily.CurrentStage} of {weapon.Stages.Length}"));
-            if (daily.CurrentReadiness != null) ImGui.ProgressBar((float)daily.CurrentReadiness.Value, new(-1, 18), T($"Ресурсы этапа: {daily.CurrentReadiness:P0}", $"Stage resources: {daily.CurrentReadiness:P0}"));
+            ImGui.TextUnformatted(weapon.Series);
+            DrawStageTimeline(weapon, daily);
             if (ImGui.Button(T("Открыть прогресс", "Open progress"))) { selected = daily.Target; Tab = "progress"; }
+            ImGui.Spacing();
+            DrawStageResources(daily);
             ImGui.Spacing();
             Section(T($"Действия для этапа {daily.NextStage}", $"Actions for stage {daily.NextStage}"));
             DrawStageActions(daily, 4);
@@ -120,8 +122,57 @@ internal sealed class MainWindow : Window
         var completed = C.Weapons.Count(w => P.For(w.Key).Confirmed && P.For(w.Key).Stage == w.Stages.Length);
         ImGui.Text(T($"Poetics: {(P.Balances.ContainsKey("Poetics") ? poetics.ToString("N0") : "?")} / 2 000", $"Poetics: {(P.Balances.ContainsKey("Poetics") ? poetics.ToString("N0") : "?")} / 2,000"));
         ImGui.SameLine(); ImGui.TextDisabled(T($"Коллекция {completed}/{C.Weapons.Length}", $"Collection {completed}/{C.Weapons.Length}"));
-        if (daily?.Preliminary == true) ImGui.TextColored(Gold, T("Остатки неполные, план предварительный.", "Some storage is unknown. This plan is preliminary."));
         if (ImGui.Button(T("Обновить данные", "Refresh data"))) plugin.Refresh();
+    }
+
+    private void DrawStageTimeline(Weapon weapon, DailySummary daily)
+    {
+        var completed = daily.CurrentStage switch { 0 => "—", 1 => "1", _ => $"1–{daily.CurrentStage}" };
+        ImGui.TextUnformatted(T($"Пройдено: {completed}   ·   Сейчас: этап {daily.NextStage} из {weapon.Stages.Length}",
+            $"Completed: {completed}   ·   Current: stage {daily.NextStage} of {weapon.Stages.Length}"));
+        foreach (var stage in weapon.Stages)
+        {
+            if (stage.Number > 1 && ImGui.GetItemRectMax().X + 40 < ImGui.GetWindowPos().X + ImGui.GetWindowWidth()) ImGui.SameLine();
+            var current = stage.Number == daily.NextStage;
+            var color = current ? Gold : stage.Number <= daily.CurrentStage ? Green : new Vector4(.54f, .58f, .64f, 1);
+            ImGui.TextColored(color, current ? $"[{stage.Number}]" : stage.Number.ToString());
+            if (ImGui.IsItemHovered())
+                ImGui.SetTooltip(string.Join(" + ", stage.Items.Select(C.Name)));
+        }
+        var result = weapon.Stages.Single(s => s.Number == daily.NextStage);
+        ImGui.TextWrapped(T("Результат этапа: ", "Stage reward: ") + string.Join(" + ", result.Items.Select(C.Name)));
+    }
+
+    private void DrawStageResources(DailySummary daily)
+    {
+        Section(T($"Ресурсы этапа {daily.NextStage}", $"Resources for stage {daily.NextStage}"));
+        if (daily.Preliminary)
+            ImGui.TextColored(Gold, T("Остатки известны не полностью. Дефицит предварительный.", "Some stock is unknown. Shortages are preliminary."));
+        if (daily.Resources.Length == 0)
+        {
+            ImGui.TextDisabled(T("Для этапа нет учтённых требований по материалам.", "No material requirements are listed for this stage."));
+            return;
+        }
+        var showSubmitted = daily.Resources.Any(r => r.Submitted > 0);
+        if (!ImGui.BeginTable("today-resources", showSubmitted ? 5 : 4, ImGuiTableFlags.RowBg | ImGuiTableFlags.BordersInnerH)) return;
+        ImGui.TableSetupColumn(T("Ресурс", "Resource"), ImGuiTableColumnFlags.WidthStretch, 3f);
+        ImGui.TableSetupColumn(T("Нужно", "Required"), ImGuiTableColumnFlags.WidthStretch, 1f);
+        ImGui.TableSetupColumn(T("Есть", "Available"), ImGuiTableColumnFlags.WidthStretch, 1f);
+        if (showSubmitted) ImGui.TableSetupColumn(T("Сдано", "Submitted"), ImGuiTableColumnFlags.WidthStretch, 1f);
+        ImGui.TableSetupColumn(T("Не хватает", "Missing"), ImGuiTableColumnFlags.WidthStretch, 1.15f);
+        ImGui.TableHeadersRow();
+        foreach (var row in daily.Resources)
+        {
+            ImGui.TableNextRow();
+            Cell(row.IsIngredient ? T("Для обмена · ", "Exchange input · ") + row.Name : row.Name);
+            Cell(row.Required.ToString("N0"));
+            Cell(row.Available.ToString("N0"));
+            if (showSubmitted) Cell(row.Submitted.ToString("N0"));
+            ImGui.TableNextColumn();
+            ImGui.TextColored(row.Missing > 0 ? Gold : Green, row.Missing.ToString("N0"));
+        }
+        ImGui.EndTable();
+        ImGui.TextDisabled(T("«Есть» — доступные остатки после резерва.", "Available counts include stock after reserves."));
     }
 
     private static void Section(string title)

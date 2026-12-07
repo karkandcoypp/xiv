@@ -63,6 +63,9 @@ public sealed class Planner(Catalog catalog)
             var fractions = new List<double>();
             foreach (var stage in weapon.Series == "Anima" ? requirements.Select(r => r.Stage).Distinct() : Enumerable.Range(progress.Stage + 1, weapon.Stages.Length - progress.Stage))
             {
+            // Each pass consumes its own copy of the stage's submitted credit.
+            Dictionary<uint, long>? submittedLeft = progress.Submitted.Count > 0 ? new() : null;
+            Dictionary<uint, long>? drySubmittedLeft = !estimate && submittedLeft != null ? new() : null;
             foreach (var a in catalog.Activities.Where(a => a.Series == weapon.Series && a.Stage == stage))
             {
                 if (a.Once != "" && CompletedOnce(a.Once, a.Series, stage)) continue;
@@ -101,16 +104,28 @@ public sealed class Planner(Catalog catalog)
                 if (weapon.Series == "Resistance" && stage == 1 && profile.FreeResistanceTarget == job) continue;
                 var quantity = req.Quantity;
                 if (weapon.Series == "Anima" && req.Stage == 5) quantity = (Math.Max(0, 180 - progress.Growth - progress.TreatedSand) + 2) / 3;
-                quantity = Math.Max(0, quantity - (req.Once == "" ? progress.Submitted.GetValueOrDefault($"{req.Stage}:{req.Item}") : profile.SharedSubmitted.GetValueOrDefault(sharedKey)));
-                if (quantity == 0) continue;
+                var sharedSubmitted = req.Once == "" ? 0 : Math.Min(quantity, profile.SharedSubmitted.GetValueOrDefault(sharedKey));
                 if (!estimate)
                 {
-                    var dry = Resolve(req.Item, quantity, req.Stage, job, dryPool, dryQuality, dryPrepared, new(), false, null, new(), hqOnly: req.HqOnly);
-                    fractions.Add((double)dry / quantity);
-                    if (req.Once != "") sharedReadiness[sharedKey] = (double)dry / quantity;
+                    var drySubmitted = req.Once == ""
+                        ? TakeSubmitted(progress, stage, req.Item, quantity, drySubmittedLeft)
+                        : sharedSubmitted;
+                    var dryQuantity = quantity - drySubmitted;
+                    if (dryQuantity > 0)
+                    {
+                        var dry = Resolve(req.Item, dryQuantity, stage, job, dryPool, dryQuality, dryPrepared, new(), false, null, new(),
+                            drySubmittedLeft, hqOnly: req.HqOnly);
+                        var fraction = (double)dry / dryQuantity;
+                        fractions.Add(fraction);
+                        if (req.Once != "") sharedReadiness[sharedKey] = fraction;
+                    }
                 }
-                Resolve(req.Item, quantity, req.Stage, job, pool, quality, prepared, budget, allowPurchases,
-                    estimate ? null : rows, new(), hqOnly: req.HqOnly);
+                var submitted = req.Once == ""
+                    ? TakeSubmitted(progress, stage, req.Item, quantity, submittedLeft)
+                    : sharedSubmitted;
+                if (quantity > 0)
+                    Resolve(req.Item, quantity - submitted, stage, job, pool, quality, prepared, budget, allowPurchases,
+                        estimate ? null : rows, new(), submittedLeft, hqOnly: req.HqOnly, submitted: submitted);
             }
             }
             readiness[job] = fractions.Count == 0 ? null : fractions.Average();
@@ -119,10 +134,13 @@ public sealed class Planner(Catalog catalog)
             readiness, warnings.ToArray(), uncertain);
 
         long Resolve(uint item, long quantity, int stage, string job, Dictionary<uint, long> stock,
-            Dictionary<uint, long> hq, Dictionary<uint, long> planned, Dictionary<string, long> funds, bool allowBuy, List<PlanRow>? output, HashSet<uint> path, bool acceptHq = true, bool hqOnly = false)
+            Dictionary<uint, long> hq, Dictionary<uint, long> planned, Dictionary<string, long> funds, bool allowBuy, List<PlanRow>? output, HashSet<uint> path,
+            Dictionary<uint, long>? submittedLeft, bool acceptHq = true, bool hqOnly = false, long submitted = 0)
         {
             cancellation.ThrowIfCancellationRequested();
             if (!path.Add(item)) throw new InvalidDataException("Recipe cycle");
+            var ingredient = path.Count > 1;
+            var label = hqOnly ? catalog.Name(item) + " [HQ]" : !acceptHq ? catalog.Name(item) + " [NQ]" : "";
             var nq = stock.GetValueOrDefault(item) - hq.GetValueOrDefault(item);
             var owned = Math.Min(quantity, hqOnly ? hq.GetValueOrDefault(item) : acceptHq ? stock.GetValueOrDefault(item) : nq);
             stock[item] = stock.GetValueOrDefault(item) - owned;
@@ -131,7 +149,13 @@ public sealed class Planner(Catalog catalog)
             var allocatedPlanned = hqOnly ? 0 : Math.Min(quantity - owned, planned.GetValueOrDefault(item));
             planned[item] = planned.GetValueOrDefault(item) - allocatedPlanned;
             var missing = quantity - owned - allocatedPlanned;
-            if (missing == 0) { output?.Add(new(job, stage, item, quantity, owned, quantity - owned, 0, 0, "", "", 0, "Owned", allocatedPlanned, OwnedHq: ownedHq)); path.Remove(item); return quantity; }
+            if (missing == 0)
+            {
+                output?.Add(new(job, stage, item, quantity, owned, quantity - owned, 0, 0, "", "", 0, "Owned",
+                    allocatedPlanned, label, ownedHq, submitted, ingredient));
+                path.Remove(item);
+                return quantity;
+            }
             var sources = routesByItem.GetValueOrDefault(item, []);
             Source? source = null;
             if (profile.PreferredSources.TryGetValue(item, out var selected)) source = sources.FirstOrDefault(s => s.Key == selected);
@@ -153,10 +177,11 @@ public sealed class Planner(Catalog catalog)
                     var completed = batches;
                     foreach (var input in source.Ingredients)
                     {
-                        var already = profile.For(job).Submitted.GetValueOrDefault($"{stage}:{input.Item}");
-                        var need = Math.Max(0, checked(batches * input.Quantity) - already);
-                        var acquired = Resolve(input.Item, need, stage, job, stock, hq, planned, funds, allowBuy, output, path, source.AcceptHq);
-                        completed = Math.Min(completed, (acquired + Math.Min(already, batches * input.Quantity)) / input.Quantity);
+                        var inputQuantity = checked(batches * input.Quantity);
+                        var already = TakeSubmitted(profile.For(job), stage, input.Item, inputQuantity, submittedLeft);
+                        var acquired = Resolve(input.Item, inputQuantity - already, stage, job, stock, hq, planned, funds,
+                            allowBuy, output, path, submittedLeft, source.AcceptHq, submitted: already);
+                        completed = Math.Min(completed, (acquired + already) / input.Quantity);
                     }
                     if (profile.Unlocks.Contains(source.Unlock)) bought = checked(completed * source.Yield);
                     action = profile.Unlocks.Contains(source.Unlock) ? source.Sequential ? "Complete activity" : "Exchange" : "Unlock exchange";
@@ -176,9 +201,19 @@ public sealed class Planner(Catalog catalog)
             planned[item] = checked(planned.GetValueOrDefault(item) + bought - used);
             output?.Add(new(job, stage, item, quantity, owned, quantity - owned, bought, missing - used,
                 source?.Vendor ?? "FATE / quest / manual", source?.Currency ?? "", cost, action, allocatedPlanned,
-                hqOnly ? catalog.Name(item) + " [HQ]" : "", ownedHq));
+                label, ownedHq, submitted, ingredient));
             path.Remove(item);
             return owned + allocatedPlanned + used;
         }
+    }
+
+    private static long TakeSubmitted(Progress progress, int stage, uint item, long quantity, Dictionary<uint, long>? remaining)
+    {
+        if (remaining == null || quantity == 0) return 0;
+        if (!remaining.TryGetValue(item, out var credit))
+            credit = progress.Submitted.GetValueOrDefault($"{stage}:{item}");
+        var used = Math.Min(quantity, credit);
+        remaining[item] = credit - used;
+        return used;
     }
 }

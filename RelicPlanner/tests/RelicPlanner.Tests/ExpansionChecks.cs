@@ -49,6 +49,36 @@ static class ExpansionChecks
         result = Calc(p);
         check(Need(result,"Protean Crystal") == 1300 && Need(result,"Frosted Protean Crystal") == 31 && Need(result,"Pagos Crystal") == 500, "Eureka Protean/Pagos requirements for full PLD set");
         check(Need(result,"Pyros Crystal") == 650 && Need(result,"Hydatos Crystal") == 350 && Need(result,"Eureka Fragment") == 100, "Eureka Pyros/Hydatos/BA requirements");
+        var pyros = c.Id("Pyros Crystal");
+        foreach (var weapon in c.Weapons.Where(w => w.Series == "Eureka"))
+        {
+            var eureka = Make(weapon.Key);
+            var progress = eureka.For(weapon.Key);
+            progress.Stage = 10;
+            var creditKey = $"11:{pyros}";
+            foreach (var (submitted, credited, missing) in new[] { (0, 0, 550), (25, 25, 525), (325, 325, 225), (550, 550, 0), (600, 550, 0) })
+            {
+                progress.Submitted[creditKey] = submitted;
+                var testPlan = Calc(eureka);
+                var rows = testPlan.Rows.Where(r => r.Stage == 11 && r.Item == pyros).ToArray();
+                var summary = DailySummaryBuilder.Build(c, eureka, testPlan, now)!;
+                var resources = summary.Resources.Where(r => r.Item == pyros).ToArray();
+                check(summary.NextStage == 11 && rows.Length == 2 && resources.Length == 2 &&
+                    resources.Single(r => !r.IsIngredient).Required == 300 &&
+                    resources.Single(r => r.IsIngredient).Required == 250 &&
+                    rows.Sum(r => r.Submitted) == credited && rows.Sum(r => r.Missing) == missing &&
+                    resources.Sum(r => r.Submitted) == credited && resources.Sum(r => r.Missing) == missing &&
+                    resources.All(r => r.Available == 0) && progress.Submitted[creditKey] == submitted,
+                    $"{weapon.Job}: stage 11 uses {submitted} submitted Pyros Crystal only once");
+            }
+        }
+        var eurekaQueue = Make("Eureka:PLD", "Eureka:AST");
+        eurekaQueue.For("Eureka:PLD").Stage = eurekaQueue.For("Eureka:AST").Stage = 10;
+        eurekaQueue.For("Eureka:PLD").Submitted[$"11:{pyros}"] = 25;
+        var eurekaRows = Calc(eurekaQueue).Rows.Where(r => r.Item == pyros).ToArray();
+        check(eurekaRows.Where(r => r.Target == "Eureka:PLD" && r.Stage == 11).Sum(r => r.Submitted) == 25 &&
+            eurekaRows.Where(r => r.Target != "Eureka:PLD" || r.Stage != 11).All(r => r.Submitted == 0),
+            "Eureka submissions are isolated to the confirmed weapon and stage");
         check(Need(result,"Pazuzu's Feather") == 3, "PLD material totals not doubled for sword plus shield");
         p = Make("Zodiac:PLD"); result = Calc(p);
         check(Need(result,"Bombard Core") == 4 && result.Spent["GC"] == 80000 && result.Spent["Gil"] == 400000, "Zodiac Braves actual currency totals");
@@ -178,6 +208,21 @@ static class ExpansionChecks
         p.Containers["retainer:1"] = p.Containers["retainer:1"] with { Uncertain = false };
         p.Manual[relicMaterial] = 6;
         check(DailySummaryBuilder.Build(c, p, Calc(p), now)!.Pickups.Length == 0, "manual stock cannot be assigned to a retainer");
+
+        p = Make("Manderville:AST", "Zodiac:PLD");
+        p.For("Manderville:AST").Stage = 3;
+        p.For("Manderville:AST").Submitted[$"4:{relicMaterial}"] = 1;
+        p.Manual[relicMaterial] = 2;
+        p.Reserved[relicMaterial] = 1;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily is { CurrentStage: 3, NextStage: 4 } &&
+            daily.Resources.Single() is { Required: 3, Available: 1, Submitted: 1, Missing: 1 } &&
+            daily.Resources.Single().Item == relicMaterial && daily.BuyNow.Single().Remaining == 0,
+            "today shows only the current stage with submitted, reserved and planned quantities separated");
+        p.For("Manderville:AST").Submitted[$"4:{relicMaterial}"] = 3;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.Resources.Single() is { Required: 3, Available: 0, Submitted: 3, Missing: 0 } && daily.Now.Length == 0,
+            "fully submitted resources stay visible without becoming purchase actions");
         p = Make("Zodiac:PLD");
         var firewoodStage = Calc(p).Rows.Single(r => r.Item == firewood).Stage;
         p.For("Zodiac:PLD").Stage = firewoodStage - 1;
@@ -188,6 +233,8 @@ static class ExpansionChecks
         daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
         check(daily.Pickups.Single(x => x.Item == firewood) is { Retainer: "Retainer 2", Hq: true, Quantity: 1 },
             "HQ pickup points to the correct retainer even when another holds NQ");
+        check(daily.Resources.Single(r => r.Item == firewood) is { Available: 1, Missing: 0 } resource && resource.Name.EndsWith("[HQ]"),
+            "today keeps quality-specific requirements visible when already covered");
         p.Containers.Remove("retainer:1");
         p.Containers["player"] = new("player", "Player", now, 1, true, true, false, [new(0, firewood, 5, false)]);
         p.Reserved[firewood] = 5;

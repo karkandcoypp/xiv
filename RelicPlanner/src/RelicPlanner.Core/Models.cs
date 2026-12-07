@@ -100,7 +100,7 @@ public static class HistoryAnalytics
 }
 public sealed record PlanRow(string Target, int Stage, uint Item, long Required, long Owned,
     long Missing, long Buy, long Remaining, string Source, string Currency, long Cost, string Action,
-    long AllocatedPlanned = 0, string Label = "", long OwnedHq = 0);
+    long AllocatedPlanned = 0, string Label = "", long OwnedHq = 0, long Submitted = 0, bool IsIngredient = false);
 public enum PlanRowKind { Material, Activity }
 public static class PlanRowExtensions
 {
@@ -115,8 +115,12 @@ public sealed record CurrencyGoal(string Currency, long Required, long? Balance,
     public long? ToSave => Balance is long balance ? Math.Max(0, Required - Math.Max(0, balance - Reserved)) : null;
 }
 public sealed record RetainerPickup(uint Item, string Retainer, long Quantity, bool Hq, string Freshness);
+public sealed record StageResource(uint Item, string Name, long Required, long Available, long Submitted, bool IsIngredient)
+{
+    public long Missing => Required - Available - Submitted;
+}
 public sealed record DailySummary(string Target, int CurrentStage, int NextStage, PlanRow[] Now, PlanRow[] Later,
-    RetainerPickup[] Pickups, CurrencyGoal[] Savings, double? CurrentReadiness, bool Preliminary)
+    RetainerPickup[] Pickups, CurrencyGoal[] Savings, StageResource[] Resources, bool Preliminary)
 {
     public IEnumerable<PlanRow> BuyNow => Now.Where(r => r.IsPurchase());
 }

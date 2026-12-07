@@ -13,6 +13,11 @@ public static class DailySummaryBuilder
         bool IsNext(PlanRow row) => row.Target == target && row.Stage == next;
         static bool NeedsAction(PlanRow row) => row.Buy > 0 || row.Remaining > 0;
         var stageRows = queue.Rows.Where(IsNext).ToArray();
+        var resources = stageRows.Where(r => r.Item != 0 && (r.Required > 0 || r.Submitted > 0))
+            .GroupBy(r => (r.Item, r.Label, r.IsIngredient))
+            .Select(g => new StageResource(g.Key.Item, g.First().DisplayName(catalog),
+                g.Sum(r => r.Required + r.Submitted), g.Sum(r => r.Owned), g.Sum(r => r.Submitted), g.Key.IsIngredient))
+            .OrderBy(r => r.IsIngredient).ThenBy(r => r.Name, StringComparer.OrdinalIgnoreCase).ToArray();
         var savings = new Planner(catalog).EstimateQueueCosts(profile, now, cancellation).Where(entry => entry.Value > 0 && entry.Key != "")
             .Select(entry => new CurrencyGoal(entry.Key, entry.Value,
                 profile.Balances.TryGetValue(entry.Key, out var balance) ? balance : null,
@@ -20,7 +25,7 @@ public static class DailySummaryBuilder
             .OrderBy(g => g.Currency == "Poetics" ? 0 : 1).ThenBy(g => g.Currency, StringComparer.Ordinal).ToArray();
         return new(target, stage, next, stageRows.Where(NeedsAction).ToArray(),
             queue.Rows.Where(r => !IsNext(r) && NeedsAction(r)).ToArray(), Retainers(profile, stageRows, now),
-            savings, Readiness(stageRows), queue.Preliminary);
+            savings, resources, queue.Preliminary);
     }
 
     private static RetainerPickup[] Retainers(Profile profile, PlanRow[] rows, DateTimeOffset now)
@@ -63,10 +68,4 @@ public static class DailySummaryBuilder
         return pickups.ToArray();
     }
 
-    private static double? Readiness(IEnumerable<PlanRow> rows)
-    {
-        var groups = rows.Where(r => r.Required > 0).GroupBy(r => r.Item == 0 ? "activity:" + r.Label : "item:" + r.Item).ToArray();
-        if (groups.Length == 0) return null;
-        return groups.Average(g => Math.Clamp((double)g.Sum(r => r.Owned) / g.Sum(r => r.Required), 0, 1));
-    }
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.3 — current stage on Today
+- Show completed stages, the current stage and its resulting weapon on Today.
+- List current-stage resource requirements, available stock, submitted quantities and shortages. Exchange inputs and item quality are marked separately.
+- Apply submitted material credit once per weapon and stage, including Pyros Crystal shared by the direct cost and the exchange at Eureka stage 11.
+
 ## 0.2.2 — local UI update
 - Today shows affordable purchases and blockers for the first confirmed, unpaused target in the queue.
 - Shopping opens on Now, with a Later view grouped by currency and a collapsible advanced plan.

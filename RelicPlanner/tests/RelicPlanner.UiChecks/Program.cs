@@ -37,6 +37,7 @@ class Program
    if (target == "AST")
    {
     p.For(target).Stage = 2;
+    p.For(target).Submitted[$"3:{c.Id("Fast-drying Carboncoat")}"] = 1;
     p.Containers["retainer:1"] = new("retainer:1", "Retainer 1", now, 1, true, false, false,
         [new(0, c.Id("Unidentifiable Bone"), 10, false)]);
     p.For("DRK").Stage = c.StageCount("DRK");
@@ -47,8 +48,9 @@ class Program
    var plugin=RuntimeHelpers.GetUninitializedObject(pluginType);
    var plan = new Planner(c).Calculate(p, now);
    var daily = DailySummaryBuilder.Build(c, p, plan, now) ?? throw new Exception("Confirmed fixture has no daily plan");
-   if (target == "AST" && (daily.Pickups.Length == 0 || !daily.BuyNow.Any(row => row.Buy > 0) || daily.Later.Length == 0))
-    throw new Exception("Preview fixture must have a pickup, an affordable purchase and later actions");
+   if (target == "AST" && (daily.Pickups.Length == 0 || !daily.BuyNow.Any(row => row.Buy > 0) || daily.Later.Length == 0 ||
+       !daily.Resources.Any(row => row.Submitted > 0) || !daily.Resources.Any(row => row.IsIngredient)))
+    throw new Exception("Preview fixture must cover pickups, purchases, later actions, submissions and exchange inputs");
    Set(plugin,"Catalog",c);Set(plugin,"Profile",p);Set(plugin,"Plan",plan);Set(plugin,"QueuePlan",plan);Set(plugin,"Daily",daily);
    Set(plugin,"ItemLookup",c.Items.ToDictionary(i=>i.Id));Set(plugin,"LocalNames",new Dictionary<uint,string>());Set(plugin,"KnownTotals",new Dictionary<uint,long>());
    var rows=plan.Rows.GroupBy(r=>r.Item).ToArray();var summaryType=assembly.GetType("RelicPlanner.Plugin.MaterialSummary")!;
