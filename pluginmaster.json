@@ -164,7 +164,7 @@
     "Author": "karkandcoypp",
     "Name": "Relic Planner",
     "InternalName": "RelicPlanner",
-    "AssemblyVersion": "0.2.3.0",
+    "AssemblyVersion": "0.2.4.0",
     "Description": "Read-only planner for 95 Zodiac, Anima, Eureka, Resistance, Manderville and Phantom weapon sets. Retainer snapshots, shared prerequisites, manual progress.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -180,8 +180,8 @@
     "Punchline": "All six combat relic series, materials and currency planning",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/karkandcoypp/xiv",
-    "DownloadLinkInstall": "https://github.com/karkandcoypp/xiv/releases/download/rp-v0.2.3/RelicPlanner.zip",
-    "DownloadLinkUpdate": "https://github.com/karkandcoypp/xiv/releases/download/rp-v0.2.3/RelicPlanner.zip",
-    "DownloadLinkTesting": "https://github.com/karkandcoypp/xiv/releases/download/rp-v0.2.3/RelicPlanner.zip"
+    "DownloadLinkInstall": "https://github.com/karkandcoypp/xiv/releases/download/rp-v0.2.4/RelicPlanner.zip",
+    "DownloadLinkUpdate": "https://github.com/karkandcoypp/xiv/releases/download/rp-v0.2.4/RelicPlanner.zip",
+    "DownloadLinkTesting": "https://github.com/karkandcoypp/xiv/releases/download/rp-v0.2.4/RelicPlanner.zip"
   }
 ]
