@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4 — focused relic tracking
+- Pick a relic series and job, confirm the stage, and track one active weapon on the home screen.
+- Show up to three current actions and three future hints. Keep the full stage resource table one click away.
+- Calculate later materials and currency for the active weapon. Save other tracked targets separately in Settings.
+
 ## 0.2.3 — current stage on Today
 - Show completed stages, the current stage and its resulting weapon on Today.
 - List current-stage resource requirements, available stock, submitted quantities and shortages. Exchange inputs and item quality are marked separately.

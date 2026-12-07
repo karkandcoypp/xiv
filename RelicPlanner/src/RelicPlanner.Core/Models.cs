@@ -56,6 +56,7 @@ public sealed class Profile
     public string CatalogVersion { get; set; } = "";
     public Dictionary<string, Progress> Progress { get; set; } = [];
     public List<string> Queue { get; set; } = [];
+    public string ActiveTarget { get; set; } = "";
     public Dictionary<string, Container> Containers { get; set; } = [];
     public Dictionary<uint, long> Manual { get; set; } = [];
     public Dictionary<uint, long> ManualHq { get; set; } = [];
@@ -110,7 +111,7 @@ public static class PlanRowExtensions
 }
 public sealed record Plan(PlanRow[] Rows, Dictionary<string, long> Spent,
     Dictionary<string, long> RemainingBudget, Dictionary<string, double?> Readiness, string[] Warnings, bool Preliminary);
-public sealed record CurrencyGoal(string Currency, long Required, long? Balance, long Reserved)
+public sealed record CurrencyGoal(string Currency, long Required, long? Balance, long Reserved, bool RequiresUnlock = false)
 {
     public long? ToSave => Balance is long balance ? Math.Max(0, Required - Math.Max(0, balance - Reserved)) : null;
 }
@@ -119,8 +120,10 @@ public sealed record StageResource(uint Item, string Name, long Required, long A
 {
     public long Missing => Required - Available - Submitted;
 }
+public sealed record FutureMaterial(uint Item, string Name, int FirstStage, long Needed, long ToKeep);
 public sealed record DailySummary(string Target, int CurrentStage, int NextStage, PlanRow[] Now, PlanRow[] Later,
-    RetainerPickup[] Pickups, CurrencyGoal[] Savings, StageResource[] Resources, bool Preliminary)
+    RetainerPickup[] Pickups, CurrencyGoal[] Savings, StageResource[] Resources, FutureMaterial[] FutureMaterials,
+    CurrencyGoal[] FutureCosts, bool Preliminary)
 {
     public IEnumerable<PlanRow> BuyNow => Now.Where(r => r.IsPurchase());
 }

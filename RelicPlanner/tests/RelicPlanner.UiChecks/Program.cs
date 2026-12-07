@@ -11,7 +11,7 @@ using RelicPlanner.Data;
 class Program
 {
  static readonly BindingFlags Flags = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
- static void Set(object o,string name,object value) => o.GetType().GetField(name,Flags)!.SetValue(o,value);
+ static void Set(object o,string name,object? value) => o.GetType().GetField(name,Flags)!.SetValue(o,value);
  static unsafe void Main()
  {
   var home=Environment.GetEnvironmentVariable("DALAMUD_HOME") ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),"XIVLauncher/addon/Hooks/15.0.4.2");
@@ -27,10 +27,10 @@ class Program
   ImGui.CreateContext();var io=ImGui.GetIO();io.IniFilename=null;io.DisplaySize=new(1920,1080);io.DeltaTime=1f/60;
   io.Fonts.AddFontFromFileTTF("C:/Windows/Fonts/segoeui.ttf",17f,(ImFontConfig*)null,glyphs);
   byte* pixels;int width,height;io.Fonts.GetTexDataAsRGBA32(0,&pixels,&width,&height);io.Fonts.SetTexID(0,new ImTextureID(1));
-  foreach(var target in new[]{"AST","Zodiac:PLD","Eureka:DRK","Resistance:SAM","Manderville:RPR","Phantom:PCT"}) foreach(var ru in new[]{true,false}) foreach(var tab in new[]{"home","collection","collection-detail","collection-queue","shopping","shopping-later","materials","progress","config","debug"}) foreach(var size in new[]{(1920,1080),(2560,1440),(3440,1440),(3840,2160),(640,420)})
+  foreach(var target in new[]{"AST","Zodiac:PLD","Eureka:DRK","Resistance:SAM","Manderville:RPR","Phantom:PCT"}) foreach(var ru in new[]{true,false}) foreach(var tab in new[]{"home","home-setup","home-unconfirmed","home-complete","collection","collection-detail","collection-queue","shopping","shopping-later","materials","progress","config","debug"}) foreach(var size in new[]{(1920,1080),(2560,1440),(3440,1440),(3840,2160),(640,420),(420,360)})
   {
    Console.WriteLine($"UI {target} {ru} {tab} {size}");
-   var p=new Profile{CharacterId=123,Name="OFFLINE UI TEST",Russian=ru,KnownOnly=true};p.Queue.Add(target);p.For(target).Confirmed=true;p.Balances["Poetics"]=1850;
+   var p=new Profile{CharacterId=123,Name="OFFLINE UI TEST",Russian=ru,KnownOnly=true,ActiveTarget=target};p.Queue.Add(target);p.For(target).Confirmed=true;p.Balances["Poetics"]=1850;
    foreach(var w in c.Weapons)p.For(w.Key);foreach(var route in c.Routes)p.Unlocks.Add(route.Unlock);
    foreach (var activity in c.Activities) p.Unlocks.Add(activity.Key);
    var now = DateTimeOffset.UtcNow;
@@ -44,12 +44,19 @@ class Program
     p.For("DRK").Confirmed = true;
     p.Queue.Add("Manderville:AST");
     p.For("Manderville:AST").Confirmed = true;
+    p.Containers["player"] = new("player", "Inventory", now, 1, true, true, false,
+        [new(0, c.Id("Aether Oil"), 2, false)]);
    }
+   var noPlan = tab is "home-setup" or "home-unconfirmed" or "home-complete";
+   if (tab == "home-setup") { p.Queue.Clear(); p.ActiveTarget = ""; }
+   if (tab == "home-unconfirmed") { p.For(target).Stage = 0; p.For(target).Confirmed = false; }
+   if (tab == "home-complete") p.For(target).Stage = c.StageCount(target);
    var plugin=RuntimeHelpers.GetUninitializedObject(pluginType);
    var plan = new Planner(c).Calculate(p, now);
-   var daily = DailySummaryBuilder.Build(c, p, plan, now) ?? throw new Exception("Confirmed fixture has no daily plan");
-   if (target == "AST" && (daily.Pickups.Length == 0 || !daily.BuyNow.Any(row => row.Buy > 0) || daily.Later.Length == 0 ||
-       !daily.Resources.Any(row => row.Submitted > 0) || !daily.Resources.Any(row => row.IsIngredient)))
+   var daily = DailySummaryBuilder.Build(c, p, plan, now);
+   if ((daily == null) != noPlan) throw new Exception("Fixture has an unexpected active plan state");
+   if (target == "AST" && daily != null && (daily.Pickups.Length == 0 || !daily.BuyNow.Any(row => row.Buy > 0) || daily.Later.Length == 0 ||
+       !daily.Resources.Any(row => row.Submitted > 0) || !daily.Resources.Any(row => row.IsIngredient) || !daily.FutureMaterials.Any(row => row.ToKeep > 0)))
     throw new Exception("Preview fixture must cover pickups, purchases, later actions, submissions and exchange inputs");
    Set(plugin,"Catalog",c);Set(plugin,"Profile",p);Set(plugin,"Plan",plan);Set(plugin,"QueuePlan",plan);Set(plugin,"Daily",daily);
    Set(plugin,"ItemLookup",c.Items.ToDictionary(i=>i.Id));Set(plugin,"LocalNames",new Dictionary<uint,string>());Set(plugin,"KnownTotals",new Dictionary<uint,long>());
@@ -61,25 +68,29 @@ class Program
    Set(plugin,"HistorySummaries",Array.Empty<HistorySummary>());
    Set(plugin,"ConfigDirectory",AppContext.BaseDirectory);Set(plugin,"Status","OFFLINE fixture; not a live game test");
    var type=assembly.GetType("RelicPlanner.Plugin.MainWindow")!;var window=Activator.CreateInstance(type,Flags,null,[plugin],null)!;
-   Set(window,"Tab",tab switch { "shopping-later" => "shopping", "collection-detail" or "collection-queue" => "collection", _ => tab });Set(window,"selected",target);
+   Set(window,"Tab",tab switch { "home-setup" or "home-unconfirmed" or "home-complete" => "home", "shopping-later" => "shopping", "collection-detail" or "collection-queue" => "collection", _ => tab });Set(window,"selected",target);
    if (tab == "shopping-later") Set(window, "showLater", true);
    if (tab == "collection-detail") Set(window, "seriesFilter", c.Weapon(target).Series);
    if (tab == "collection-queue") Set(window, "showQueue", true);
+   if (tab == "home-setup") { Set(window, "lastCharacter", p.CharacterId); Set(window, "pickSeries", c.Weapon(target).Series); Set(window, "pickWeapon", target); }
    io.DisplaySize=new(size.Item1,size.Item2);
 
 
 
+   var compact = tab.StartsWith("home", StringComparison.Ordinal) || tab == "config";
+   var windowWidth = Math.Min(size.Item1, compact ? 640 : 1100);
+   var windowHeight = Math.Min(size.Item2, compact ? 560 : 760);
    for(int frame=0;frame<3;frame++)
    {
-    ImGui.NewFrame();ImGui.SetNextWindowPos(Vector2.Zero);ImGui.SetNextWindowSize(new(Math.Min(size.Item1,1100),Math.Min(size.Item2,760)));
+    ImGui.NewFrame();ImGui.SetNextWindowPos(Vector2.Zero);ImGui.SetNextWindowSize(new(windowWidth,windowHeight));
     ImGui.Begin("Offline UI test");type.GetMethod("Draw")!.Invoke(window,null);ImGui.End();ImGui.Render();
     if(ImGui.GetDrawData().TotalVtxCount==0)throw new Exception("Empty UI frame");
    }
-   if(ru && size.Item1==3440 && (target == "AST" || tab == "progress")) Export(target == "AST" ? tab : "progress-" + c.Weapon(target).Series,1100,760);
+   if(ru && size.Item1==3440 && (target == "AST" || tab == "progress")) Export(target == "AST" ? tab : "progress-" + c.Weapon(target).Series,windowWidth,windowHeight);
    cases++;
   }
   ImGui.DestroyContext();
-  Console.WriteLine($"PASS {cases} native ImGui cases, 3 frames each, 6 series × 10 screen states × 2 languages × 5 display/window sizes. Offline smoke tests only; no live game, icon service, interactions or FPS verification.");
+  Console.WriteLine($"PASS {cases} native ImGui cases, 3 frames each, 6 series × 13 screen states × 2 languages × 6 display/window sizes. Offline smoke tests only; no live game, icon service, interactions or FPS verification.");
  }
  static unsafe void Export(string tab,int width,int height)
  {

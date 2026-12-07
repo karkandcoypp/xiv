@@ -42,6 +42,7 @@ public sealed class ProfileStore(string directory, Catalog catalog)
             p.Manual.Concat(p.ManualHq).Concat(p.Reserved).Any(k => !ids.Contains(k.Key) || k.Value < 0 || k.Value > 1_000_000) ||
             p.Balances.Concat(p.CurrencyReserves).Any(k => k.Value < 0 || k.Value > 1_000_000_000) ||
             p.Containers.Values.Any(c => c.Slots.Length > 1000 || c.Slots.Any(s => !ids.Contains(s.Item) || s.Quantity < 0 || s.Quantity > 1_000_000) || c.Slots.Select(s => s.Index).Distinct().Count() != c.Slots.Length)) throw new InvalidDataException("Invalid profile values");
+        if (!p.Queue.Contains(p.ActiveTarget)) p.ActiveTarget = QueueOrder.Active(p, catalog) ?? "";
         if (p.SharedSubmitted.Values.Concat(p.ActivityProgress.Values).Concat(p.ActivityPaid.Values).Any(v => v < 0 || v > 1_000_000) ||
             (p.FreeResistanceTarget != "" && !catalog.Weapons.Any(w => w.Key == p.FreeResistanceTarget && w.Series == "Resistance"))) throw new InvalidDataException("Invalid shared progress");
         p.InventorySeconds = Math.Clamp(p.InventorySeconds, 5, 60); p.StaleHours = Math.Clamp(p.StaleHours, 1, 720);

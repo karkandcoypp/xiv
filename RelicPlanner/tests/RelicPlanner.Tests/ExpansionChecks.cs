@@ -180,6 +180,41 @@ static class ExpansionChecks
         p.For("Manderville:PLD").Confirmed = false;
         check(DailySummaryBuilder.Build(c, p, queued, now) == null, "daily summary requires a confirmed current target");
 
+        p = Make("Phantom:AST", "Manderville:PLD", "Manderville:AST");
+        p.Balances["Poetics"] = 2000;
+        p.CurrencyReserves["Poetics"] = 200;
+        QueueOrder.Activate(p, "Manderville:PLD");
+        var upcoming = Calc(p).Rows.Single(r => r.Target == "Manderville:PLD" && r.Stage == 2).Item;
+        p.Manual[upcoming] = 1;
+        daily = DailySummaryBuilder.Build(c, p, Calc(p), now)!;
+        check(daily.Target == "Manderville:PLD" && daily.BuyNow.Single() is { Cost: 1500, Buy: 3 } &&
+            daily.FutureCosts.Single() is { Currency: "Poetics", Required: 4000, ToSave: 3700 },
+            "focused weapon gets priority and its future currency excludes the current stage and other relics");
+        check(daily.FutureMaterials.Single(r => r.Item == upcoming) is { FirstStage: 2, Needed: 3, ToKeep: 1 } &&
+            daily.FutureMaterials.All(r => r.FirstStage > daily.NextStage),
+            "future hints include allocated stock only for later stages of the focused weapon");
+        var tracked = store.Decode(JsonSerializer.Serialize(p), p.CharacterId);
+        check(tracked.ActiveTarget == "Manderville:PLD" && tracked.Queue.SequenceEqual(p.Queue),
+            "active target and other tracked targets persist together");
+        var newTracker = Make("Manderville:PLD");
+        newTracker.Unlocks.Clear();
+        newTracker.Balances["Poetics"] = 1000;
+        var lockedPlan = Calc(newTracker);
+        var forecast = DailySummaryBuilder.Build(c, newTracker, lockedPlan, now)!;
+        check(lockedPlan.Spent["Poetics"] == 0 && forecast.Now.Single().Action == "Unlock" &&
+            forecast.Savings.Length == 0 &&
+            forecast.FutureCosts.Single() is { Currency: "Poetics", Required: 4500, ToSave: 4500, RequiresUnlock: true },
+            "future prices remain visible before vendor access without recommending a locked purchase now");
+        QueueOrder.Activate(p, "AST");
+        check(!p.For("AST").Confirmed && QueueOrder.Active(p, c) == "AST" &&
+            DailySummaryBuilder.Build(c, p, Calc(p), now) == null,
+            "explicitly selecting a new target waits for stage confirmation without switching to another relic");
+        p.For("AST").Confirmed = true;
+        p.For("AST").Stage = c.StageCount("AST");
+        check(QueueOrder.Active(p, c) == "AST" && DailySummaryBuilder.Build(c, p, Calc(p), now) == null &&
+            QueueOrder.Remove(p, "AST") && p.ActiveTarget == "" && p.For("AST").Stage == c.StageCount("AST"),
+            "completed focus stays selected and removing it keeps recorded progress");
+
         p = Make("AST", "Manderville:AST", "Zodiac:PLD");
         check(QueueOrder.Move(p.Queue, "Manderville:AST", "AST") &&
             p.Queue.SequenceEqual(new[] { "Manderville:AST", "AST", "Zodiac:PLD" }) &&

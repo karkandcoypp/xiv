@@ -9,7 +9,12 @@ public sealed class Planner(Catalog catalog)
     internal Dictionary<string, long> EstimateQueueCosts(Profile profile, DateTimeOffset now, CancellationToken cancellation) =>
         Calculate(profile, now, cancellation, estimate: true).Spent;
 
-    private Plan Calculate(Profile profile, DateTimeOffset now, CancellationToken cancellation, bool estimate)
+    internal void ForecastTargetCosts(Profile profile, DateTimeOffset now, CancellationToken cancellation, string target,
+        int currentStage, Dictionary<(string Currency, bool Later), long> costs, HashSet<(string Currency, bool Later)> locked) =>
+        Calculate(profile, now, cancellation, estimate: true, (target, currentStage, costs, locked));
+
+    private Plan Calculate(Profile profile, DateTimeOffset now, CancellationToken cancellation, bool estimate,
+        (string Target, int Stage, Dictionary<(string Currency, bool Later), long> Costs, HashSet<(string Currency, bool Later)> Locked)? horizon = null)
     {
         if (profile.Manual.Values.Concat(profile.Reserved.Values).Concat(profile.Balances.Values).Concat(profile.CurrencyReserves.Values).Any(v => v < 0)) throw new InvalidDataException("Negative planner input");
         var warnings = new List<string>();
@@ -20,7 +25,9 @@ public sealed class Planner(Catalog catalog)
         if (uncertain) warnings.Add("Unknown/stale storage: recommendations require explicit 'known quantities only'.");
         warnings.Add("Inventory capacity and vendor unlocks require confirmation. Growth uses the upper bound.");
         var scope = estimate ? "Queue" : profile.Scope;
-        var candidates = scope == "Collection" ? profile.Queue.Concat(catalog.Weapons.Select(w => w.Key)).Distinct() : profile.Queue;
+        var prioritized = QueueOrder.Prioritized(profile);
+        var candidates = horizon is { } focus ? new[] { focus.Target } :
+            scope == "Collection" ? prioritized.Concat(catalog.Weapons.Select(w => w.Key)).Distinct() : prioritized;
         var eligible = candidates.Where(j => profile.Progress.TryGetValue(j, out var p) &&
             p.Confirmed && p.Stage < catalog.StageCount(j) && !p.Paused);
         var jobs = (scope switch { "Current" => eligible.Take(1), "Next" => eligible.Skip(1).Take(1), _ => eligible }).ToArray();
@@ -80,7 +87,8 @@ public sealed class Planner(Catalog catalog)
                 var action = "Activity / sequential";
                 if (a.Price > 0 && paid < a.Quantity)
                 {
-                    if (!profile.Unlocks.Contains(a.Key)) action = "Unlock";
+                    var locked = !profile.Unlocks.Contains(a.Key);
+                    if (locked && horizon == null) action = "Unlock";
                     else if (!allowPurchases) action = "Check storage";
                     else if (!budget.ContainsKey(a.Currency)) action = "Unknown balance";
                     else
@@ -88,6 +96,7 @@ public sealed class Planner(Catalog catalog)
                         buy = Math.Min(a.Quantity - paid, budget[a.Currency] / a.Price);
                         cost = checked(buy * a.Price);
                         budget[a.Currency] -= cost;
+                        RecordTargetCost(job, stage, a.Currency, cost, locked);
                         if (buy == 0) action = "No budget";
                     }
                 }
@@ -135,7 +144,7 @@ public sealed class Planner(Catalog catalog)
 
         long Resolve(uint item, long quantity, int stage, string job, Dictionary<uint, long> stock,
             Dictionary<uint, long> hq, Dictionary<uint, long> planned, Dictionary<string, long> funds, bool allowBuy, List<PlanRow>? output, HashSet<uint> path,
-            Dictionary<uint, long>? submittedLeft, bool acceptHq = true, bool hqOnly = false, long submitted = 0)
+            Dictionary<uint, long>? submittedLeft, bool acceptHq = true, bool hqOnly = false, long submitted = 0, bool parentLocked = false)
         {
             cancellation.ThrowIfCancellationRequested();
             if (!path.Add(item)) throw new InvalidDataException("Recipe cycle");
@@ -170,6 +179,8 @@ public sealed class Planner(Catalog catalog)
             var action = source == null ? "Farm / manual" : "Unlock";
             if (source != null)
             {
+                var locked = !profile.Unlocks.Contains(source.Unlock);
+                var accessible = !locked || horizon != null;
                 var batches = checked((missing + source.Yield - 1) / source.Yield);
                 if (source.Ingredients.Length > 0)
                 {
@@ -180,21 +191,22 @@ public sealed class Planner(Catalog catalog)
                         var inputQuantity = checked(batches * input.Quantity);
                         var already = TakeSubmitted(profile.For(job), stage, input.Item, inputQuantity, submittedLeft);
                         var acquired = Resolve(input.Item, inputQuantity - already, stage, job, stock, hq, planned, funds,
-                            allowBuy, output, path, submittedLeft, source.AcceptHq, submitted: already);
+                            allowBuy, output, path, submittedLeft, source.AcceptHq, submitted: already, parentLocked: parentLocked || locked);
                         completed = Math.Min(completed, (acquired + already) / input.Quantity);
                     }
-                    if (profile.Unlocks.Contains(source.Unlock)) bought = checked(completed * source.Yield);
-                    action = profile.Unlocks.Contains(source.Unlock) ? source.Sequential ? "Complete activity" : "Exchange" : "Unlock exchange";
+                    if (accessible) bought = checked(completed * source.Yield);
+                    action = accessible ? source.Sequential ? "Complete activity" : "Exchange" : "Unlock exchange";
                 }
-                else if (allowBuy && profile.Unlocks.Contains(source.Unlock) && source.Price > 0)
+                else if (allowBuy && accessible && source.Price > 0)
                 {
                     var affordable = Math.Min(batches, funds.GetValueOrDefault(source.Currency) / source.Price);
                     bought = checked(affordable * source.Yield); cost = checked(affordable * source.Price);
                     var knownBalance = funds.ContainsKey(source.Currency);
                     if (knownBalance) funds[source.Currency] -= cost;
+                    RecordTargetCost(job, stage, source.Currency, cost, parentLocked || locked);
                     action = affordable > 0 ? source.Sequential ? "Buy sequentially" : "Buy" : knownBalance ? "No budget" : "Unknown balance";
                 }
-                else if (source.Price > 0 && profile.Unlocks.Contains(source.Unlock)) action = "Check storage";
+                else if (source.Price > 0 && accessible) action = "Check storage";
                 else if (source.Price == 0) action = "Farm / manual";
             }
             var used = Math.Min(missing, bought);
@@ -204,6 +216,14 @@ public sealed class Planner(Catalog catalog)
                 label, ownedHq, submitted, ingredient));
             path.Remove(item);
             return owned + allocatedPlanned + used;
+        }
+
+        void RecordTargetCost(string target, int stage, string currency, long cost, bool locked)
+        {
+            if (cost <= 0 || horizon is not { } focus || target != focus.Target) return;
+            var key = (currency, stage > focus.Stage);
+            focus.Costs[key] = checked(focus.Costs.GetValueOrDefault(key) + cost);
+            if (locked) focus.Locked.Add(key);
         }
     }
 

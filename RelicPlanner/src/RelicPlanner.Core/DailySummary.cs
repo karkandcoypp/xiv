@@ -4,11 +4,10 @@ public static class DailySummaryBuilder
 {
     public static DailySummary? Build(Catalog catalog, Profile profile, Plan queue, DateTimeOffset now, CancellationToken cancellation = default)
     {
-        var target = profile.Queue.FirstOrDefault(k => catalog.Weapons.Any(w => w.Key == k) &&
-            profile.Progress.TryGetValue(k, out var progress) && progress.Confirmed &&
-            progress.Stage < catalog.StageCount(k) && !progress.Paused);
-        if (target == null) return null;
-        var stage = profile.Progress[target].Stage;
+        var target = QueueOrder.Active(profile, catalog);
+        if (target == null || !profile.Progress.TryGetValue(target, out var progress) ||
+            !progress.Confirmed || progress.Paused || progress.Stage == catalog.StageCount(target)) return null;
+        var stage = progress.Stage;
         var next = stage + 1;
         bool IsNext(PlanRow row) => row.Target == target && row.Stage == next;
         static bool NeedsAction(PlanRow row) => row.Buy > 0 || row.Remaining > 0;
@@ -18,14 +17,33 @@ public static class DailySummaryBuilder
             .Select(g => new StageResource(g.Key.Item, g.First().DisplayName(catalog),
                 g.Sum(r => r.Required + r.Submitted), g.Sum(r => r.Owned), g.Sum(r => r.Submitted), g.Key.IsIngredient))
             .OrderBy(r => r.IsIngredient).ThenBy(r => r.Name, StringComparer.OrdinalIgnoreCase).ToArray();
-        var savings = new Planner(catalog).EstimateQueueCosts(profile, now, cancellation).Where(entry => entry.Value > 0 && entry.Key != "")
+        var targetCosts = new Dictionary<(string Currency, bool Later), long>();
+        var lockedCosts = new HashSet<(string Currency, bool Later)>();
+        var planner = new Planner(catalog);
+        planner.ForecastTargetCosts(profile, now, cancellation, target, next, targetCosts, lockedCosts);
+        var savings = planner.EstimateQueueCosts(profile, now, cancellation)
+            .Where(entry => entry.Value > 0 && entry.Key != "")
             .Select(entry => new CurrencyGoal(entry.Key, entry.Value,
                 profile.Balances.TryGetValue(entry.Key, out var balance) ? balance : null,
                 profile.CurrencyReserves.GetValueOrDefault(entry.Key)))
             .OrderBy(g => g.Currency == "Poetics" ? 0 : 1).ThenBy(g => g.Currency, StringComparer.Ordinal).ToArray();
+        var futureMaterials = queue.Rows.Where(r => r.Target == target && r.Stage > next && r.Item != 0 && r.Required > 0)
+            .GroupBy(r => (r.Item, r.Label))
+            .Select(g => new FutureMaterial(g.Key.Item, g.First().DisplayName(catalog), g.Min(r => r.Stage),
+                g.Sum(r => r.Required), g.Sum(r => r.Owned)))
+            .OrderByDescending(r => r.ToKeep > 0).ThenBy(r => r.FirstStage).ThenBy(r => r.Name, StringComparer.OrdinalIgnoreCase).ToArray();
+        var futureCosts = targetCosts.Where(entry => entry.Key.Later && entry.Key.Currency != "")
+            .Select(entry =>
+            {
+                var currency = entry.Key.Currency;
+                var currentCost = targetCosts.GetValueOrDefault((currency, false));
+                var balance = profile.Balances.TryGetValue(currency, out var known) ? (long?)Math.Max(0, known - currentCost) : null;
+                return new CurrencyGoal(currency, entry.Value, balance, profile.CurrencyReserves.GetValueOrDefault(currency),
+                    lockedCosts.Contains(entry.Key));
+            }).OrderBy(c => c.Currency == "Poetics" ? 0 : 1).ThenBy(c => c.Currency, StringComparer.Ordinal).ToArray();
         return new(target, stage, next, stageRows.Where(NeedsAction).ToArray(),
             queue.Rows.Where(r => !IsNext(r) && NeedsAction(r)).ToArray(), Retainers(profile, stageRows, now),
-            savings, resources, queue.Preliminary);
+            savings, resources, futureMaterials, futureCosts, queue.Preliminary);
     }
 
     private static RetainerPickup[] Retainers(Profile profile, PlanRow[] rows, DateTimeOffset now)

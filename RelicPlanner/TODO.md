@@ -1,4 +1,4 @@
-# TODO / acceptance status — 0.2.3
+# TODO / acceptance status — 0.2.4
 
 ## Implemented and checked offline
 
@@ -14,6 +14,7 @@
 - [x] Today shows fully affordable purchases, budget blockers, and the next eligible target independently of the advanced plan scope.
 - [x] Six series cards, Now/Later shopping, currency savings after reserves, and retainer pickups with snapshot freshness.
 - [x] Today shows completed/current stages and current-stage required, available, submitted and missing materials.
+- [x] Pick a series and job on the home screen, keep other goals in Settings, and show future costs for the active relic.
 
 ## Requires a running game / acceptance remains open
 

@@ -62,6 +62,31 @@ public static class InventoryState
 }
 public static class QueueOrder
 {
+    public static string? Active(Profile profile, Catalog catalog)
+    {
+        if (profile.Queue.Contains(profile.ActiveTarget)) return profile.ActiveTarget;
+        return profile.Queue.FirstOrDefault(key => profile.Progress.TryGetValue(key, out var progress) &&
+            progress.Confirmed && !progress.Paused && progress.Stage < catalog.StageCount(key)) ?? profile.Queue.FirstOrDefault();
+    }
+
+    public static void Activate(Profile profile, string key)
+    {
+        if (!profile.Queue.Contains(key)) profile.Queue.Add(key);
+        profile.ActiveTarget = key;
+        profile.For(key).Paused = false;
+        profile.Log("Queue", "Active: " + key, job: key);
+    }
+
+    public static bool Remove(Profile profile, string key)
+    {
+        if (!profile.Queue.Remove(key)) return false;
+        if (profile.ActiveTarget == key) profile.ActiveTarget = "";
+        return true;
+    }
+
+    public static IEnumerable<string> Prioritized(Profile profile) => profile.Queue.Contains(profile.ActiveTarget)
+        ? profile.Queue.Prepend(profile.ActiveTarget).Distinct() : profile.Queue;
+
     public static bool Move(List<string> queue, string source, string destination)
     {
         var from = queue.IndexOf(source);
