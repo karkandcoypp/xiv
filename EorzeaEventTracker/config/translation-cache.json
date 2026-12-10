@@ -763,8 +763,74 @@
       "text": "Источник данных недоступен; сохраняются ранее собранные сведения.",
       "provider": "MyMemory",
       "machine": true
+    },
+    "6123363cd8d0de8456152322cc9e1d177448820c84543279f72956ad31191d2f": {
+      "source": "Starlight Celebration 2026 - A Sleigh Ride to Remember",
+      "text": "Праздник Звездного Света 2026 — Незабываемая поездка на санях",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "c4df97a2c0e80a3ab295d6b1bbb5edf88d218580b38775552a096d340b81b694": {
+      "source": "Level 15",
+      "text": "Уровень 15",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "5f4030397c1aba795a2dd95b805dbf8a88790ae24ab33a0780026f49cc0fcc9a": {
+      "source": "Price unknown or exchange is ambiguous: Starlight Sled",
+      "text": "Цена неизвестна или обмен неясен: Сани «Звездный свет»",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "caca819a7142adabd8e2dd2d032b9a2282e3c0f6b9b137cb149ac6595fef43bd": {
+      "source": "Price unknown or exchange is ambiguous: Tabletop Starlight Celebration MMXXV Advertisement",
+      "text": "Цена неизвестна или обмен неясен: настольная реклама «Звездного праздника» MMXXV",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "0b70abbb4c094f0cea6745b2249ccfbec8d156537dbdc99f73843f0632454989": {
+      "source": "Price unknown or exchange is ambiguous: Starlight Celebration MMXXV Advertisement",
+      "text": "Цена неизвестна или обмен неясен: реклама Звездного праздника MMXXV",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "4d22e0ae317c929980804827a3ab0ededd28f04f5b4bedbdb60f933d82bb8408": {
+      "source": "Price unknown or exchange is ambiguous: Starlight Celebration MMXXII Advertisement",
+      "text": "Цена неизвестна или обмен неясен: реклама Звездного праздника MMXXII",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "4694b5148a10cd59e93f83db61eac51c5022c8d522dc3c7313ac8591e23e21c7": {
+      "source": "NPC destination is ambiguous or not mapped: Sleigh Bells Ring",
+      "text": "Место назначения NPC неясно или не отмечено на карте: Звенят колокольчики",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "79e83b73c9104f85e1d7746d1ec33e55b7d7789ffbf645593c67d6f21746ca24": {
+      "source": "NPC destination is ambiguous or not mapped: Starlight Sled",
+      "text": "Пункт назначения NPC неоднозначен или не сопоставлен: Сани «Звездный свет»",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "7321f67e2104a076eb7ed22f6cb8cf69d3c83f707c28e6b7d8f1274c2c37fe8b": {
+      "source": "NPC destination is ambiguous or not mapped: Tabletop Starlight Celebration MMXXV Advertisement",
+      "text": "Место назначения NPC неоднозначно или не сопоставлено: реклама настольной игры «Праздник звездного света MMXXV»",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "85e74bdfa1e7a3928d7bf8ae3f8e0bb305beb1412fec47c301d1215f15a6e4d6": {
+      "source": "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXV Advertisement",
+      "text": "Место назначения НИП неоднозначно или не отмечено на карте: реклама Звездного праздника MMXXV",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "e05aa4daa835e2a9c3177914e04b73a4cfda5a6ad9c63691f6d8c3608ae71959": {
+      "source": "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXII Advertisement",
+      "text": "Пункт назначения НИП неоднозначен или не сопоставлен: реклама Звездного праздника MMXXII",
+      "provider": "MyMemory",
+      "machine": true
     }
   },
   "day": "2026-12-10",
-  "used": 0
+  "used": 753
 }

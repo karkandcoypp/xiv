@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:23:44.277249+00:00",
+  "generatedAt": "2026-12-10T23:12:45.899251+00:00",
   "events": [
     {
       "id": "e9da20a481813c2f",
@@ -269,33 +269,33 @@
           "Blunderville Square": "Площадь Blunderville",
           "Wy — entrance to Blunderville Square": "Wy — entrance to Blunderville Square",
           "To reach MGF Trader in Blunderville Square (X:3.8 Y:3.1), speak with Wy in The Gold Saucer (X:6.1 Y:7.4). The map button points to the entrance, not the merchant inside.": "Чтобы попасть к MGF Trader в Площадь Blunderville (X:3.8 Y:3.1), поговорите с Wy в Золотое блюдце (X:6.1 Y:7.4). Кнопка «Куда идти» ведёт ко входу, а не к торговцу внутри.",
-          "Ballroom Etiquette - Embracing Blunders": "Ballroom Etiquette - Embracing Blunders",
-          "Gentlebean Bottoms": "Gentlebean Bottoms",
           "Blunder-villed Framer's Kit": "Blunder-villed Framer's Kit",
-          "Standard Rationing Manual": "Standard Rationing Manual",
-          "Blunderful Framer's Kit": "Blunderful Framer's Kit",
-          "Wide Spectrum #1 Dye": "Wide Spectrum #1 Dye",
           "Blunderville Crown": "Blunderville Crown",
-          "Gentlebean Parka": "Gentlebean Parka",
-          "Blunderville Hammer": "Blunderville Hammer",
-          "Matte Winner's Crown": "Matte Winner's Crown",
-          "Gentlebean Knit Cap": "Gentlebean Knit Cap",
-          "Blunderville Padded Wall": "Blunderville Padded Wall",
-          "Well-heeled Youth": "Well-heeled Youth",
+          "Lewena": "Lewena",
           "Pegwin": "Pegwin",
-          "Blunderville Donut Bumper": "Blunderville Donut Bumper",
+          "Blunderville Padded Wall": "Blunderville Padded Wall",
           "Blunderville Rainbow": "Blunderville Rainbow",
+          "Well-heeled Youth": "Well-heeled Youth",
+          "Rhiyes Identification Key": "Rhiyes Identification Key",
+          "Gentlebean Bottoms": "Gentlebean Bottoms",
+          "Gentlebean Parka": "Gentlebean Parka",
+          "Glossy Winner's Crown": "Glossy Winner's Crown",
+          "Blunderville Hammer": "Blunderville Hammer",
+          "Wide Spectrum #1 Dye": "Wide Spectrum #1 Dye",
+          "Standard Rationing Manual": "Standard Rationing Manual",
           "Blunderville Flag": "Blunderville Flag",
-          "Gold Saucer Aetheryte Ticket": "Gold Saucer Aetheryte Ticket",
+          "Gentlebean Shoes": "Gentlebean Shoes",
+          "Gentlebean Knit Cap": "Gentlebean Knit Cap",
           "Everybody Falls (Fall Guys Theme) Orchestrion Roll": "Everybody Falls (Fall Guys Theme) Orchestrion Roll",
           "Just Crowning Around": "Just Crowning Around",
-          "Rhiyes Identification Key": "Rhiyes Identification Key",
           "It Could Happen to You": "It Could Happen to You",
-          "Lewena": "Lewena",
-          "Glossy Winner's Crown": "Glossy Winner's Crown",
+          "Gold Saucer Aetheryte Ticket": "Gold Saucer Aetheryte Ticket",
+          "Pink Bean": "Pink Bean",
+          "Blunderful Framer's Kit": "Blunderful Framer's Kit",
           "Blunderous Framer's Kit": "Blunderous Framer's Kit",
-          "Gentlebean Shoes": "Gentlebean Shoes",
-          "Pink Bean": "Pink Bean"
+          "Ballroom Etiquette - Embracing Blunders": "Ballroom Etiquette - Embracing Blunders",
+          "Blunderville Donut Bumper": "Blunderville Donut Bumper",
+          "Matte Winner's Crown": "Matte Winner's Crown"
         }
       },
       "locations": [
@@ -359,8 +359,8 @@
       },
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-12-10T03:23:44.406105+00:00",
-        "lastVerifiedAt": "2026-12-10T03:23:44.406105+00:00",
+        "checkedAt": "2026-12-10T23:12:46.036730+00:00",
+        "lastVerifiedAt": "2026-12-10T23:12:46.036730+00:00",
         "fingerprint": "8582aba2346a4cf984f00ad37f9f928a6d65a0cbd765998dbe529687ac0c704e",
         "checks": 133,
         "issues": []
@@ -490,16 +490,16 @@
           "Ul'dah - Steps of Nald": "Уль’да — Ступени Нальда",
           "MGF Trader": "Торговец MGF",
           "Blunderville Square": "Площадь Blunderville",
-          "Grim and Grisly Games": "Grim and Grisly Games",
           "Grisly Bear Suit": "Grisly Bear Suit",
-          "Pattin": "Pattin",
-          "Smiling Wakeshroom": "Smiling Wakeshroom",
-          "Grisly Bear Head": "Grisly Bear Head",
+          "We Scare Bears": "We Scare Bears",
           "Wakesoul Buggy": "Wakesoul Buggy",
+          "Grisly Bear Head": "Grisly Bear Head",
           "All Saints' Wake MMXVI Advertisement": "All Saints' Wake MMXVI Advertisement",
           "Tabletop All Saints' Wake MMXXV Advertisement": "Tabletop All Saints' Wake MMXXV Advertisement",
-          "We Scare Bears": "We Scare Bears",
+          "Pattin": "Pattin",
           "All Saints' Wake MMXXV Advertisement": "All Saints' Wake MMXXV Advertisement",
+          "Grim and Grisly Games": "Grim and Grisly Games",
+          "Smiling Wakeshroom": "Smiling Wakeshroom",
           "Staring Wakeshroom": "Staring Wakeshroom"
         }
       },
@@ -547,7 +547,7 @@
       },
       "validation": {
         "status": "partial",
-        "checkedAt": "2026-12-10T03:23:44.406105+00:00",
+        "checkedAt": "2026-12-10T23:12:46.036730+00:00",
         "lastVerifiedAt": null,
         "fingerprint": "d853871f65f5427c265baf25f76296d96f6a3a0c02acda17b286b81a60ca4e30",
         "checks": 56,
@@ -859,28 +859,28 @@
       "translations": {
         "ru": {
           "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.": "Автоматически собранные сведения могут быть неполными. Основная цель не определяется автоматически; точки NPC добавляются только при точной связи в игровых данных.",
-          "Metian Vest": "Metian Vest",
-          "Metian Chausses": "Metian Chausses",
-          "Land of Eikons Orchestrion Roll": "Land of Eikons Orchestrion Roll",
-          "Tonitrua ex Machina Orchestrion Roll": "Tonitrua ex Machina Orchestrion Roll",
-          "Forevermore - The Grand Duchy of Rosaria Orchestrion Roll": "Forevermore - The Grand Duchy of Rosaria Orchestrion Roll",
-          "Torgal Pup": "Torgal Pup",
-          "To Sail Forbidden Seas Orchestrion Roll": "To Sail Forbidden Seas Orchestrion Roll",
-          "Find the Flame Orchestrion Roll": "Find the Flame Orchestrion Roll",
-          "Metian Gauntlets": "Metian Gauntlets",
-          "neophyte adventurer": "neophyte adventurer",
-          "Clive Rosfield Card": "Clive Rosfield Card",
-          "Away (Refrain) Orchestrion Roll": "Away (Refrain) Orchestrion Roll",
-          "Who I Really Am Orchestrion Roll": "Who I Really Am Orchestrion Roll",
-          "Torgal Whistle": "Torgal Whistle",
-          "Metian Sollerets": "Metian Sollerets",
-          "Before the Storm - Caer Norvent Orchestrion Roll": "Before the Storm - Caer Norvent Orchestrion Roll",
-          "Pain to Recall": "Pain to Recall",
-          "Idylls of the Empire Orchestrion Roll": "Idylls of the Empire Orchestrion Roll",
-          "The Path Infernal": "The Path Infernal",
-          "Gold Saucer attendant": "Gold Saucer attendant",
           "A Land on Fire": "A Land on Fire",
+          "Clive Rosfield Card": "Clive Rosfield Card",
+          "Land of Eikons Orchestrion Roll": "Land of Eikons Orchestrion Roll",
+          "Find the Flame Orchestrion Roll": "Find the Flame Orchestrion Roll",
+          "Torgal Pup": "Torgal Pup",
+          "Idylls of the Empire Orchestrion Roll": "Idylls of the Empire Orchestrion Roll",
+          "Tonitrua ex Machina Orchestrion Roll": "Tonitrua ex Machina Orchestrion Roll",
+          "Metian Gauntlets": "Metian Gauntlets",
+          "Away (Refrain) Orchestrion Roll": "Away (Refrain) Orchestrion Roll",
+          "Metian Sollerets": "Metian Sollerets",
+          "neophyte adventurer": "neophyte adventurer",
+          "Forevermore - The Grand Duchy of Rosaria Orchestrion Roll": "Forevermore - The Grand Duchy of Rosaria Orchestrion Roll",
+          "The Path Infernal": "The Path Infernal",
+          "Metian Chausses": "Metian Chausses",
           "The State of the Realm Orchestrion Roll": "The State of the Realm Orchestrion Roll",
+          "Who I Really Am Orchestrion Roll": "Who I Really Am Orchestrion Roll",
+          "Gold Saucer attendant": "Gold Saucer attendant",
+          "Torgal Whistle": "Torgal Whistle",
+          "To Sail Forbidden Seas Orchestrion Roll": "To Sail Forbidden Seas Orchestrion Roll",
+          "Before the Storm - Caer Norvent Orchestrion Roll": "Before the Storm - Caer Norvent Orchestrion Roll",
+          "Metian Vest": "Metian Vest",
+          "Pain to Recall": "Pain to Recall",
           "Clive": "Clive",
           "FINAL FANTASY XIV x FINAL FANTASY XVI Crossover Event Returns!": "Возвращается кроссовер FINAL FANTASY XIV x FINAL FANTASY XVI!",
           "MGP": "МГ",
@@ -913,7 +913,7 @@
       },
       "validation": {
         "status": "partial",
-        "checkedAt": "2026-12-10T03:23:44.406105+00:00",
+        "checkedAt": "2026-12-10T23:12:46.036730+00:00",
         "lastVerifiedAt": null,
         "fingerprint": "3a865840eb456c53efad6f84d35a47b555ed5338f43876fa712632dc68cf2f01",
         "checks": 67,
@@ -933,6 +933,185 @@
           "Merchant/price relationship is not fully supported or known: To Sail Forbidden Seas Orchestrion Roll",
           "Merchant/price relationship is not fully supported or known: Find the Flame Orchestrion Roll",
           "Merchant/price relationship is not fully supported or known: Land of Eikons Orchestrion Roll"
+        ]
+      }
+    },
+    {
+      "id": "a971dcdea5f5a02e",
+      "title": "Starlight Celebration 2026 - A Sleigh Ride to Remember",
+      "url": "https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td",
+      "startsAt": "2026-12-17T08:00:00Z",
+      "endsAt": "2026-12-31T14:59:00Z",
+      "description": "",
+      "requirements": [
+        "Level 15"
+      ],
+      "steps": [],
+      "rewards": [
+        "Starlight Sleigh Bell",
+        "Starlight Sled",
+        "Tabletop Starlight Celebration MMXXV Advertisement",
+        "Starlight Celebration MMXXV Advertisement",
+        "Starlight Celebration MMXXII Advertisement"
+      ],
+      "verified": false,
+      "notes": [
+        "Dates extracted automatically from official site.",
+        "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.",
+        "Price unknown or exchange is ambiguous: Starlight Sled",
+        "Price unknown or exchange is ambiguous: Tabletop Starlight Celebration MMXXV Advertisement",
+        "Price unknown or exchange is ambiguous: Starlight Celebration MMXXV Advertisement",
+        "Price unknown or exchange is ambiguous: Starlight Celebration MMXXII Advertisement",
+        "NPC destination is ambiguous or not mapped: Sleigh Bells Ring",
+        "NPC destination is ambiguous or not mapped: Starlight Sled",
+        "NPC destination is ambiguous or not mapped: Tabletop Starlight Celebration MMXXV Advertisement",
+        "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXV Advertisement",
+        "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXII Advertisement",
+        "Russian text includes automatic translation by MyMemory; original English reward names are retained in tooltips."
+      ],
+      "imageUrl": "https://lds-img.finalfantasyxiv.com/h/M/L0OykbqaitgShJ2R4z6V7BF5Wo.jpg",
+      "tracking": {
+        "eventId": "a971dcdea5f5a02e",
+        "quests": [
+          {
+            "id": 71000,
+            "name": "Dashing through the Starlight",
+            "icon": 101476,
+            "locationId": "npc-1058430-map-3"
+          },
+          {
+            "id": 71001,
+            "name": "Sleigh Bells Ring",
+            "icon": 101477
+          }
+        ],
+        "rewards": [
+          {
+            "id": 52640,
+            "name": "Starlight Sleigh Bell",
+            "icon": 26104,
+            "price": 0,
+            "earnedByQuest": 71001
+          },
+          {
+            "id": 51295,
+            "name": "Starlight Sled",
+            "icon": 53745,
+            "price": 0
+          },
+          {
+            "id": 51306,
+            "name": "Tabletop Starlight Celebration MMXXV Advertisement",
+            "icon": 53567,
+            "price": 0
+          },
+          {
+            "id": 51305,
+            "name": "Starlight Celebration MMXXV Advertisement",
+            "icon": 51948,
+            "price": 0
+          },
+          {
+            "id": 51307,
+            "name": "Starlight Celebration MMXXII Advertisement",
+            "icon": 51947,
+            "price": 0
+          }
+        ]
+      },
+      "locations": [
+        {
+          "id": "npc-1058430-map-3",
+          "npc": "Amh Garanjy",
+          "zone": "Old Gridania",
+          "territoryId": 133,
+          "mapId": 3,
+          "x": 10.248,
+          "y": 9.457
+        }
+      ],
+      "automation": {
+        "status": "partial",
+        "sources": [
+          "https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td",
+          "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/2cc9b7e95e8/",
+          "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/10295f0d4fd/",
+          "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/88f552e7a26/",
+          "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/23ccc5853aa/",
+          "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/3e3de50b1fd/"
+        ],
+        "gameVersion": "a6763f1ad063eb10",
+        "schema": "exdschema@2:rev:e773c41a90aed788cf4c1c48469fa85618ef01fb",
+        "issues": [
+          "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.",
+          "Price unknown or exchange is ambiguous: Starlight Sled",
+          "Price unknown or exchange is ambiguous: Tabletop Starlight Celebration MMXXV Advertisement",
+          "Price unknown or exchange is ambiguous: Starlight Celebration MMXXV Advertisement",
+          "Price unknown or exchange is ambiguous: Starlight Celebration MMXXII Advertisement",
+          "NPC destination is ambiguous or not mapped: Sleigh Bells Ring",
+          "NPC destination is ambiguous or not mapped: Starlight Sled",
+          "NPC destination is ambiguous or not mapped: Tabletop Starlight Celebration MMXXV Advertisement",
+          "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXV Advertisement",
+          "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXII Advertisement"
+        ],
+        "npc": {
+          "mapped": 1,
+          "locations": 1,
+          "issues": [
+            "NPC destination is ambiguous or not mapped: Sleigh Bells Ring",
+            "NPC destination is ambiguous or not mapped: Starlight Sled",
+            "NPC destination is ambiguous or not mapped: Tabletop Starlight Celebration MMXXV Advertisement",
+            "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXV Advertisement",
+            "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXII Advertisement"
+          ]
+        },
+        "russian": {
+          "status": "complete",
+          "translated": 13,
+          "pending": 0,
+          "provider": "MyMemory + reviewed glossary"
+        }
+      },
+      "translations": {
+        "ru": {
+          "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.": "Автоматически собранные сведения могут быть неполными. Основная цель не определяется автоматически; точки NPC добавляются только при точной связи в игровых данных.",
+          "Starlight Sled": "Starlight Sled",
+          "Sleigh Bells Ring": "Sleigh Bells Ring",
+          "Dashing through the Starlight": "Dashing through the Starlight",
+          "Starlight Sleigh Bell": "Starlight Sleigh Bell",
+          "Starlight Celebration MMXXII Advertisement": "Starlight Celebration MMXXII Advertisement",
+          "Amh Garanjy": "Amh Garanjy",
+          "Starlight Celebration MMXXV Advertisement": "Starlight Celebration MMXXV Advertisement",
+          "Tabletop Starlight Celebration MMXXV Advertisement": "Tabletop Starlight Celebration MMXXV Advertisement",
+          "Starlight Celebration 2026 - A Sleigh Ride to Remember": "Праздник Звездного Света 2026 — Незабываемая поездка на санях",
+          "Old Gridania": "Старая Гридания",
+          "Level 15": "Уровень 15",
+          "Dates extracted automatically from official site.": "Даты, автоматически извлекаемые с официального сайта.",
+          "Price unknown or exchange is ambiguous: Starlight Sled": "Цена неизвестна или обмен неясен: Сани «Звездный свет»",
+          "Price unknown or exchange is ambiguous: Tabletop Starlight Celebration MMXXV Advertisement": "Цена неизвестна или обмен неясен: настольная реклама «Звездного праздника» MMXXV",
+          "Price unknown or exchange is ambiguous: Starlight Celebration MMXXV Advertisement": "Цена неизвестна или обмен неясен: реклама Звездного праздника MMXXV",
+          "Price unknown or exchange is ambiguous: Starlight Celebration MMXXII Advertisement": "Цена неизвестна или обмен неясен: реклама Звездного праздника MMXXII",
+          "NPC destination is ambiguous or not mapped: Sleigh Bells Ring": "Место назначения NPC неясно или не отмечено на карте: Звенят колокольчики",
+          "NPC destination is ambiguous or not mapped: Starlight Sled": "Пункт назначения NPC неоднозначен или не сопоставлен: Сани «Звездный свет»",
+          "NPC destination is ambiguous or not mapped: Tabletop Starlight Celebration MMXXV Advertisement": "Место назначения NPC неоднозначно или не сопоставлено: реклама настольной игры «Праздник звездного света MMXXV»",
+          "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXV Advertisement": "Место назначения НИП неоднозначно или не отмечено на карте: реклама Звездного праздника MMXXV",
+          "NPC destination is ambiguous or not mapped: Starlight Celebration MMXXII Advertisement": "Пункт назначения НИП неоднозначен или не сопоставлен: реклама Звездного праздника MMXXII",
+          "Russian text includes automatic translation by MyMemory; original English reward names are retained in tooltips.": "Русский текст включает машинный перевод MyMemory; исходные английские названия наград сохранены во всплывающих подсказках."
+        }
+      },
+      "validation": {
+        "status": "partial",
+        "checkedAt": "2026-12-10T23:12:46.036730+00:00",
+        "lastVerifiedAt": null,
+        "fingerprint": "b6157ee7113dea0eb59206105581c2cdcf6e13f840aa09b07a34070478b0db8b",
+        "checks": 12,
+        "issues": [
+          "Quest NPC location is missing: Sleigh Bells Ring",
+          "Quest reward destination is missing: Starlight Sleigh Bell",
+          "Reward merchant is missing: Starlight Sled",
+          "Reward merchant is missing: Tabletop Starlight Celebration MMXXV Advertisement",
+          "Reward merchant is missing: Starlight Celebration MMXXV Advertisement",
+          "Reward merchant is missing: Starlight Celebration MMXXII Advertisement"
         ]
       }
     }
