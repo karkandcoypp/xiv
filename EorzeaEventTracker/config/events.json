@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:33:25.164715+00:00",
+  "generatedAt": "2026-12-25T18:52:22.779021+00:00",
   "events": [
     {
       "id": "e9da20a481813c2f",
@@ -269,33 +269,33 @@
           "Blunderville Square": "Площадь Blunderville",
           "Wy — entrance to Blunderville Square": "Wy — entrance to Blunderville Square",
           "To reach MGF Trader in Blunderville Square (X:3.8 Y:3.1), speak with Wy in The Gold Saucer (X:6.1 Y:7.4). The map button points to the entrance, not the merchant inside.": "Чтобы попасть к MGF Trader в Площадь Blunderville (X:3.8 Y:3.1), поговорите с Wy в Золотое блюдце (X:6.1 Y:7.4). Кнопка «Куда идти» ведёт ко входу, а не к торговцу внутри.",
-          "Pegwin": "Pegwin",
-          "Blunderous Framer's Kit": "Blunderous Framer's Kit",
-          "Gentlebean Shoes": "Gentlebean Shoes",
           "Glossy Winner's Crown": "Glossy Winner's Crown",
-          "Blunderville Donut Bumper": "Blunderville Donut Bumper",
+          "Blunderous Framer's Kit": "Blunderous Framer's Kit",
           "Blunderville Padded Wall": "Blunderville Padded Wall",
           "Gold Saucer Aetheryte Ticket": "Gold Saucer Aetheryte Ticket",
           "Gentlebean Parka": "Gentlebean Parka",
-          "Just Crowning Around": "Just Crowning Around",
-          "Rhiyes Identification Key": "Rhiyes Identification Key",
+          "Pegwin": "Pegwin",
+          "Blunderville Rainbow": "Blunderville Rainbow",
           "Blunderville Hammer": "Blunderville Hammer",
           "Blunderville Crown": "Blunderville Crown",
-          "It Could Happen to You": "It Could Happen to You",
-          "Wide Spectrum #1 Dye": "Wide Spectrum #1 Dye",
-          "Pink Bean": "Pink Bean",
-          "Blunderful Framer's Kit": "Blunderful Framer's Kit",
-          "Everybody Falls (Fall Guys Theme) Orchestrion Roll": "Everybody Falls (Fall Guys Theme) Orchestrion Roll",
-          "Ballroom Etiquette - Embracing Blunders": "Ballroom Etiquette - Embracing Blunders",
-          "Standard Rationing Manual": "Standard Rationing Manual",
-          "Well-heeled Youth": "Well-heeled Youth",
-          "Gentlebean Bottoms": "Gentlebean Bottoms",
+          "Rhiyes Identification Key": "Rhiyes Identification Key",
           "Blunderville Flag": "Blunderville Flag",
-          "Blunder-villed Framer's Kit": "Blunder-villed Framer's Kit",
+          "Blunderful Framer's Kit": "Blunderful Framer's Kit",
+          "Blunderville Donut Bumper": "Blunderville Donut Bumper",
+          "Pink Bean": "Pink Bean",
+          "Well-heeled Youth": "Well-heeled Youth",
           "Matte Winner's Crown": "Matte Winner's Crown",
-          "Blunderville Rainbow": "Blunderville Rainbow",
+          "Wide Spectrum #1 Dye": "Wide Spectrum #1 Dye",
+          "Everybody Falls (Fall Guys Theme) Orchestrion Roll": "Everybody Falls (Fall Guys Theme) Orchestrion Roll",
+          "Gentlebean Bottoms": "Gentlebean Bottoms",
+          "Standard Rationing Manual": "Standard Rationing Manual",
+          "Just Crowning Around": "Just Crowning Around",
+          "Lewena": "Lewena",
+          "Gentlebean Shoes": "Gentlebean Shoes",
+          "Blunder-villed Framer's Kit": "Blunder-villed Framer's Kit",
+          "It Could Happen to You": "It Could Happen to You",
           "Gentlebean Knit Cap": "Gentlebean Knit Cap",
-          "Lewena": "Lewena"
+          "Ballroom Etiquette - Embracing Blunders": "Ballroom Etiquette - Embracing Blunders"
         }
       },
       "locations": [
@@ -359,8 +359,8 @@
       },
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-12-25T06:33:25.335435+00:00",
-        "lastVerifiedAt": "2026-12-25T06:33:25.335435+00:00",
+        "checkedAt": "2026-12-25T18:52:22.906124+00:00",
+        "lastVerifiedAt": "2026-12-25T18:52:22.906124+00:00",
         "fingerprint": "8582aba2346a4cf984f00ad37f9f928a6d65a0cbd765998dbe529687ac0c704e",
         "checks": 133,
         "issues": []
@@ -491,16 +491,16 @@
           "MGF Trader": "Торговец MGF",
           "Blunderville Square": "Площадь Blunderville",
           "Tabletop All Saints' Wake MMXXV Advertisement": "Tabletop All Saints' Wake MMXXV Advertisement",
-          "All Saints' Wake MMXVI Advertisement": "All Saints' Wake MMXVI Advertisement",
-          "Grisly Bear Suit": "Grisly Bear Suit",
-          "All Saints' Wake MMXXV Advertisement": "All Saints' Wake MMXXV Advertisement",
           "Smiling Wakeshroom": "Smiling Wakeshroom",
-          "Staring Wakeshroom": "Staring Wakeshroom",
           "We Scare Bears": "We Scare Bears",
-          "Grim and Grisly Games": "Grim and Grisly Games",
-          "Wakesoul Buggy": "Wakesoul Buggy",
+          "Staring Wakeshroom": "Staring Wakeshroom",
           "Grisly Bear Head": "Grisly Bear Head",
-          "Pattin": "Pattin"
+          "Grisly Bear Suit": "Grisly Bear Suit",
+          "All Saints' Wake MMXVI Advertisement": "All Saints' Wake MMXVI Advertisement",
+          "Wakesoul Buggy": "Wakesoul Buggy",
+          "All Saints' Wake MMXXV Advertisement": "All Saints' Wake MMXXV Advertisement",
+          "Pattin": "Pattin",
+          "Grim and Grisly Games": "Grim and Grisly Games"
         }
       },
       "locations": [
@@ -547,7 +547,7 @@
       },
       "validation": {
         "status": "partial",
-        "checkedAt": "2026-12-25T06:33:25.335435+00:00",
+        "checkedAt": "2026-12-25T18:52:22.906124+00:00",
         "lastVerifiedAt": null,
         "fingerprint": "d853871f65f5427c265baf25f76296d96f6a3a0c02acda17b286b81a60ca4e30",
         "checks": 56,
@@ -695,14 +695,14 @@
       "translations": {
         "ru": {
           "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.": "Автоматически собранные сведения могут быть неполными. Основная цель не определяется автоматически; точки NPC добавляются только при точной связи в игровых данных.",
-          "Starlight Sleigh Bell": "Starlight Sleigh Bell",
-          "Amh Garanjy": "Amh Garanjy",
-          "Tabletop Starlight Celebration MMXXV Advertisement": "Tabletop Starlight Celebration MMXXV Advertisement",
           "Dashing through the Starlight": "Dashing through the Starlight",
-          "Sleigh Bells Ring": "Sleigh Bells Ring",
           "Starlight Celebration MMXXII Advertisement": "Starlight Celebration MMXXII Advertisement",
-          "Starlight Sled": "Starlight Sled",
+          "Tabletop Starlight Celebration MMXXV Advertisement": "Tabletop Starlight Celebration MMXXV Advertisement",
+          "Sleigh Bells Ring": "Sleigh Bells Ring",
+          "Amh Garanjy": "Amh Garanjy",
           "Starlight Celebration MMXXV Advertisement": "Starlight Celebration MMXXV Advertisement",
+          "Starlight Sled": "Starlight Sled",
+          "Starlight Sleigh Bell": "Starlight Sleigh Bell",
           "Starlight Celebration 2026 - A Sleigh Ride to Remember": "Праздник Звездного Света 2026 — Незабываемая поездка на санях",
           "Old Gridania": "Старая Гридания",
           "Level 15": "Уровень 15",
@@ -721,7 +721,7 @@
       },
       "validation": {
         "status": "partial",
-        "checkedAt": "2026-12-25T06:33:25.335435+00:00",
+        "checkedAt": "2026-12-25T18:52:22.906124+00:00",
         "lastVerifiedAt": null,
         "fingerprint": "b6157ee7113dea0eb59206105581c2cdcf6e13f840aa09b07a34070478b0db8b",
         "checks": 12,
@@ -733,6 +733,104 @@
           "Reward merchant is missing: Starlight Celebration MMXXV Advertisement",
           "Reward merchant is missing: Starlight Celebration MMXXII Advertisement"
         ]
+      }
+    },
+    {
+      "id": "f42df189b54dabea",
+      "title": "Heavensturn 2027 - Sweet dreams, yesteryear!",
+      "url": "https://na.finalfantasyxiv.com/lodestone/special/2027/Heavensturn/4rj8dnb7sb",
+      "startsAt": "2026-12-31T15:00:00Z",
+      "endsAt": "2027-01-18T14:59:00Z",
+      "description": "",
+      "requirements": [
+        "Level 15"
+      ],
+      "steps": [],
+      "rewards": [
+        "Dreambringer"
+      ],
+      "verified": false,
+      "notes": [
+        "Dates extracted automatically from official site.",
+        "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.",
+        "Russian text includes automatic translation by MyMemory; original English reward names are retained in tooltips."
+      ],
+      "imageUrl": "https://lds-img.finalfantasyxiv.com/h/O/HaFeQqE7T-csivNymTIduMZkjE.jpg",
+      "tracking": {
+        "eventId": "f42df189b54dabea",
+        "quests": [
+          {
+            "id": 70913,
+            "name": "Bringer of Dreams, Maker of Luck",
+            "icon": 101442,
+            "locationId": "npc-1054679-map-11"
+          }
+        ],
+        "rewards": [
+          {
+            "id": 46786,
+            "name": "Dreambringer",
+            "icon": 59963,
+            "price": 0,
+            "earnedByQuest": 70913,
+            "locationId": "npc-1054679-map-11"
+          }
+        ]
+      },
+      "locations": [
+        {
+          "id": "npc-1054679-map-11",
+          "npc": "hitsuji bugyo",
+          "zone": "Limsa Lominsa Upper Decks",
+          "territoryId": 128,
+          "mapId": 11,
+          "x": 11.594,
+          "y": 13.93
+        }
+      ],
+      "automation": {
+        "status": "partial",
+        "sources": [
+          "https://na.finalfantasyxiv.com/lodestone/special/2027/Heavensturn/4rj8dnb7sb",
+          "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/04a3798c543/"
+        ],
+        "gameVersion": "a6763f1ad063eb10",
+        "schema": "exdschema@2:rev:e773c41a90aed788cf4c1c48469fa85618ef01fb",
+        "issues": [
+          "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links."
+        ],
+        "npc": {
+          "mapped": 1,
+          "locations": 1,
+          "issues": []
+        },
+        "russian": {
+          "status": "complete",
+          "translated": 4,
+          "pending": 0,
+          "provider": "MyMemory + reviewed glossary"
+        }
+      },
+      "translations": {
+        "ru": {
+          "Automatic details may be incomplete. The main objective is not inferred; NPC destinations require exact game-data links.": "Автоматически собранные сведения могут быть неполными. Основная цель не определяется автоматически; точки NPC добавляются только при точной связи в игровых данных.",
+          "Bringer of Dreams, Maker of Luck": "Bringer of Dreams, Maker of Luck",
+          "Dreambringer": "Dreambringer",
+          "hitsuji bugyo": "hitsuji bugyo",
+          "Heavensturn 2027 - Sweet dreams, yesteryear!": "Небесный поворот 2027 — Сладкие сны, прошлые годы!",
+          "Limsa Lominsa Upper Decks": "Верхние палубы Лимсы Ломинсы",
+          "Level 15": "Уровень 15",
+          "Dates extracted automatically from official site.": "Даты, автоматически извлекаемые с официального сайта.",
+          "Russian text includes automatic translation by MyMemory; original English reward names are retained in tooltips.": "Русский текст включает машинный перевод MyMemory; исходные английские названия наград сохранены во всплывающих подсказках."
+        }
+      },
+      "validation": {
+        "status": "passed",
+        "checkedAt": "2026-12-25T18:52:22.906124+00:00",
+        "lastVerifiedAt": "2026-12-25T18:52:22.906124+00:00",
+        "fingerprint": "9ac4452e505142cf3695f7074bacfdb63760c6ceb34655f06eedd17e7cdc498c",
+        "checks": 7,
+        "issues": []
       }
     }
   ]

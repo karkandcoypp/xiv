@@ -829,8 +829,20 @@
       "text": "Пункт назначения НИП неоднозначен или не сопоставлен: реклама Звездного праздника MMXXII",
       "provider": "MyMemory",
       "machine": true
+    },
+    "f8003bc5259544260d439df27d92cea43d1e7257bd7f80471d18b33093462de6": {
+      "source": "Heavensturn 2027 - Sweet dreams, yesteryear!",
+      "text": "Небесный поворот 2027 — Сладкие сны, прошлые годы!",
+      "provider": "MyMemory",
+      "machine": true
+    },
+    "619b326c6e1ecc4e6408be60cf804e425050f698c259545031034ee1ff5a4b2d": {
+      "source": "Limsa Lominsa Upper Decks",
+      "text": "Верхние палубы Лимсы Ломинсы",
+      "provider": "MyMemory",
+      "machine": true
     }
   },
   "day": "2026-12-25",
-  "used": 0
+  "used": 69
 }
