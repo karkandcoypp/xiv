@@ -188,7 +188,7 @@
     "Author": "karkandcoypp",
     "Name": "Fashion Report Planner",
     "InternalName": "FashionReportPlanner",
-    "AssemblyVersion": "0.3.6.0",
+    "AssemblyVersion": "0.3.7.0",
     "Description": "Use /frplan to compare outfits using inventory, Armoury Chest and retainer items.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -203,8 +203,8 @@
     "Punchline": "Personal Fashion Report outfits and weekly MGP estimates.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/karkandcoypp/xiv",
-    "DownloadLinkInstall": "https://github.com/karkandcoypp/xiv/releases/download/frp-v0.3.6/FashionReportPlanner.zip",
-    "DownloadLinkUpdate": "https://github.com/karkandcoypp/xiv/releases/download/frp-v0.3.6/FashionReportPlanner.zip",
-    "DownloadLinkTesting": "https://github.com/karkandcoypp/xiv/releases/download/frp-v0.3.6/FashionReportPlanner.zip"
+    "DownloadLinkInstall": "https://github.com/karkandcoypp/xiv/releases/download/frp-v0.3.7/FashionReportPlanner.zip",
+    "DownloadLinkUpdate": "https://github.com/karkandcoypp/xiv/releases/download/frp-v0.3.7/FashionReportPlanner.zip",
+    "DownloadLinkTesting": "https://github.com/karkandcoypp/xiv/releases/download/frp-v0.3.7/FashionReportPlanner.zip"
   }
 ]
