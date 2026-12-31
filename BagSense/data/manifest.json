@@ -1,18 +1,18 @@
 {
   "Schema": 1,
   "CollectorVersion": 10,
-  "GeneratedAt": "2026-12-01T22:51:43.633949+00:00",
+  "GeneratedAt": "2026-12-31T12:28:56.422334+00:00",
   "SourceCommit": "5d45773d35a859bf2ea25c20616554cb508bc5ae",
-  "File": "catalog-63083bf3f1f52d85.json.gz",
-  "Sha256": "63083bf3f1f52d85183b286e7aeba94b45887459abd4164051165431f56f88fd",
-  "Bytes": 2311005,
+  "File": "catalog-cf82e6e0780ee454.json.gz",
+  "Sha256": "cf82e6e0780ee454d002e446546bca368a4b738535079658a43ed5614975de09",
+  "Bytes": 2311007,
   "ItemCount": 54414,
   "QuestCount": 5194,
   "QuestItemCount": 4859,
   "ExactCount": 2025,
   "SourceCount": 20631,
-  "TeamcraftCommit": "10df8f61cf94791a32526d6032e405284d68e8ae",
+  "TeamcraftCommit": "0f9b609dab82a83df35d37f6a3473d1566775954",
   "ResearchCount": 2568,
   "ResearchSha256": "a4b1e6789acdae795414658ac05b0e491c8f29d0738e56b19696c7a3d704ccce",
-  "PreviousFile": "catalog-4300abc60832fc17.json.gz"
+  "PreviousFile": "catalog-63083bf3f1f52d85.json.gz"
 }
